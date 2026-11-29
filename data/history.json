@@ -1,61 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-11-21",
-      "link": "https://www.srf.ch/news/schweiz/nachfolger-von-guy-parmelin-graber-und-aeschi-auf-svp-ticket-gewaehlt-ticker-zum-nachlesen",
-      "title": "SVP schickt Thomas Aeschi und Michael Graber ins Rennen um den Parmelin-Sitz"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://www.srf.ch/news/international/dreiergipfel-in-china-expertin-fuer-europa-ist-das-eine-bedrohliche-nachricht",
-      "title": "Dreiergipfel Xi–Trump–Putin: «Für Europa ist das eine bedrohliche Nachricht»"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://www.srf.ch/news/international/jugendstreik-jung-politisch-unzufrieden-europas-jugend-rebelliert",
-      "title": "Jugendstreik: Europas Junge gehen auf die Strasse – am Freitag auch in der Schweiz"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-servette-mehrere-monate-ohne-torhueter-gertmonas",
-      "title": "Servette muss drei bis vier Monate ohne Goalie Gertmonas auskommen"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://martech.org/enterprise-guide-to-zero-party-first-party-and-synthetic-data/",
-      "title": "An enterprise guide to zero-party, first-party and synthetic data"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://martech.org/b2b-events-have-an-roi-problem-before-the-show-starts/",
-      "title": "B2B events have an ROI problem before the show even starts"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://martech.org/give-holiday-shoppers-more-value-without-relying-on-discounts/",
-      "title": "Giving holiday shoppers value without blanket discounts"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://www.cmswire.com/digital-experience/eight-thoughts-on-anthropics-ipo-and-what-comes-next/",
-      "title": "Eight thoughts on Anthropic's IPO and what comes next"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://www.cmswire.com/the-wire/sequel-io-raises-15m-to-build-a-new-category-in-video-driven-audience-intelligence/",
-      "title": "Sequel.io raises $15M for video-based audience intelligence"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "title": "METR updates the most misunderstood graph in AI"
-    },
-    {
-      "date": "2026-11-21",
-      "link": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal",
-      "title": "The Download: White House cyber director replaced, and the quest to preserve minds"
-    },
-    {
       "date": "2026-11-22",
       "link": "https://www.srf.ch/news/schweiz/demonstration-in-bern-medienschaffende-protestieren-fuer-journalismus-und-demokratie",
       "title": "Medienschaffende demonstrieren in Bern gegen den Stellenabbau"
@@ -334,6 +279,36 @@
       "date": "2026-11-28",
       "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate",
       "title": "Nominations open for MIT Technology Review's 2027 Innovators Under 35"
+    },
+    {
+      "date": "2026-11-29",
+      "link": "https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen",
+      "title": "Die Mitte sagt Nein zur Aufhebung des AKW-Neubauverbots"
+    },
+    {
+      "date": "2026-11-29",
+      "link": "https://www.srf.ch/news/international/wohl-fahrlaessigkeit-zehn-schueler-bei-explosion-in-afghanistan-getoetet",
+      "title": "Explosion in Afghanistan: Mindestens zehn Schüler getötet"
+    },
+    {
+      "date": "2026-11-29",
+      "link": "https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel",
+      "title": "Muci schiesst GC in der Nachspielzeit zum Sieg über Basel"
+    },
+    {
+      "date": "2026-11-29",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-samstag-mainz-schlaegt-union-sehr-spaet-kimmich-rot-bei-bayern-remis",
+      "title": "Bundesliga am Samstag: Paderborn 8:1 gegen Schalke, Bayern nur 0:0 in Hamburg"
+    },
+    {
+      "date": "2026-11-29",
+      "link": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+      "title": "Adobe Black Friday data: shoppers arriving from AI tools outbuy everyone else"
+    },
+    {
+      "date": "2026-11-29",
+      "link": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest",
+      "title": "Customer Journey Analytics release notes: read-only MCP access and Coworker in Workspace"
     }
   ]
 }

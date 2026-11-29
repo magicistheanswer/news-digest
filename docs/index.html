@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-11-28</title>
+<title>Morning News Digest — 2026-11-29</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,72 +95,64 @@
 </head>
 <body>
 <!--
-  Run notes (2026-11-28, Saturday):
-  - Direct RSS/Atom fetching still blocked (curl gets no connection to any feed host). Fallback: WebSearch limited to each source's domain. Every item below has a confirmed publish date between Nov 25 and Nov 27.
-  - Day after US Thanksgiving: the US martech sources published almost nothing new.
-  - Used (3 core / 4 outside): CMSWire (shadow CX, Nov 25), MIT Technology Review x2 (Nov 27 Download, Innovators Under 35); SRF Schweiz (Arena on the 2027 budget), SRF International (EU budget summit), SRF Sport x2 (Bremen-Gladbach 3:3, Milan vs Olympiakos in the Europa League).
-  - Skipped: MarTech.org: nothing dated Nov 27, and the Nov 25/26 pieces (incl. the rolling AI roundup) were already shown. Adobe Experience Cloud blog / Experience League: newest dated items are the Nov 12 Target notes (already shown) and the Journey Optimizer notes (URL shown Nov 22); the MAX press releases from early November are outside the 2-week window. MeasureCamp: no new post (Zurich, the last camp of 2026, was on Nov 21). MIT TR "prosthetics probe the mind" (Nov 27) left out because it repeats yesterday's bionic-hand story. Kicker: no dated Bundesliga article found; SRF's report covers the Friday game. BBC News / BBC Sport: the search tool refuses bbc.com/bbc.co.uk.
-  - 7 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-11-29, Sunday):
+  - Direct RSS/Atom fetching still blocked (curl and WebFetch cannot resolve any feed host). Fallback: WebSearch limited to each source's domain. Every item below has a confirmed publish date of Nov 28 (CJA release notes: rolling page with dated November entries, within the 2-week window for monthly sources).
+  - Used (2 core / 4 outside): CMSWire (Adobe Black Friday AI-traffic data, Nov 28), Adobe Experience League (CJA current release notes, not shown before); SRF Schweiz (Mitte says no to lifting the ban on new nuclear plants), SRF International (school explosion in Afghanistan), SRF Sport x2 (GC 2:1 Basel; Bundesliga Saturday round-up incl. Paderborn 8:1 Schalke).
+  - Skipped: MarTech.org: nothing newer than Nov 26, and all Nov 23-26 pieces (incl. the rolling AI roundup) were already shown. MIT Technology Review: no new item after Nov 27; everything from Nov 20-27 already shown, and the only other new one (Nov 24, enterprise networks) is sponsored content. MeasureCamp: no new post since Zurich (Nov 21). Kicker: no dated article found; SRF's round-up covers the Bundesliga Saturday. BBC News / BBC Sport: the search tool refuses bbc.com/bbc.co.uk. Swiss federal votes are today; no results yet at run time.
+  - 6 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Saturday, November 28, 2026 · 7 articles</div>
+    <div class="date">Sunday, November 29, 2026 · 6 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/arena-zu-bundesbudget-2027-schon-vor-dem-showdown-im-parlament-fliegen-die-fetzen">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/arena-zu-bundesbudget-2027-schon-vor-dem-showdown-im-parlament-fliegen-die-fetzen">«Arena» zum Bundesbudget 2027: Schon vor dem Showdown fliegen die Fetzen</a></h3>
-    <div class="meta">SRF News – Schweiz · Nov 27, 2026</div>
-    <div class="why">outside / schweiz – Bundesfinanzen</div>
-    <p class="summary">Die Finanzkommission des Nationalrats empfiehlt das Budget 2027 zur Ablehnung, getragen von einer ungewöhnlichen Allianz aus SP, Grünen und SVP. Die Linke stört sich an Sparmassnahmen zugunsten der Armee, die SVP an den geplanten Mehrwertsteuer-Erhöhungen im Finanzplan. In der «Arena» prallten die Positionen kurz vor der Wintersession aufeinander, in der beide Räte über den Voranschlag entscheiden.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen">Die Mitte sagt Nein zur Aufhebung des AKW-Neubauverbots</a></h3>
+    <div class="meta">SRF News – Schweiz · Nov 28, 2026</div>
+    <div class="why">outside / schweiz – Energiepolitik</div>
+    <p class="summary">An ihrer Delegiertenversammlung in Winterthur hat die Mitte nach langer Debatte die Nein-Parole zur AKW-Vorlage vom 28. Februar 2027 beschlossen, mit 134 zu 85 Stimmen. Die Partei ist in der Frage gespalten: Befürworter neuer Kernkraftwerke verwiesen auf Versorgungssicherheit und Geopolitik, während die Parteispitze das Nein auch mit Blick auf die Wahlen 2027 als strategisch wichtig bezeichnete. Gegen die Aufhebung des Neubauverbots, das seit 2018 gilt, hatte ein breites Bündnis das Referendum ergriffen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/eu-finanzplanung-bis-2034-sondergipfel-wird-vorzeitig-beendet">
+  <article class="card" data-link="https://www.srf.ch/news/international/wohl-fahrlaessigkeit-zehn-schueler-bei-explosion-in-afghanistan-getoetet">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/eu-finanzplanung-bis-2034-sondergipfel-wird-vorzeitig-beendet">EU-Sondergipfel zum Budget 2028–2034 vorzeitig abgebrochen</a></h3>
-    <div class="meta">SRF News – International · Nov 27, 2026</div>
-    <div class="why">outside / world – Europäische Union</div>
-    <p class="summary">Nach stundenlangen Verhandlungen haben die EU-Staats- und Regierungschefs ihren Sondergipfel zur langfristigen Finanzplanung beendet, ohne wie geplant am Freitag weiterzutagen. Kanzler Merz, der mit sechs weiteren Nettozahlern Kürzungen in Höhe mehrerer hundert Milliarden Euro fordert, sprach von weit auseinanderliegenden Positionen. Eine Einigung soll nun am Dezembergipfel kurz vor Weihnachten gelingen.</p>
+    <h3><a href="https://www.srf.ch/news/international/wohl-fahrlaessigkeit-zehn-schueler-bei-explosion-in-afghanistan-getoetet">Explosion in Afghanistan: Mindestens zehn Schüler getötet</a></h3>
+    <div class="meta">SRF News – International · Nov 28, 2026</div>
+    <div class="why">outside / world – Afghanistan</div>
+    <p class="summary">In der Provinz Kunar ist ein Sprengstofflager eines Bergbauunternehmens in der Nähe einer Schule explodiert. Laut lokalen Medien, die sich auf Taliban-Vertreter berufen, starben mindestens zehn Schülerinnen und Schüler, rund 110 Menschen wurden verletzt. Vermutet wird Fahrlässigkeit; es ist bereits der dritte tödliche Vorfall an einer afghanischen Schule innert kurzer Zeit.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-11-runde-wieder-fuellkrug-bremen-kommt-nach-1-3-rueckstand-zurueck">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-11-runde-wieder-fuellkrug-bremen-kommt-nach-1-3-rueckstand-zurueck">Wieder Füllkrug: Bremen holt gegen Gladbach ein 1:3 auf</a></h3>
-    <div class="meta">SRF Sport – Fussball · Nov 27, 2026</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel">Muci schiesst GC in der Nachspielzeit zum Sieg über Basel</a></h3>
+    <div class="meta">SRF Sport – Fussball · Nov 28, 2026</div>
+    <div class="why">outside / sport – Super League</div>
+    <p class="summary">Im Krisenduell der 15. Runde brachte Xherdan Shaqiri den FCB nach der Pause in Führung, doch Krasniqi glich aus und Nikolas Muci traf in der 93. Minute zum 2:1 für die Grasshoppers. Für GC-Trainer Olaf Janssen ist es der erste Ligasieg, die Zürcher verlassen damit den Barrageplatz. Basel bleibt unter Slavisa Jokanovic sieglos und muss sich eher auf den Abstiegskampf einstellen.</p>
+  </article>
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-samstag-mainz-schlaegt-union-sehr-spaet-kimmich-rot-bei-bayern-remis">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-samstag-mainz-schlaegt-union-sehr-spaet-kimmich-rot-bei-bayern-remis">Bundesliga am Samstag: Paderborn 8:1 gegen Schalke, Bayern nur 0:0 in Hamburg</a></h3>
+    <div class="meta">SRF Sport – Fussball · Nov 28, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Im Freitagsspiel der 11. Bundesliga-Runde lag Werder bis zur 85. Minute 1:3 gegen Borussia Mönchengladbach zurück. Eren Dinkci mit seinem zweiten Tor und Niclas Füllkrug in der Nachspielzeit retteten noch ein 3:3. Für Gladbach bleibt es eine schwierige Saison: Die Borussia steht mit fünf Punkten weiter am Tabellenende.</p>
-  </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/europa-league/europa-league-round-up-milan-mit-wende-im-schweizer-duell-pilsen-ueberrascht">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/europa-league/europa-league-round-up-milan-mit-wende-im-schweizer-duell-pilsen-ueberrascht">Europa League: Milan dreht das «Schweizer Duell» in Piräus</a></h3>
-    <div class="meta">SRF Sport – Fussball · Nov 26, 2026</div>
-    <div class="why">outside / sport – Schweizer im Europacup</div>
-    <p class="summary">Milan lag bei Olympiakos nach Jota Silvas Tor, vorbereitet von Remo Freuler, 0:2 zurück und gewann noch 4:2. Omari Hutchinson leitete die Wende mit dem Anschlusstreffer ein, Alphadjo Cisse und der eingewechselte Christian Pulisic bereiteten weitere Tore vor. Damit entschied Ardon Jashari das Duell der beiden Nati-Spieler für sich; für Milan ist es erst der zweite Sieg in dieser Ligaphase.</p>
+    <p class="summary">Paderborn feierte mit einem 8:1 gegen Schalke den höchsten Sieg seiner Bundesliga-Geschichte. Bayern kam beim HSV nicht über ein 0:0 hinaus, Joshua Kimmich sah Rot, und Mainz schlug Union Berlin dank eines sehr späten Treffers 2:1. Köln deklassierte Elversberg 5:0; an der Spitze liegt Dortmund knapp vor den Bayern.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/customers-are-bringing-their-own-ai-to-the-customer-journey/">
+  <article class="card" data-link="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/customers-are-bringing-their-own-ai-to-the-customer-journey/">Customers are bringing their own AI to the customer journey</a></h3>
-    <div class="meta">CMSWire · Nov 25, 2026</div>
-    <div class="why">core / cx – AI assistants &amp; journey measurement</div>
-    <p class="summary">Dan Hartman describes "shadow CX": the growing share of service interactions that happens inside a customer's personal AI assistant, outside any channel a brand owns or measures. Roughly three in four consumers have already used a general-purpose assistant to resolve a brand issue, often because automated support feels like more effort. His advice is to measure resolution instead of containment, fix broken journeys before automating them, and keep policies and support content consistent so outside AI tools give correct answers.</p>
+    <h3><a href="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">Adobe Black Friday data: shoppers arriving from AI tools outbuy everyone else</a></h3>
+    <div class="meta">CMSWire · Nov 28, 2026</div>
+    <div class="why">core / adobe – Adobe Analytics commerce data</div>
+    <p class="summary">Adobe&#x27;s final Black Friday numbers show visitors referred by AI assistants converted 68% better than other traffic, up from a 38% gap a year ago, and generated 126% more revenue per visit. AI-referred clicks to US retail sites doubled year over year, roughly in line with Adobe&#x27;s forecast; Salesforce separately expects AI and agents to influence about a fifth of global Cyber Week sales. CMSWire notes the limits: Adobe does not disclose AI&#x27;s share of total visits and only counts a visit when a shopper clicks through from an AI service.</p>
   </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand">The Download: Nvidia halts server shipments to four Southeast Asian countries</a></h3>
-    <div class="meta">MIT Technology Review · Nov 27, 2026</div>
-    <div class="why">core / ai – chips &amp; export controls</div>
-    <p class="summary">Friday's newsletter reports that Nvidia has stopped server shipments to four Southeast Asian countries. This follows a new US rule aimed at Chinese firms that reach Nvidia chips remotely through data centers in places like Malaysia. The issue also covers fraud involving high-end vehicles and the opening of the 2027 Innovators Under 35 nominations.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate">Nominations open for MIT Technology Review's 2027 Innovators Under 35</a></h3>
-    <div class="meta">MIT Technology Review · Nov 27, 2026</div>
-    <div class="why">core / ai – tech talent</div>
-    <p class="summary">The magazine is taking nominations for its annual list of young technologists across AI, computing, biotech, climate and other fields. Nominees must be under 35 on October 1, 2027, and the deadline is January 19. The list is a useful early signal of which research directions are about to reach industry.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest">Customer Journey Analytics release notes: read-only MCP access and Coworker in Workspace</a></h3>
+    <div class="meta">Adobe Experience League · Nov 2026 (rolling)</div>
+    <div class="why">core / adobe – CJA</div>
+    <p class="summary">The current CJA release notes add a read-only permission for the CJA MCP server, so admins can let users query data through AI tools without allowing them to create projects, segments or calculated metrics. Adobe CX Enterprise Coworker now also shows up as a chat panel inside Analysis Workspace, replacing the earlier AI Assistant and Data Insights Agent. New API guides cover recurring reports, breakdown reports and data view best practices.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: the US sources were quiet after Thanksgiving, and Kicker and the BBC had nothing reachable with a confirmed date. Swiss federal votes are tomorrow, Sunday, Nov 29; Super League round 15 is played this weekend.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: the US sources published little over the Thanksgiving weekend, and Kicker and the BBC had nothing reachable with a confirmed date. Swiss federal votes are today (13th AHV pension financing, war-material law, fireworks initiative, marriage-penalty initiative); results from noon on SRF.
   </footer>
 </div>
 <script>
