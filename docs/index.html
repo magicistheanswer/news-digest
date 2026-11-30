@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-11-29</title>
+<title>Morning News Digest — 2026-11-30</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,64 +95,64 @@
 </head>
 <body>
 <!--
-  Run notes (2026-11-29, Sunday):
-  - Direct RSS/Atom fetching still blocked (curl and WebFetch cannot resolve any feed host). Fallback: WebSearch limited to each source's domain. Every item below has a confirmed publish date of Nov 28 (CJA release notes: rolling page with dated November entries, within the 2-week window for monthly sources).
-  - Used (2 core / 4 outside): CMSWire (Adobe Black Friday AI-traffic data, Nov 28), Adobe Experience League (CJA current release notes, not shown before); SRF Schweiz (Mitte says no to lifting the ban on new nuclear plants), SRF International (school explosion in Afghanistan), SRF Sport x2 (GC 2:1 Basel; Bundesliga Saturday round-up incl. Paderborn 8:1 Schalke).
-  - Skipped: MarTech.org: nothing newer than Nov 26, and all Nov 23-26 pieces (incl. the rolling AI roundup) were already shown. MIT Technology Review: no new item after Nov 27; everything from Nov 20-27 already shown, and the only other new one (Nov 24, enterprise networks) is sponsored content. MeasureCamp: no new post since Zurich (Nov 21). Kicker: no dated article found; SRF's round-up covers the Bundesliga Saturday. BBC News / BBC Sport: the search tool refuses bbc.com/bbc.co.uk. Swiss federal votes are today; no results yet at run time.
+  Run notes (2026-11-30, Monday):
+  - Direct RSS/Atom fetching still blocked (curl gets no connection to any feed host). Fallback: WebSearch limited to each source's domain. Publish dates confirmed per item: SRF votes/sport Nov 29; EU-Parliament vote ~Nov 26 (search reports ~4 days old); CMSWire frontline piece ~Nov 24 (6 days, no exact byline date available); AEM 2026.11.0 feature release Nov 19 (within the 2-week window for monthly release notes).
+  - Used (2 core / 4 outside): CMSWire (frontline agent work), Adobe Experience League (AEM Cloud Service 2026.11.0); SRF Schweiz (federal vote results), SRF International (EU Parliament approves Bilaterale III), SRF Sport x2 (YB 1:0 at Sion; Premier League Sunday incl. Arsenal 2:2 ManCity).
+  - Skipped: MarTech.org: nothing newer than Nov 26; the Nov 26 rolling AI roundup was already shown, the IAB attribution blueprint is from ~Nov 12 (too old). MIT Technology Review: nothing after Nov 27 found; recent items already shown. MeasureCamp: no new post since Nov 21. Adobe blog: no dated Experience Cloud post in the last 2 weeks found. Kicker: only fixture pages, no dated article; SRF's Bundesliga Sunday round-up (Leverkusen wins 2:1 in Dortmund) left out to keep sport from dominating. BBC News / BBC Sport: the search tool refuses bbc.com/bbc.co.uk.
   - 6 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Sunday, November 29, 2026 · 6 articles</div>
+    <div class="date">Monday, November 30, 2026 · 6 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen">Die Mitte sagt Nein zur Aufhebung des AKW-Neubauverbots</a></h3>
-    <div class="meta">SRF News – Schweiz · Nov 28, 2026</div>
-    <div class="why">outside / schweiz – Energiepolitik</div>
-    <p class="summary">An ihrer Delegiertenversammlung in Winterthur hat die Mitte nach langer Debatte die Nein-Parole zur AKW-Vorlage vom 28. Februar 2027 beschlossen, mit 134 zu 85 Stimmen. Die Partei ist in der Frage gespalten: Befürworter neuer Kernkraftwerke verwiesen auf Versorgungssicherheit und Geopolitik, während die Parteispitze das Nein auch mit Blick auf die Wahlen 2027 als strategisch wichtig bezeichnete. Gegen die Aufhebung des Neubauverbots, das seit 2018 gilt, hatte ein breites Bündnis das Referendum ergriffen.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden">Abstimmungssonntag: Ja zu Feuerwerksverbot und Kriegsmaterialgesetz, Nein zu AHV-Mehrwertsteuer und Heiratsstrafe-Initiative</a></h3>
+    <div class="meta">SRF News – Schweiz · Nov 29, 2026</div>
+    <div class="why">outside / schweiz – Eidgenössische Abstimmungen</div>
+    <p class="summary">Die Feuerwerksinitiative wurde mit rund 60 Prozent und in allen Kantonen angenommen, die Lockerung des Kriegsmaterialgesetzes mit 54,3 Prozent bei 48 Prozent Stimmbeteiligung. Die Mehrwertsteuer-Finanzierung der 13. AHV-Rente scheiterte mit gut 55 Prozent Nein, die Mitte-Initiative gegen die Heiratsstrafe mit knapp 59 Prozent Nein. Laut SRF-Analyse gab beim Kriegsmaterial die Mitte den Ausschlag; die Exporterleichterung gilt für 36 westliche Partnerländer, die Ukraine bleibt ausgeschlossen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/wohl-fahrlaessigkeit-zehn-schueler-bei-explosion-in-afghanistan-getoetet">
+  <article class="card" data-link="https://www.srf.ch/news/international/europapolitik-eu-parlament-stimmt-vertragspaket-mit-der-schweiz-zu">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/wohl-fahrlaessigkeit-zehn-schueler-bei-explosion-in-afghanistan-getoetet">Explosion in Afghanistan: Mindestens zehn Schüler getötet</a></h3>
-    <div class="meta">SRF News – International · Nov 28, 2026</div>
-    <div class="why">outside / world – Afghanistan</div>
-    <p class="summary">In der Provinz Kunar ist ein Sprengstofflager eines Bergbauunternehmens in der Nähe einer Schule explodiert. Laut lokalen Medien, die sich auf Taliban-Vertreter berufen, starben mindestens zehn Schülerinnen und Schüler, rund 110 Menschen wurden verletzt. Vermutet wird Fahrlässigkeit; es ist bereits der dritte tödliche Vorfall an einer afghanischen Schule innert kurzer Zeit.</p>
+    <h3><a href="https://www.srf.ch/news/international/europapolitik-eu-parlament-stimmt-vertragspaket-mit-der-schweiz-zu">EU-Parlament sagt deutlich Ja zum Vertragspaket mit der Schweiz</a></h3>
+    <div class="meta">SRF News – International · ~Nov 26, 2026</div>
+    <div class="why">outside / world – Europapolitik</div>
+    <p class="summary">Das Europäische Parlament hat in Strassburg den Bilateralen III ohne Debatte mit 584 zu 13 Stimmen bei 60 Enthaltungen zugestimmt, dazu einem begleitenden Bericht zum bilateralen Verhältnis. Auf EU-Seite ist damit vorerst alles erledigt. Nun ist die Schweiz am Zug: Nach der parlamentarischen Beratung dürfte das Volk frühestens 2028 abstimmen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel">Muci schiesst GC in der Nachspielzeit zum Sieg über Basel</a></h3>
-    <div class="meta">SRF Sport – Fussball · Nov 28, 2026</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck">Essende entscheidet das Spitzenspiel: YB gewinnt 1:0 in Sion</a></h3>
+    <div class="meta">SRF Sport – Fussball · Nov 29, 2026</div>
     <div class="why">outside / sport – Super League</div>
-    <p class="summary">Im Krisenduell der 15. Runde brachte Xherdan Shaqiri den FCB nach der Pause in Führung, doch Krasniqi glich aus und Nikolas Muci traf in der 93. Minute zum 2:1 für die Grasshoppers. Für GC-Trainer Olaf Janssen ist es der erste Ligasieg, die Zürcher verlassen damit den Barrageplatz. Basel bleibt unter Slavisa Jokanovic sieglos und muss sich eher auf den Abstiegskampf einstellen.</p>
+    <p class="summary">Samuel Essende traf kurz vor der Pause und sicherte YB den Sieg im Duell der Verfolger; mit 17 Toren führt er die Torschützenliste an. Die Berner ziehen an Sion vorbei auf Rang zwei, vier Punkte hinter Leader Lugano, der in Luzern trotz langer Überzahl nur 2:2 spielte. Thun schlug St. Gallen spät mit 2:0.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-samstag-mainz-schlaegt-union-sehr-spaet-kimmich-rot-bei-bayern-remis">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-arsenal-mit-comeback-qualitaeten-liverpool-mit-remis">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-samstag-mainz-schlaegt-union-sehr-spaet-kimmich-rot-bei-bayern-remis">Bundesliga am Samstag: Paderborn 8:1 gegen Schalke, Bayern nur 0:0 in Hamburg</a></h3>
-    <div class="meta">SRF Sport – Fussball · Nov 28, 2026</div>
-    <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Paderborn feierte mit einem 8:1 gegen Schalke den höchsten Sieg seiner Bundesliga-Geschichte. Bayern kam beim HSV nicht über ein 0:0 hinaus, Joshua Kimmich sah Rot, und Mainz schlug Union Berlin dank eines sehr späten Treffers 2:1. Köln deklassierte Elversberg 5:0; an der Spitze liegt Dortmund knapp vor den Bayern.</p>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-arsenal-mit-comeback-qualitaeten-liverpool-mit-remis">Premier League am Sonntag: Arsenal holt 0:2 gegen ManCity auf, Liverpool nur remis im Derby</a></h3>
+    <div class="meta">SRF Sport – Fussball · Nov 29, 2026</div>
+    <div class="why">outside / sport – Premier League</div>
+    <p class="summary">Im Spitzenspiel lag Leader Arsenal nach Toren von Haaland und Enzo Fernández zurück, kam durch Havertz und Timber aber noch zum 2:2; ein möglicher Handspenalty blieb nach VAR-Prüfung aus. City wartet damit seit fünf Ligaspielen auf einen Sieg. Liverpool gab im Merseyside-Derby bei Everton eine Führung aus der Hand (1:1), Tottenham gewann 2:0 in Sunderland.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/why-customer-service-leaders-are-redesigning-frontline-agent-work/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">Adobe Black Friday data: shoppers arriving from AI tools outbuy everyone else</a></h3>
-    <div class="meta">CMSWire · Nov 28, 2026</div>
-    <div class="why">core / adobe – Adobe Analytics commerce data</div>
-    <p class="summary">Adobe&#x27;s final Black Friday numbers show visitors referred by AI assistants converted 68% better than other traffic, up from a 38% gap a year ago, and generated 126% more revenue per visit. AI-referred clicks to US retail sites doubled year over year, roughly in line with Adobe&#x27;s forecast; Salesforce separately expects AI and agents to influence about a fifth of global Cyber Week sales. CMSWire notes the limits: Adobe does not disclose AI&#x27;s share of total visits and only counts a visit when a shopper clicks through from an AI service.</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/why-customer-service-leaders-are-redesigning-frontline-agent-work/">Why customer service leaders are redesigning frontline agent work instead of cutting it</a></h3>
+    <div class="meta">CMSWire · ~Nov 24, 2026</div>
+    <div class="why">core / cx – AI in customer service</div>
+    <p class="summary">Drawing on Gartner&#x27;s Customer Service &amp; Support conference, CMSWire argues that the conversation has moved from replacing agents with AI to reshaping what agents do. Only about a fifth of service leaders say AI has actually reduced their human headcount, while most are giving agents broader responsibilities. The piece suggests measuring value per interaction rather than cost per interaction as the metric that fits this shift.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest">Customer Journey Analytics release notes: read-only MCP access and Coworker in Workspace</a></h3>
-    <div class="meta">Adobe Experience League · Nov 2026 (rolling)</div>
-    <div class="why">core / adobe – CJA</div>
-    <p class="summary">The current CJA release notes add a read-only permission for the CJA MCP server, so admins can let users query data through AI tools without allowing them to create projects, segments or calculated metrics. Adobe CX Enterprise Coworker now also shows up as a chat panel inside Analysis Workspace, replacing the earlier AI Assistant and Data Insights Agent. New API guides cover recurring reports, breakdown reports and data view best practices.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current">AEM as a Cloud Service 2026.11.0: LLM Apps for ChatGPT and Claude, AI asset metadata, OpenTelemetry</a></h3>
+    <div class="meta">Adobe Experience League · Nov 19, 2026</div>
+    <div class="why">core / adobe – AEM</div>
+    <p class="summary">The November feature release adds Adobe LLM Apps, which turns existing websites into interactive experiences published inside ChatGPT and Claude, plus a unified Assets Insights dashboard and AI-generated, brand-aware metadata and rights extraction for assets. Forms authors can build Interactive Communications through Coworker prompts. On the platform side Java 25 is supported, and the built-in New Relic APM is switched off at the end of November in favour of OpenTelemetry, so affected teams need to migrate now.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: the US sources published little over the Thanksgiving weekend, and Kicker and the BBC had nothing reachable with a confirmed date. Swiss federal votes are today (13th AHV pension financing, war-material law, fireworks initiative, marriage-penalty initiative); results from noon on SRF.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: the US martech and AI sources published little over the Thanksgiving weekend, and Kicker and the BBC had nothing reachable with a confirmed date.
   </footer>
 </div>
 <script>

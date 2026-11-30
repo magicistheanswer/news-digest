@@ -1,31 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-11-22",
-      "link": "https://www.srf.ch/news/schweiz/demonstration-in-bern-medienschaffende-protestieren-fuer-journalismus-und-demokratie",
-      "title": "Medienschaffende demonstrieren in Bern gegen den Stellenabbau"
-    },
-    {
-      "date": "2026-11-22",
-      "link": "https://www.srf.ch/news/international/klimakonferenz-in-antalya-cop31-entwurf-streicht-alle-hinweise-auf-fossile-brennstoffe",
-      "title": "COP31 in Antalya: Neuer Entwurf streicht den Ausstieg aus fossilen Brennstoffen"
-    },
-    {
-      "date": "2026-11-22",
-      "link": "https://www.srf.ch/sport/fussball/super-league/2-0-zu-hause-im-rhone-derby-dank-koepfchen-den-bann-gebrochen-sion-besiegt-den-servette-fluch",
-      "title": "Sion bricht den Servette-Fluch: 2:0 im Rhône-Derby"
-    },
-    {
-      "date": "2026-11-22",
-      "link": "https://experienceleague.adobe.com/en/docs/analytics/release-notes/latest",
-      "title": "Adobe Analytics release notes: read-only access to the Analytics MCP server"
-    },
-    {
-      "date": "2026-11-22",
-      "link": "https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes",
-      "title": "Journey Optimizer November release: profile attributes for Personalized optimization"
-    },
-    {
       "date": "2026-11-23",
       "link": "https://www.srf.ch/news/schweiz/schweizer-museen-schwitzen-der-klimawandel-bedroht-das-kulturelle-gedaechtnis-der-schweiz",
       "title": "Klimawandel setzt den Sammlungen der Schweizer Museen zu"
@@ -309,6 +284,36 @@
       "date": "2026-11-29",
       "link": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest",
       "title": "Customer Journey Analytics release notes: read-only MCP access and Coworker in Workspace"
+    },
+    {
+      "date": "2026-11-30",
+      "link": "https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden",
+      "title": "Abstimmungssonntag: Ja zu Feuerwerksverbot und Kriegsmaterialgesetz, Nein zu AHV-Mehrwertsteuer und Heiratsstrafe-Initiative"
+    },
+    {
+      "date": "2026-11-30",
+      "link": "https://www.srf.ch/news/international/europapolitik-eu-parlament-stimmt-vertragspaket-mit-der-schweiz-zu",
+      "title": "EU-Parlament sagt deutlich Ja zum Vertragspaket mit der Schweiz"
+    },
+    {
+      "date": "2026-11-30",
+      "link": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck",
+      "title": "Essende entscheidet das Spitzenspiel: YB gewinnt 1:0 in Sion"
+    },
+    {
+      "date": "2026-11-30",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-arsenal-mit-comeback-qualitaeten-liverpool-mit-remis",
+      "title": "Premier League am Sonntag: Arsenal holt 0:2 gegen ManCity auf, Liverpool nur remis im Derby"
+    },
+    {
+      "date": "2026-11-30",
+      "link": "https://www.cmswire.com/customer-experience/why-customer-service-leaders-are-redesigning-frontline-agent-work/",
+      "title": "Why customer service leaders are redesigning frontline agent work instead of cutting it"
+    },
+    {
+      "date": "2026-11-30",
+      "link": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current",
+      "title": "AEM as a Cloud Service 2026.11.0: LLM Apps for ChatGPT and Claude, AI asset metadata, OpenTelemetry"
     }
   ]
 }
