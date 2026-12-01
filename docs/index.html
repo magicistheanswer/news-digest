@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-11-30</title>
+<title>Morning News Digest — 2026-12-01</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,64 +95,64 @@
 </head>
 <body>
 <!--
-  Run notes (2026-11-30, Monday):
-  - Direct RSS/Atom fetching still blocked (curl gets no connection to any feed host). Fallback: WebSearch limited to each source's domain. Publish dates confirmed per item: SRF votes/sport Nov 29; EU-Parliament vote ~Nov 26 (search reports ~4 days old); CMSWire frontline piece ~Nov 24 (6 days, no exact byline date available); AEM 2026.11.0 feature release Nov 19 (within the 2-week window for monthly release notes).
-  - Used (2 core / 4 outside): CMSWire (frontline agent work), Adobe Experience League (AEM Cloud Service 2026.11.0); SRF Schweiz (federal vote results), SRF International (EU Parliament approves Bilaterale III), SRF Sport x2 (YB 1:0 at Sion; Premier League Sunday incl. Arsenal 2:2 ManCity).
-  - Skipped: MarTech.org: nothing newer than Nov 26; the Nov 26 rolling AI roundup was already shown, the IAB attribution blueprint is from ~Nov 12 (too old). MIT Technology Review: nothing after Nov 27 found; recent items already shown. MeasureCamp: no new post since Nov 21. Adobe blog: no dated Experience Cloud post in the last 2 weeks found. Kicker: only fixture pages, no dated article; SRF's Bundesliga Sunday round-up (Leverkusen wins 2:1 in Dortmund) left out to keep sport from dominating. BBC News / BBC Sport: the search tool refuses bbc.com/bbc.co.uk.
+  Run notes (2026-12-01, Tuesday):
+  - Direct RSS/Atom fetching still blocked (curl: CONNECT tunnel 403; WebFetch: hosts not in allowed network domains). Fallback: WebSearch limited to each source's domain. Publish dates confirmed per item: MIT TR x2 Nov 30 (date in URL); CMSWire Deflection Fraud Nov 24 (byline date, 7 days); SRF Wintersession and Spain election Nov 30; SRF Bundesliga Sunday Nov 29.
+  - Used (3 core / 3 outside): MIT Technology Review x2, CMSWire; SRF Schweiz, SRF International, SRF Sport (Bundesliga).
+  - Skipped: MarTech.org: newest dated items found are Nov 13 (Invoca agent-measurement report) or older, Nov 26 roundup already shown. Adobe blog / Experience League: nothing dated within 2 weeks that was not already shown (Marketo Nov '26 release started Nov 6; AEM 2026.11.0 already shown). MeasureCamp: no new post (season ended with Zurich, page updated Nov 21). Kicker: only fixture/2. Bundesliga pages, no dated 1. Bundesliga article. BBC News / BBC Sport: search tool refuses bbc domains. SRF Estonia-border piece left out (publish date unclear).
   - 6 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Monday, November 30, 2026 · 6 articles</div>
+    <div class="date">Tuesday, December 1, 2026 · 6 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-erster-sessionstag-zu-ende-ahv-und-iv-werden-digitalisiert">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden">Abstimmungssonntag: Ja zu Feuerwerksverbot und Kriegsmaterialgesetz, Nein zu AHV-Mehrwertsteuer und Heiratsstrafe-Initiative</a></h3>
-    <div class="meta">SRF News – Schweiz · Nov 29, 2026</div>
-    <div class="why">outside / schweiz – Eidgenössische Abstimmungen</div>
-    <p class="summary">Die Feuerwerksinitiative wurde mit rund 60 Prozent und in allen Kantonen angenommen, die Lockerung des Kriegsmaterialgesetzes mit 54,3 Prozent bei 48 Prozent Stimmbeteiligung. Die Mehrwertsteuer-Finanzierung der 13. AHV-Rente scheiterte mit gut 55 Prozent Nein, die Mitte-Initiative gegen die Heiratsstrafe mit knapp 59 Prozent Nein. Laut SRF-Analyse gab beim Kriegsmaterial die Mitte den Ausschlag; die Exporterleichterung gilt für 36 westliche Partnerländer, die Ukraine bleibt ausgeschlossen.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-erster-sessionstag-zu-ende-ahv-und-iv-werden-digitalisiert">Wintersession eröffnet: Katja Christ erste grünliberale Nationalratspräsidentin, Salzmann präsidiert Ständerat</a></h3>
+    <div class="meta">SRF News – Schweiz · Nov 30, 2026</div>
+    <div class="why">outside / schweiz – Wintersession</div>
+    <p class="summary">Zum Auftakt der dreiwöchigen Wintersession wählte der Nationalrat die Baselbieter GLP-Politikerin Katja Christ zur höchsten Schweizerin – erstmals stellt die GLP dieses Amt. Im Ständerat übernimmt der Berner SVP-Vertreter Werner Salzmann, einstimmig gewählt. Inhaltlich einigten sich die Räte auf die Digitalisierung von AHV und IV, während die Debatte zur Rüstungsfinanzierung der Armee weitergeht.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/europapolitik-eu-parlament-stimmt-vertragspaket-mit-der-schweiz-zu">
+  <article class="card" data-link="https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/europapolitik-eu-parlament-stimmt-vertragspaket-mit-der-schweiz-zu">EU-Parlament sagt deutlich Ja zum Vertragspaket mit der Schweiz</a></h3>
-    <div class="meta">SRF News – International · ~Nov 26, 2026</div>
-    <div class="why">outside / world – Europapolitik</div>
-    <p class="summary">Das Europäische Parlament hat in Strassburg den Bilateralen III ohne Debatte mit 584 zu 13 Stimmen bei 60 Enthaltungen zugestimmt, dazu einem begleitenden Bericht zum bilateralen Verhältnis. Auf EU-Seite ist damit vorerst alles erledigt. Nun ist die Schweiz am Zug: Nach der parlamentarischen Beratung dürfte das Volk frühestens 2028 abstimmen.</p>
+    <h3><a href="https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt">Rechtsruck in Spanien: Sánchez abgewählt, PP und Vox mit Mehrheit</a></h3>
+    <div class="meta">SRF News – International · Nov 30, 2026</div>
+    <div class="why">outside / world – Spanien</div>
+    <p class="summary">Bei den vorgezogenen Parlamentswahlen kommen die konservative Volkspartei von Alberto Núñez Feijóo und die rechtspopulistische Vox zusammen auf rund 186 Sitze, deutlich über der absoluten Mehrheit. Nach achteinhalb Jahren an der Regierung ist Pedro Sánchez damit abgewählt und tritt auch als Parteichef der Sozialisten zurück. Die Stimmbeteiligung war die höchste seit dem Ende der Franco-Diktatur; die Koalitionsdetails mit Vox gelten als Formsache.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck">Essende entscheidet das Spitzenspiel: YB gewinnt 1:0 in Sion</a></h3>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss">Bundesliga am Sonntag: Leverkusen dreht Partie in Dortmund, Rieder trifft per Freistoss</a></h3>
     <div class="meta">SRF Sport – Fussball · Nov 29, 2026</div>
-    <div class="why">outside / sport – Super League</div>
-    <p class="summary">Samuel Essende traf kurz vor der Pause und sicherte YB den Sieg im Duell der Verfolger; mit 17 Toren führt er die Torschützenliste an. Die Berner ziehen an Sion vorbei auf Rang zwei, vier Punkte hinter Leader Lugano, der in Luzern trotz langer Überzahl nur 2:2 spielte. Thun schlug St. Gallen spät mit 2:0.</p>
-  </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-arsenal-mit-comeback-qualitaeten-liverpool-mit-remis">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-arsenal-mit-comeback-qualitaeten-liverpool-mit-remis">Premier League am Sonntag: Arsenal holt 0:2 gegen ManCity auf, Liverpool nur remis im Derby</a></h3>
-    <div class="meta">SRF Sport – Fussball · Nov 29, 2026</div>
-    <div class="why">outside / sport – Premier League</div>
-    <p class="summary">Im Spitzenspiel lag Leader Arsenal nach Toren von Haaland und Enzo Fernández zurück, kam durch Havertz und Timber aber noch zum 2:2; ein möglicher Handspenalty blieb nach VAR-Prüfung aus. City wartet damit seit fünf Ligaspielen auf einen Sieg. Liverpool gab im Merseyside-Derby bei Everton eine Führung aus der Hand (1:1), Tottenham gewann 2:0 in Sunderland.</p>
+    <div class="why">outside / sport – Bundesliga</div>
+    <p class="summary">Leader Dortmund ging durch Nmecha früh in Führung, doch Schick und Equi Fernández drehten das Spiel für Leverkusen zum 2:1 – die erste Saisonniederlage des BVB. Dortmund bleibt Erster, hat aber nur noch einen Punkt Vorsprung auf Bayern und Freiburg. Der Schweizer Fabian Rieder verwandelte beim 4:0 von Augsburg in Hoffenheim einen direkten Freistoss.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/why-customer-service-leaders-are-redesigning-frontline-agent-work/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/why-customer-service-leaders-are-redesigning-frontline-agent-work/">Why customer service leaders are redesigning frontline agent work instead of cutting it</a></h3>
-    <div class="meta">CMSWire · ~Nov 24, 2026</div>
-    <div class="why">core / cx – AI in customer service</div>
-    <p class="summary">Drawing on Gartner&#x27;s Customer Service &amp; Support conference, CMSWire argues that the conversation has moved from replacing agents with AI to reshaping what agents do. Only about a fifth of service leaders say AI has actually reduced their human headcount, while most are giving agents broader responsibilities. The piece suggests measuring value per interaction rather than cost per interaction as the metric that fits this shift.</p>
+    <h3><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/">AI has helped crack the No. 1 problem in math. What now?</a></h3>
+    <div class="meta">MIT Technology Review · Nov 30, 2026</div>
+    <div class="why">core / ai – AI &amp; science</div>
+    <p class="summary">The piece looks at the reported AI-assisted progress on the Riemann hypothesis, with Anthropic mathematician Levent Alpöge using Claude in the work, and at reactions from mathematicians such as Timothy Gowers. It asks what remains as a headline goal once the field's most famous open problem falls. The article also notes AI labs pivoting their ambitions towards drug discovery, where industry leaders remain sceptical about quick breakthroughs.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current">
+  <article class="card" data-link="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current">AEM as a Cloud Service 2026.11.0: LLM Apps for ChatGPT and Claude, AI asset metadata, OpenTelemetry</a></h3>
-    <div class="meta">Adobe Experience League · Nov 19, 2026</div>
-    <div class="why">core / adobe – AEM</div>
-    <p class="summary">The November feature release adds Adobe LLM Apps, which turns existing websites into interactive experiences published inside ChatGPT and Claude, plus a unified Assets Insights dashboard and AI-generated, brand-aware metadata and rights extraction for assets. Forms authors can build Interactive Communications through Coworker prompts. On the platform side Java 25 is supported, and the built-in New Relic APM is switched off at the end of November in favour of OpenTelemetry, so affected teams need to migrate now.</p>
+    <h3><a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/">AI learns from us. How can we learn from AI?</a></h3>
+    <div class="meta">MIT Technology Review · Nov 30, 2026</div>
+    <div class="why">core / ai – interpretability</div>
+    <p class="summary">In a book excerpt, Grace Huckins follows researchers trying to make AI-derived scientific results understandable to humans, as models start finding solutions too complex for experts to follow. Work on extracting concepts from neural networks suggests people can still learn from them, even when those concepts have no ready name in human language. A useful lens for anyone wondering how insight, not just output, gets transferred from models to teams.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/contact-center/the-deflection-fraud-when-voice-bot-containment-hides-customer-churn/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/contact-center/the-deflection-fraud-when-voice-bot-containment-hides-customer-churn/">The deflection fraud: when voice-bot containment hides customer churn</a></h3>
+    <div class="meta">CMSWire · Nov 24, 2026</div>
+    <div class="why">core / cx – AI measurement</div>
+    <p class="summary">The article argues that contact-center dashboards celebrating high bot containment can mask customers who simply gave up and later left. It proposes a 72-hour test: a contained call followed by contact on another channel or an account closure counts as a failure, not a success. It also suggests a net deflection value metric that subtracts churn and channel spillover from the savings – a measurement framing that maps neatly onto attribution work.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: the US martech and AI sources published little over the Thanksgiving weekend, and Kicker and the BBC had nothing reachable with a confirmed date.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: MarTech.org, Adobe, MeasureCamp and Kicker had nothing new with a confirmed recent date, and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>

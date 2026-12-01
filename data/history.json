@@ -1,26 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-11-23",
-      "link": "https://www.srf.ch/news/schweiz/schweizer-museen-schwitzen-der-klimawandel-bedroht-das-kulturelle-gedaechtnis-der-schweiz",
-      "title": "Klimawandel setzt den Sammlungen der Schweizer Museen zu"
-    },
-    {
-      "date": "2026-11-23",
-      "link": "https://www.srf.ch/news/international/klimakonferenz-in-der-tuerkei-keine-einigung-bei-weltklimakonferenz-auch-schweiz-lehnt-ab",
-      "title": "COP31 endet ohne Abschlusserklärung, auch die Schweiz sagt Nein"
-    },
-    {
-      "date": "2026-11-23",
-      "link": "https://www.srf.ch/sport/fussball/super-league/luzern-siegt-hochverdient-shaqiri-zur-pause-ausgewechselt-basel-nach-0-2-weiter-im-loch",
-      "title": "Basel verliert 0:2 gegen Luzern, Shaqiri muss zur Pause raus"
-    },
-    {
-      "date": "2026-11-23",
-      "link": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest",
-      "title": "AEM as a Cloud Service maintenance release 29643: Assets fixes, auto-update Dec 7–9"
-    },
-    {
       "date": "2026-11-24",
       "link": "https://www.srf.ch/news/schweiz/exklusive-recherche-169-versuchte-femizide-so-brutal-ist-die-gewalt-gegen-frauen",
       "title": "SRF-Recherche: Mindestens 166 Männer wegen versuchter Femizide verurteilt"
@@ -314,6 +294,36 @@
       "date": "2026-11-30",
       "link": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current",
       "title": "AEM as a Cloud Service 2026.11.0: LLM Apps for ChatGPT and Claude, AI asset metadata, OpenTelemetry"
+    },
+    {
+      "date": "2026-12-01",
+      "link": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-erster-sessionstag-zu-ende-ahv-und-iv-werden-digitalisiert",
+      "title": "Wintersession eröffnet: Katja Christ erste grünliberale Nationalratspräsidentin, Salzmann präsidiert Ständerat"
+    },
+    {
+      "date": "2026-12-01",
+      "link": "https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt",
+      "title": "Rechtsruck in Spanien: Sánchez abgewählt, PP und Vox mit Mehrheit"
+    },
+    {
+      "date": "2026-12-01",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss",
+      "title": "Bundesliga am Sonntag: Leverkusen dreht Partie in Dortmund, Rieder trifft per Freistoss"
+    },
+    {
+      "date": "2026-12-01",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "title": "AI has helped crack the No. 1 problem in math. What now?"
+    },
+    {
+      "date": "2026-12-01",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "title": "AI learns from us. How can we learn from AI?"
+    },
+    {
+      "date": "2026-12-01",
+      "link": "https://www.cmswire.com/contact-center/the-deflection-fraud-when-voice-bot-containment-hides-customer-churn/",
+      "title": "The deflection fraud: when voice-bot containment hides customer churn"
     }
   ]
 }
