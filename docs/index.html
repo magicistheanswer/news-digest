@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-01</title>
+<title>Morning News Digest — 2026-12-02</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,64 +95,72 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-01, Tuesday):
-  - Direct RSS/Atom fetching still blocked (curl: CONNECT tunnel 403; WebFetch: hosts not in allowed network domains). Fallback: WebSearch limited to each source's domain. Publish dates confirmed per item: MIT TR x2 Nov 30 (date in URL); CMSWire Deflection Fraud Nov 24 (byline date, 7 days); SRF Wintersession and Spain election Nov 30; SRF Bundesliga Sunday Nov 29.
-  - Used (3 core / 3 outside): MIT Technology Review x2, CMSWire; SRF Schweiz, SRF International, SRF Sport (Bundesliga).
-  - Skipped: MarTech.org: newest dated items found are Nov 13 (Invoca agent-measurement report) or older, Nov 26 roundup already shown. Adobe blog / Experience League: nothing dated within 2 weeks that was not already shown (Marketo Nov '26 release started Nov 6; AEM 2026.11.0 already shown). MeasureCamp: no new post (season ended with Zurich, page updated Nov 21). Kicker: only fixture/2. Bundesliga pages, no dated 1. Bundesliga article. BBC News / BBC Sport: search tool refuses bbc domains. SRF Estonia-border piece left out (publish date unclear).
-  - 6 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-02, Wednesday):
+  - Direct RSS/Atom fetching still blocked (curl: no connection; WebFetch: feed hosts not in allowed network domains). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
+  - Dates confirmed: MIT TR crypto Dec 1 (URL); MarTech email Dec 1 (byline per search); MarTech AI visibility Nov 30 (topic-page timestamp); CMSWire Crisler Dec 1 (article date); SRF Estonia border closure Dec 1 (closure took effect Dec 1, covered in 10 vor 10 Dec 1); SRF Frauen-Nati playoff match Dec 1; Kicker Kimmich ban ruled Tuesday Dec 1 (after Sat Nov 28 red card).
+  - Used (4 core / 3 outside): MIT Technology Review, MarTech.org x2, CMSWire; SRF International, SRF Sport, Kicker.
+  - Skipped: SRF Schweiz (politics): Bundesbudget/Shutdown and SVP-Bundesratsticket pieces found, but publish dates could not be confirmed. Adobe blog / Experience League: no release notes dated in the last 2 weeks (latest AEP notes Oct 27; Cloud Manager release planned Dec 3). MeasureCamp: no new post. BBC News / BBC Sport: bbc domains not reachable via the search tool. MIT TR Dec 1 sponsored "Insights" pieces left out (not editorial).
+  - 7 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Tuesday, December 1, 2026 · 6 articles</div>
+    <div class="date">Wednesday, December 2, 2026 · 7 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-erster-sessionstag-zu-ende-ahv-und-iv-werden-digitalisiert">
+  <article class="card" data-link="https://www.srf.ch/news/international/ukraine/grenze-zu-russland-warum-estland-seine-grenzen-zu-russland-schliesst">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-erster-sessionstag-zu-ende-ahv-und-iv-werden-digitalisiert">Wintersession eröffnet: Katja Christ erste grünliberale Nationalratspräsidentin, Salzmann präsidiert Ständerat</a></h3>
-    <div class="meta">SRF News – Schweiz · Nov 30, 2026</div>
-    <div class="why">outside / schweiz – Wintersession</div>
-    <p class="summary">Zum Auftakt der dreiwöchigen Wintersession wählte der Nationalrat die Baselbieter GLP-Politikerin Katja Christ zur höchsten Schweizerin – erstmals stellt die GLP dieses Amt. Im Ständerat übernimmt der Berner SVP-Vertreter Werner Salzmann, einstimmig gewählt. Inhaltlich einigten sich die Räte auf die Digitalisierung von AHV und IV, während die Debatte zur Rüstungsfinanzierung der Armee weitergeht.</p>
+    <h3><a href="https://www.srf.ch/news/international/ukraine/grenze-zu-russland-warum-estland-seine-grenzen-zu-russland-schliesst">Estland schliesst alle Grenzübergänge zu Russland</a></h3>
+    <div class="meta">SRF News – International · Dec 1, 2026</div>
+    <div class="why">outside / world – Estland / Russland</div>
+    <p class="summary">Seit dem 1. Dezember sind Estlands drei Grenzübergänge nach Russland für Fussgänger und Autos dicht. Auslöser ist ein vereitelter Brandanschlag auf einen Drohnenhersteller, hinter dem die estnischen Behörden den russischen Militärgeheimdienst GRU vermuten; mehrere Verdächtige wurden festgenommen. Wirtschaftlich sind die Übergänge kaum relevant, für die russischsprachige Bevölkerung im Grenzgebiet aber schon – Tallinn sieht sich als Frontstaat im hybriden Konflikt.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-quali-playoffs-hinspiel-0-1-nati-findet-keine-antwort-auf-oesterreichischen-geniestreich">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt">Rechtsruck in Spanien: Sánchez abgewählt, PP und Vox mit Mehrheit</a></h3>
-    <div class="meta">SRF News – International · Nov 30, 2026</div>
-    <div class="why">outside / world – Spanien</div>
-    <p class="summary">Bei den vorgezogenen Parlamentswahlen kommen die konservative Volkspartei von Alberto Núñez Feijóo und die rechtspopulistische Vox zusammen auf rund 186 Sitze, deutlich über der absoluten Mehrheit. Nach achteinhalb Jahren an der Regierung ist Pedro Sánchez damit abgewählt und tritt auch als Parteichef der Sozialisten zurück. Die Stimmbeteiligung war die höchste seit dem Ende der Franco-Diktatur; die Koalitionsdetails mit Vox gelten als Formsache.</p>
+    <h3><a href="https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-quali-playoffs-hinspiel-0-1-nati-findet-keine-antwort-auf-oesterreichischen-geniestreich">WM-Playoff: Frauen-Nati verliert Hinspiel gegen Österreich 0:1</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 1, 2026</div>
+    <div class="why">outside / sport – Frauen-Nati (Schweiz)</div>
+    <p class="summary">Vor Rekordkulisse im Berner Wankdorf war die Schweiz vor der Pause das aktivere Team, blieb aber ohne Tor. Kurz nach Wiederbeginn traf Sarah Gutmann für Österreich, danach fand die Nati kaum noch Lücken in der kompakten Abwehr. Captain Lia Wälti vermisste Dynamik, Trainer Navarro sieht das Duell noch offen – das Rückspiel folgt am Samstag in Wien.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss">
+  <article class="card" data-link="https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss">Bundesliga am Sonntag: Leverkusen dreht Partie in Dortmund, Rieder trifft per Freistoss</a></h3>
-    <div class="meta">SRF Sport – Fussball · Nov 29, 2026</div>
+    <h3><a href="https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel">DFB sperrt Kimmich für drei Ligaspiele – Bayern legt Einspruch ein</a></h3>
+    <div class="meta">Kicker – Bundesliga · Dec 1, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Leader Dortmund ging durch Nmecha früh in Führung, doch Schick und Equi Fernández drehten das Spiel für Leverkusen zum 2:1 – die erste Saisonniederlage des BVB. Dortmund bleibt Erster, hat aber nur noch einen Punkt Vorsprung auf Bayern und Freiburg. Der Schweizer Fabian Rieder verwandelte beim 4:0 von Augsburg in Hoffenheim einen direkten Freistoss.</p>
+    <p class="summary">Das DFB-Sportgericht hat Joshua Kimmich nach seiner Roten Karte vom Samstag in Hamburg für drei Bundesligaspiele gesperrt. Damit fehlt der Bayern-Captain in der Liga bis zur Winterpause, unter anderem gegen Paderborn; Pokal- und Champions-League-Spiele sind nicht betroffen. Sportvorstand Max Eberl kündigte Einspruch gegen das Urteil an.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/">AI has helped crack the No. 1 problem in math. What now?</a></h3>
-    <div class="meta">MIT Technology Review · Nov 30, 2026</div>
-    <div class="why">core / ai – AI &amp; science</div>
-    <p class="summary">The piece looks at the reported AI-assisted progress on the Riemann hypothesis, with Anthropic mathematician Levent Alpöge using Claude in the work, and at reactions from mathematicians such as Timothy Gowers. It asks what remains as a headline goal once the field's most famous open problem falls. The article also notes AI labs pivoting their ambitions towards drug discovery, where industry leaders remain sceptical about quick breakthroughs.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Anthropic's bombshell cryptography breakthrough is kind of fine, actually</a></h3>
+    <div class="meta">MIT Technology Review · Dec 1, 2026</div>
+    <div class="why">core / ai – AI &amp; security</div>
+    <p class="summary">Anthropic reported an algorithm that attacks some of the lattice math underpinning the post-quantum standards ML-KEM and ML-DSA faster than previously known methods. The piece puts the alarm in perspective: the speed-up only bites at very large key sizes, and an incident review group judged the new attack far costlier than earlier ones in practice. Today's deployed security is not considered at risk, but it is a sign of how AI-assisted research is starting to probe foundational infrastructure.</p>
   </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/">
+  <article class="card" data-link="https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/">AI learns from us. How can we learn from AI?</a></h3>
-    <div class="meta">MIT Technology Review · Nov 30, 2026</div>
-    <div class="why">core / ai – interpretability</div>
-    <p class="summary">In a book excerpt, Grace Huckins follows researchers trying to make AI-derived scientific results understandable to humans, as models start finding solutions too complex for experts to follow. Work on extracting concepts from neural networks suggests people can still learn from them, even when those concepts have no ready name in human language. A useful lens for anyone wondering how insight, not just output, gets transferred from models to teams.</p>
+    <h3><a href="https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/">Email marketing faces a reckoning with AI in 2027</a></h3>
+    <div class="meta">MarTech.org · Dec 1, 2026</div>
+    <div class="why">core / martech – email &amp; compliance</div>
+    <p class="summary">Constantine von Hoffman argues that generative AI makes campaigns cheap to produce but puts inbox placement, the reliability of engagement data and regulatory compliance under pressure. Expect stricter mailbox-provider authentication rules and larger fines next year. AI agents that send email on a brand's behalf add a new layer of compliance risk – relevant for anyone wiring agentic workflows into journey orchestration.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/contact-center/the-deflection-fraud-when-voice-bot-containment-hides-customer-churn/">
+  <article class="card" data-link="https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/contact-center/the-deflection-fraud-when-voice-bot-containment-hides-customer-churn/">The deflection fraud: when voice-bot containment hides customer churn</a></h3>
-    <div class="meta">CMSWire · Nov 24, 2026</div>
-    <div class="why">core / cx – AI measurement</div>
-    <p class="summary">The article argues that contact-center dashboards celebrating high bot containment can mask customers who simply gave up and later left. It proposes a 72-hour test: a contained call followed by contact on another channel or an account closure counts as a failure, not a success. It also suggests a net deflection value metric that subtracts churn and channel spillover from the savings – a measurement framing that maps neatly onto attribution work.</p>
+    <h3><a href="https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results/">Are we chasing AI visibility at the expense of business results?</a></h3>
+    <div class="meta">MarTech.org · Nov 30, 2026</div>
+    <div class="why">core / martech – measurement</div>
+    <p class="summary">Stephanie Trovato questions the rush to close every 'AI visibility' gap: citation counts and AI share-of-voice say little about whether the people seeing them are prospects or were influenced to buy. She recommends reporting those numbers next to conversions and revenue rather than in isolation. Visibility data should inform content decisions together with customer research and business priorities, not dictate them.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/who-owns-the-ai-after-the-work-is-automated/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/who-owns-the-ai-after-the-work-is-automated/">Who owns the AI after the work is automated?</a></h3>
+    <div class="meta">CMSWire · Dec 1, 2026</div>
+    <div class="why">core / cx – AI governance</div>
+    <p class="summary">Craig Crisler (SupportNinja) makes the case that automating a workflow with AI is only the start: someone still has to be accountable for how the system behaves once the people who did the work have moved on. The article calls for clear human ownership and ongoing oversight of automated processes. A useful framing for teams deciding who 'owns' agents running inside CX and marketing operations.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: MarTech.org, Adobe, MeasureCamp and Kicker had nothing new with a confirmed recent date, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: Swiss politics items had no confirmable publish date, Adobe and MeasureCamp had nothing new, and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>
