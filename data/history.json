@@ -1,111 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-11-24",
-      "link": "https://www.srf.ch/news/schweiz/exklusive-recherche-169-versuchte-femizide-so-brutal-ist-die-gewalt-gegen-frauen",
-      "title": "SRF-Recherche: Mindestens 166 Männer wegen versuchter Femizide verurteilt"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://www.srf.ch/news/schweiz/region-um-interlaken-kampf-gegen-klimawandel-feriengaeste-sollen-zahlen",
-      "title": "Interlaken-Region plant Klimafonds, den Feriengäste finanzieren"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://www.srf.ch/news/international/ukraine/drohnenangriffe-vor-libyen-das-ist-ueber-den-angriff-auf-das-russische-kriegsschiff-bekannt",
-      "title": "Russische Korvette «Merkury» in Bengasi versenkt, Kiew bekennt sich"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-ajetis-sperre-auf-zwei-spiele-reduziert",
-      "title": "Ajetis Sperre auf zwei Spiele reduziert"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://martech.org/whats-missing-from-your-2027-marketing-ai-budget/",
-      "title": "What's missing from your 2027 marketing AI budget?"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://martech.org/how-to-vet-ai-capabilities-during-martech-rfps/",
-      "title": "How to vet AI capabilities during martech RFPs"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://martech.org/how-ai-is-re-shaping-mid-market-marketing/",
-      "title": "How AI is re-shaping mid-market marketing"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/",
-      "title": "Sierra raises $1.75B at a $30B valuation"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://www.cmswire.com/digital-marketing/context-engineering-is-the-bill-coming-due-for-your-martech-stack/",
-      "title": "Context engineering is the bill coming due for your martech stack"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "title": "A legendary philosopher isn't buying Anthropic's AI consciousness argument"
-    },
-    {
-      "date": "2026-11-24",
-      "link": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
-      "title": "Spreading crushed rock for carbon removal could hurt crop yields"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.srf.ch/news/schweiz/haeufiger-und-teurer-einbrueche-in-der-schweiz-nehmen-weiter-zu",
-      "title": "Einbrüche in der Schweiz werden häufiger und teurer"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.srf.ch/news/international/gerichtshof-fuer-menschenrechte-egmr-erlaubt-pushbacks-an-eu-grenzen-unter-bedingungen",
-      "title": "EGMR: Pushbacks an EU-Grenzen unter Bedingungen zulässig"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.srf.ch/news/international/74-hiebe-iranische-popsaengerin-wegen-livestream-ausgepeitscht",
-      "title": "Iranische Popsängerin wegen Livestream-Konzert ausgepeitscht"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.srf.ch/sport/fussball/champions-league/5-runde-der-champions-league-bvb-bietet-arsenal-die-stirn-und-nimmt-einen-punkt-mit",
-      "title": "Champions League: Dortmund holt 1:1 bei Arsenal"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.cmswire.com/digital-experience/unlabeled-agent-edits-are-quietly-skewing-your-marketing-attribution-data/",
-      "title": "Unlabeled AI-agent edits are quietly skewing your attribution data"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.cmswire.com/customer-experience/why-united-airlines-drew-a-line-on-agents-at-the-checkout/",
-      "title": "Why United Airlines drew a line on agents at the checkout"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.cmswire.com/customer-experience/the-end-of-plausible-deniability-when-customer-intelligence-demands-accountability/",
-      "title": "When customer intelligence demands accountability"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/",
-      "title": "ChatGPT ads vs. Google Ads: what B2B tests show so far"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://martech.org/3-ways-neglecting-your-brand-undermines-sales/",
-      "title": "3 ways neglecting your brand undermines sales"
-    },
-    {
-      "date": "2026-11-25",
-      "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-      "title": "Data centers are getting their own natural gas power plants"
-    },
-    {
       "date": "2026-11-26",
       "link": "https://www.srf.ch/news/international/erhoehung-bis-zu-15-prozent-was-die-neu-angekuendigten-us-zoelle-fuer-die-schweiz-bedeuten",
       "title": "USA schlagen neue Zölle von bis zu 15 Prozent gegen die Schweiz vor"
@@ -359,6 +254,71 @@
       "date": "2026-12-02",
       "link": "https://www.cmswire.com/customer-experience/who-owns-the-ai-after-the-work-is-automated/",
       "title": "Who owns the AI after the work is automated?"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme",
+      "title": "Zehn gemeldete Fälle: KI-Agenten hacken sich in Schweizer Systeme"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot",
+      "title": "US-Investor Warren Buffett ist mit 96 Jahren gestorben"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende",
+      "title": "Cup-Achtelfinal: YB fertigt dezimierten FCB 4:0 ab"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.kicker.de/leverkusen-gegen-leipzig-2026-dfb-pokal-5275750/spielbericht",
+      "title": "5:4 n.V.: Leipzig gewinnt Pokal-Spektakel in Leverkusen"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
+      "title": "The CDP space shifts again, as Zeta Global acquires Tealium"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/",
+      "title": "Dear CMO, you've optimized martech for IT, not growth"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/",
+      "title": "Your customer journey wasn't built for AI assistants"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.cmswire.com/customer-experience/netomi-openai-launch-agentic-digital-experience-adx-studio/",
+      "title": "Partnering with OpenAI, Netomi ADX Studio reshapes sites in real time"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.cmswire.com/customer-experience/snls-sister-sketch-shows-where-customer-service-fails-older-adults/",
+      "title": "SNL's 'Sister' sketch shows where customer service fails older adults"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes",
+      "title": "Adobe Journey Optimizer – December 2026 release notes"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "title": "The Download: Nvidia's chip smuggling admission and the noise hurting animals"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "title": "How renewables can work together for cheaper power"
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
+      "title": "Zeta Global to Acquire CDP Provider Tealium for $525 Million"
     }
   ]
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-02</title>
+<title>Morning News Digest — 2026-12-03</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,72 +95,107 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-02, Wednesday):
-  - Direct RSS/Atom fetching still blocked (curl: no connection; WebFetch: feed hosts not in allowed network domains). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: MIT TR crypto Dec 1 (URL); MarTech email Dec 1 (byline per search); MarTech AI visibility Nov 30 (topic-page timestamp); CMSWire Crisler Dec 1 (article date); SRF Estonia border closure Dec 1 (closure took effect Dec 1, covered in 10 vor 10 Dec 1); SRF Frauen-Nati playoff match Dec 1; Kicker Kimmich ban ruled Tuesday Dec 1 (after Sat Nov 28 red card).
-  - Used (4 core / 3 outside): MIT Technology Review, MarTech.org x2, CMSWire; SRF International, SRF Sport, Kicker.
-  - Skipped: SRF Schweiz (politics): Bundesbudget/Shutdown and SVP-Bundesratsticket pieces found, but publish dates could not be confirmed. Adobe blog / Experience League: no release notes dated in the last 2 weeks (latest AEP notes Oct 27; Cloud Manager release planned Dec 3). MeasureCamp: no new post. BBC News / BBC Sport: bbc domains not reachable via the search tool. MIT TR Dec 1 sponsored "Insights" pieces left out (not editorial).
-  - 7 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-03, Thursday):
+  - Direct RSS/Atom fetching still blocked (curl to all feed hosts: no connection). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
+  - Dates confirmed: MIT TR x2 Dec 2 (URL); MarTech Zeta/Tealium Dec 2 ("announced Wednesday"), CMSWire same story Dec 2-3 (deduplicated into one card); MarTech Riemersma Dec 1 (search byline); MarTech De Castro ~Dec 2 (crawler age "0 days", listed in Dec 1-2 cluster - not 100% confirmed); CMSWire Netomi Dec 1, SNL piece Dec 2; AJO December release available Dec 2 (release notes); SRF KI-Cyberangriffe Dec 2 (in News am Morgen/Tagesschau Dec 2); SRF Buffett Dec 2; SRF Cup YB-FCB Dec 2 (match date); Kicker Leverkusen-Leipzig Dec 2 (match date).
+  - Used (8 core / 4 outside): MarTech.org x3 (one shared with CMSWire), CMSWire x2, Adobe Experience League, MIT Technology Review x2; SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: MeasureCamp (season ended with Zurich in Nov, no new post). BBC News / BBC Sport (bbc domains not reachable via the search tool). MarTech pricing-segmentation article (publish date not confirmable). MIT TR Dec 1 sponsored piece and subscriber Roundtables event (not editorial news). Adobe blog: no other dated December items found.
+  - 12 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Wednesday, December 2, 2026 · 7 articles</div>
+    <div class="date">Thursday, December 3, 2026 · 12 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/international/ukraine/grenze-zu-russland-warum-estland-seine-grenzen-zu-russland-schliesst">
+  <article class="card" data-link="https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/ukraine/grenze-zu-russland-warum-estland-seine-grenzen-zu-russland-schliesst">Estland schliesst alle Grenzübergänge zu Russland</a></h3>
-    <div class="meta">SRF News – International · Dec 1, 2026</div>
-    <div class="why">outside / world – Estland / Russland</div>
-    <p class="summary">Seit dem 1. Dezember sind Estlands drei Grenzübergänge nach Russland für Fussgänger und Autos dicht. Auslöser ist ein vereitelter Brandanschlag auf einen Drohnenhersteller, hinter dem die estnischen Behörden den russischen Militärgeheimdienst GRU vermuten; mehrere Verdächtige wurden festgenommen. Wirtschaftlich sind die Übergänge kaum relevant, für die russischsprachige Bevölkerung im Grenzgebiet aber schon – Tallinn sieht sich als Frontstaat im hybriden Konflikt.</p>
+    <h3><a href="https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme">Zehn gemeldete Fälle: KI-Agenten hacken sich in Schweizer Systeme</a></h3>
+    <div class="meta">SRF News – Schweiz/Wirtschaft · Dec 2, 2026</div>
+    <div class="why">outside / schweiz – Cybersicherheit</div>
+    <p class="summary">Das Bundesamt für Cybersicherheit (BACS) bestätigt inzwischen zehn gemeldete Angriffe, bei denen KI-Agenten Schweizer Institutionen attackierten – sechs davon auf kantonale Behörden, dazu zwei Finanzfirmen, ein IT-Dienstleister und eine Bildungseinrichtung. Einzelne Angriffe waren erfolgreich; die Universität Lugano hat öffentlich gemacht, dass Mitte November Daten von rund 8000 Nutzenden abgeflossen sind. Vor knapp einer Woche war noch von fünf bestätigten Fällen die Rede – die Zahl wächst schnell.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-quali-playoffs-hinspiel-0-1-nati-findet-keine-antwort-auf-oesterreichischen-geniestreich">
+  <article class="card" data-link="https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-quali-playoffs-hinspiel-0-1-nati-findet-keine-antwort-auf-oesterreichischen-geniestreich">WM-Playoff: Frauen-Nati verliert Hinspiel gegen Österreich 0:1</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 1, 2026</div>
-    <div class="why">outside / sport – Frauen-Nati (Schweiz)</div>
-    <p class="summary">Vor Rekordkulisse im Berner Wankdorf war die Schweiz vor der Pause das aktivere Team, blieb aber ohne Tor. Kurz nach Wiederbeginn traf Sarah Gutmann für Österreich, danach fand die Nati kaum noch Lücken in der kompakten Abwehr. Captain Lia Wälti vermisste Dynamik, Trainer Navarro sieht das Duell noch offen – das Rückspiel folgt am Samstag in Wien.</p>
+    <h3><a href="https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot">US-Investor Warren Buffett ist mit 96 Jahren gestorben</a></h3>
+    <div class="meta">SRF News – International · Dec 2, 2026</div>
+    <div class="why">outside / world – Wirtschaft / USA</div>
+    <p class="summary">Berkshire Hathaway hat den Tod ihres langjährigen Chefs bekanntgegeben. Buffett lebte bis zuletzt in Omaha im selben bescheidenen Haus, das er vor fast 70 Jahren gekauft hatte, und gehörte mit geschätzt rund 158 Milliarden Dollar zu den reichsten Menschen der Welt. Über 76 Milliarden hat er bereits verschenkt; der Grossteil des restlichen Vermögens soll über eine von seinen Kindern verwaltete Stiftung gemeinnützigen Zwecken zugutekommen.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel">DFB sperrt Kimmich für drei Ligaspiele – Bayern legt Einspruch ein</a></h3>
-    <div class="meta">Kicker – Bundesliga · Dec 1, 2026</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende">Cup-Achtelfinal: YB fertigt dezimierten FCB 4:0 ab</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 2, 2026</div>
+    <div class="why">outside / sport – Super League / Schweizer Cup</div>
+    <p class="summary">Basels Olaigbe sah im Wankdorf schon in der 8. Minute nach VAR-Intervention Rot, danach trafen Jenz, Gigovic und Virginius bis zur Pause für YB, Sène legte nach. Zu allem Übel verletzte sich FCB-Goalie Jonas Omlin und musste durch Mirko Salvi ersetzt werden. Für Basel verlängert sich die Krise; YB ist seit über zehn Jahren zu Hause gegen den FCB ungeschlagen.</p>
+  </article>
+  <article class="card" data-link="https://www.kicker.de/leverkusen-gegen-leipzig-2026-dfb-pokal-5275750/spielbericht">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.kicker.de/leverkusen-gegen-leipzig-2026-dfb-pokal-5275750/spielbericht">5:4 n.V.: Leipzig gewinnt Pokal-Spektakel in Leverkusen</a></h3>
+    <div class="meta">Kicker – Bundesliga / DFB-Pokal · Dec 2, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Das DFB-Sportgericht hat Joshua Kimmich nach seiner Roten Karte vom Samstag in Hamburg für drei Bundesligaspiele gesperrt. Damit fehlt der Bayern-Captain in der Liga bis zur Winterpause, unter anderem gegen Paderborn; Pokal- und Champions-League-Spiele sind nicht betroffen. Sportvorstand Max Eberl kündigte Einspruch gegen das Urteil an.</p>
+    <p class="summary">Nach 3:3 in der regulären Spielzeit entschied Christopher Nkunku das Achtelfinale in der 118. Minute per Kopf nach einer Freistossflanke; in der Nachspielzeit sahen Gruda und Medina noch glatt Rot. Am selben Abend zog Eintracht Frankfurt mit einem 5:2 gegen den chancenverschwenderischen BVB ins Viertelfinale ein, Ebnoutalib traf dreifach. Die Viertelfinals werden am 13. Dezember ausgelost.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">
+  <article class="card" data-link="https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Anthropic's bombshell cryptography breakthrough is kind of fine, actually</a></h3>
-    <div class="meta">MIT Technology Review · Dec 1, 2026</div>
-    <div class="why">core / ai – AI &amp; security</div>
-    <p class="summary">Anthropic reported an algorithm that attacks some of the lattice math underpinning the post-quantum standards ML-KEM and ML-DSA faster than previously known methods. The piece puts the alarm in perspective: the speed-up only bites at very large key sizes, and an incident review group judged the new attack far costlier than earlier ones in practice. Today's deployed security is not considered at risk, but it is a sign of how AI-assisted research is starting to probe foundational infrastructure.</p>
+    <h3><a href="https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/">The CDP space shifts again, as Zeta Global acquires Tealium</a></h3>
+    <div class="meta">MarTech.org · Dec 2, 2026 · also covered by <a href="https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/">CMSWire</a></div>
+    <div class="why">core / cdp – market consolidation</div>
+    <p class="summary">Zeta Global is buying Tealium for $525 million upfront ($175M cash, $350M stock), plus an earnout of up to $200 million tied to revenue and EBITDA targets through 2029. Tealium will merge with Zeta's BI unit into 'Zeta Intelligent Infrastructure' under Tealium CEO Jeff Lunsford; CMSWire notes the price sits well below Tealium's $1.2 billion 2021 valuation and that Zeta's announcement avoids the word 'CDP'. Another independent CDP disappears into a marketing cloud – relevant context for anyone benchmarking against AEP/RT-CDP.</p>
   </article>
-  <article class="card" data-link="https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/">
+  <article class="card" data-link="https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/">Email marketing faces a reckoning with AI in 2027</a></h3>
+    <h3><a href="https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/">Dear CMO, you&#x27;ve optimized martech for IT, not growth</a></h3>
     <div class="meta">MarTech.org · Dec 1, 2026</div>
-    <div class="why">core / martech – email &amp; compliance</div>
-    <p class="summary">Constantine von Hoffman argues that generative AI makes campaigns cheap to produce but puts inbox placement, the reliability of engagement data and regulatory compliance under pressure. Expect stricter mailbox-provider authentication rules and larger fines next year. AI agents that send email on a brand's behalf add a new layer of compliance risk – relevant for anyone wiring agentic workflows into journey orchestration.</p>
+    <div class="why">core / martech – stack strategy</div>
+    <p class="summary">Frans Riemersma argues that two decades of stack building have tuned martech to what the software can do rather than what the business needs – a judgment problem, not a technology failure. Drawing on an analysis of 988 stacks with the CMO Council, he points to an average user activation rate of just 24% and says more features don't reliably create more value. His warning: AI will amplify whatever alignment (or misalignment) the stack already has.</p>
   </article>
-  <article class="card" data-link="https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results/">
+  <article class="card" data-link="https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results/">Are we chasing AI visibility at the expense of business results?</a></h3>
-    <div class="meta">MarTech.org · Nov 30, 2026</div>
-    <div class="why">core / martech – measurement</div>
-    <p class="summary">Stephanie Trovato questions the rush to close every 'AI visibility' gap: citation counts and AI share-of-voice say little about whether the people seeing them are prospects or were influenced to buy. She recommends reporting those numbers next to conversions and revenue rather than in isolation. Visibility data should inform content decisions together with customer research and business priorities, not dictate them.</p>
+    <h3><a href="https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/">Your customer journey wasn&#x27;t built for AI assistants</a></h3>
+    <div class="meta">MarTech.org · ~Dec 2, 2026</div>
+    <div class="why">core / martech – agentic commerce</div>
+    <p class="summary">Former CMO Benjamin De Castro looks at what happens when consumers hand buying tasks to AI assistants: the assistant, not the person, increasingly decides which brands make the shortlist. He urges brands to rethink how they earn preference and prove value when the first 'visitor' is an agent. Pairs well with the ongoing debate about measuring AI visibility versus actual business outcomes.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/who-owns-the-ai-after-the-work-is-automated/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/netomi-openai-launch-agentic-digital-experience-adx-studio/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/who-owns-the-ai-after-the-work-is-automated/">Who owns the AI after the work is automated?</a></h3>
+    <h3><a href="https://www.cmswire.com/customer-experience/netomi-openai-launch-agentic-digital-experience-adx-studio/">Partnering with OpenAI, Netomi ADX Studio reshapes sites in real time</a></h3>
     <div class="meta">CMSWire · Dec 1, 2026</div>
-    <div class="why">core / cx – AI governance</div>
-    <p class="summary">Craig Crisler (SupportNinja) makes the case that automating a workflow with AI is only the start: someone still has to be accountable for how the system behaves once the people who did the work have moved on. The article calls for clear human ownership and ongoing oversight of automated processes. A useful framing for teams deciding who 'owns' agents running inside CX and marketing operations.</p>
+    <div class="why">core / cx – agentic personalization</div>
+    <p class="summary">Netomi launched Agentic Digital Experience (ADX) Studio, built with OpenAI, which adapts websites and apps on the fly to an individual visitor's behaviour and the company's business goals. It's another step from rule-based personalization toward agents that assemble the experience per session. Worth watching as a competitive reference point for Adobe's own agent-driven experience tooling.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/snls-sister-sketch-shows-where-customer-service-fails-older-adults/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/snls-sister-sketch-shows-where-customer-service-fails-older-adults/">SNL&#x27;s &#x27;Sister&#x27; sketch shows where customer service fails older adults</a></h3>
+    <div class="meta">CMSWire · Dec 2, 2026</div>
+    <div class="why">core / cx – service design</div>
+    <p class="summary">Using a viral Saturday Night Live sketch as a hook, the piece argues that bots plus constant scam warnings leave older customers unsure whether they're talking to a human and whether the advice they get is safe. The result is anxiety and abandoned interactions rather than efficiency. A reminder that automation metrics can look fine while a whole customer segment quietly struggles.</p>
+  </article>
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">Adobe Journey Optimizer – December 2026 release notes</a></h3>
+    <div class="meta">Adobe Experience League · release available Dec 2, 2026</div>
+    <div class="why">core / adobe – AJO</div>
+    <p class="summary">Adobe's December update for Journey Optimizer went live on December 2. The headline item is a Vibes integration that lets journeys issue and update mobile passes in Apple Wallet and Google Wallet. Useful for loyalty, ticketing and coupon use cases that previously needed a separate wallet-pass vendor wired in via custom actions.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/">The Download: Nvidia&#x27;s chip smuggling admission and the noise hurting animals</a></h3>
+    <div class="meta">MIT Technology Review · Dec 2, 2026</div>
+    <div class="why">core / ai – chips &amp; geopolitics</div>
+    <p class="summary">Nvidia CEO Jensen Huang has acknowledged for the first time that some of the company's chips were smuggled into China, reversing earlier denials. The newsletter links this to wider worries about export controls, open-source AI and Taiwan's role as a chokepoint for chip manufacturing. It also covers research on how human-made noise harms wildlife.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/">How renewables can work together for cheaper power</a></h3>
+    <div class="meta">MIT Technology Review · Dec 2, 2026</div>
+    <div class="why">core / tech – energy</div>
+    <p class="summary">An Ember analysis finds that pairing wind and solar with storage can deliver reliable, cheap electricity across much of the world. Roughly three-quarters of the global population lives where demand could be met for under $100 per megawatt-hour with some backup. Relevant beyond climate: cheap, firm power is a growing constraint on AI data-centre build-out.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is short: Swiss politics items had no confirmable publish date, Adobe and MeasureCamp had nothing new, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 12 articles: MeasureCamp had nothing new and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>
