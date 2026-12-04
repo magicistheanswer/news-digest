@@ -1,61 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-11-26",
-      "link": "https://www.srf.ch/news/international/erhoehung-bis-zu-15-prozent-was-die-neu-angekuendigten-us-zoelle-fuer-die-schweiz-bedeuten",
-      "title": "USA schlagen neue Zölle von bis zu 15 Prozent gegen die Schweiz vor"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.srf.ch/news/international/schweizer-buero-in-nordkorea-nordkorea-weist-schweizer-diplomaten-aus-und-schliesst-vertretung",
-      "title": "Nordkorea weist Schweizer Diplomaten aus und schliesst das Büro in Pjöngjang"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.srf.ch/sport/fussball/champions-league/champions-league-round-up-sommer-fehler-leitet-bruegge-niederlage-ein-psg-gibt-punkte-ab",
-      "title": "Champions League: Sommer-Fehler bei Brügges 0:3, Inter schlägt Stuttgart"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.srf.ch/sport/fussball/champions-league/5-runde-der-champions-league-horror-eigentor-von-pavlovic-bayern-verliert-in-lille",
-      "title": "Bayern verliert nach Pavlovic-Eigentor in Lille"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.cmswire.com/digital-experience/acquia-says-attackers-may-have-copied-configuration-data-customer-credentials/",
-      "title": "Acquia: attackers may have copied configuration data and customer credentials"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.cmswire.com/web-cms/replatforming-a-cms-in-the-age-of-ai-what-has-actually-changed/",
-      "title": "The CMS migration decisions engineers and editors still have to own"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.cmswire.com/customer-experience/what-kevin-durants-austin-sports-club-teaches-brands-about-cx/",
-      "title": "Austin Sports Club shows brands how to fix what customers tolerate"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/",
-      "title": "The more AI can do, the more marketers need to know"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/",
-      "title": "How to create expert content your competitors can't copy"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "title": "AI is straining America's open-records systems"
-    },
-    {
-      "date": "2026-11-26",
-      "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-      "title": "The Download: AI tool used to breach US spy agencies, and fighting permafrost fires"
-    },
-    {
       "date": "2026-11-27",
       "link": "https://www.srf.ch/news/schweiz/nach-vierjaehriger-blockade-schweiz-fuehrt-erste-asylsuchende-nach-italien-zurueck",
       "title": "Nach vier Jahren Blockade: Schweiz schafft erste Asylsuchende nach Italien zurück"
@@ -319,6 +264,56 @@
       "date": "2026-12-03",
       "link": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
       "title": "Zeta Global to Acquire CDP Provider Tealium for $525 Million"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-nationalrat-lehnt-bundesbudget-2027-ab",
+      "title": "Nationalrat lehnt das Bundesbudget 2027 ab"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.srf.ch/news/international/ukraine/solidaritaet-mit-der-ukraine-was-sagt-die-ukrainische-bevoelkerung-zum-schwindenden-rueckhalt",
+      "title": "Experte: «Die Ukrainer sehen keine Alternative zum Weiterkämpfen»"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.srf.ch/sport/fussball/schweizer-cup/letzter-cup-achtelfinal-servette-sorgt-frueh-fuer-klare-verhaeltnisse-und-ist-weiter",
+      "title": "Cup-Achtelfinal: Servette siegt 3:0 bei Xamax"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel",
+      "title": "Bayern vor Paderborn: Kompanys Optionen für den Schlussspurt"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://blog.adobe.com/en/publish/2026/12/01/building-the-next-chapter-of-adobe",
+      "title": "Building the next chapter of Adobe"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.cmswire.com/customer-experience/salesforce-openai-launch-chatgptforce-integration/",
+      "title": "Salesforce ChatGPTforce brings CRM into ChatGPT"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.cmswire.com/the-wire/chris-andrew-named-sitecores-next-chief-product-officer/",
+      "title": "Chris Andrew named Sitecore's next Chief Product Officer"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/",
+      "title": "3 opportunities to close the AI value gap in marketing"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/",
+      "title": "What it really costs to reach someone else's audience"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "title": "The Download: A renewables power couple and encryption alarm bells"
     }
   ]
 }

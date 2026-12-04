@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-03</title>
+<title>Morning News Digest — 2026-12-04</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,107 +95,93 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-03, Thursday):
-  - Direct RSS/Atom fetching still blocked (curl to all feed hosts: no connection). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: MIT TR x2 Dec 2 (URL); MarTech Zeta/Tealium Dec 2 ("announced Wednesday"), CMSWire same story Dec 2-3 (deduplicated into one card); MarTech Riemersma Dec 1 (search byline); MarTech De Castro ~Dec 2 (crawler age "0 days", listed in Dec 1-2 cluster - not 100% confirmed); CMSWire Netomi Dec 1, SNL piece Dec 2; AJO December release available Dec 2 (release notes); SRF KI-Cyberangriffe Dec 2 (in News am Morgen/Tagesschau Dec 2); SRF Buffett Dec 2; SRF Cup YB-FCB Dec 2 (match date); Kicker Leverkusen-Leipzig Dec 2 (match date).
-  - Used (8 core / 4 outside): MarTech.org x3 (one shared with CMSWire), CMSWire x2, Adobe Experience League, MIT Technology Review x2; SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: MeasureCamp (season ended with Zurich in Nov, no new post). BBC News / BBC Sport (bbc domains not reachable via the search tool). MarTech pricing-segmentation article (publish date not confirmable). MIT TR Dec 1 sponsored piece and subscriber Roundtables event (not editorial news). Adobe blog: no other dated December items found.
-  - 12 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-04, Friday):
+  - Direct RSS/Atom fetching still blocked (curl and WebFetch to all feed hosts fail: no connection / DNS not allowed). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
+  - Dates confirmed: MIT TR Download Dec 3 (URL); Adobe blog Dec 1 (URL); CMSWire ChatGPTforce Dec 3 ("on Dec. 3 announced"), Sitecore CPO Dec 3 (press release date); MarTech MAICON column Dec 3 (search listing); MarTech borrowed-audience ~Dec 3 (crawler age "1 day", not 100% confirmed); SRF Budget Dec 3 (Nationalrat vote / Tagesschau Dec 3); SRF Ukraine Dec 3 (Nato meeting coverage Dec 3); SRF Servette Dec 3 (match date); Kicker Bayern preview ~Dec 3 (preview of Fri Dec 4 match, article id after the Dec 2 pieces).
+  - Used (6 core / 4 outside): Adobe Blog, CMSWire x2, MarTech.org x2, MIT Technology Review; SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: MeasureCamp (no new post). BBC News / BBC Sport (bbc domains not accessible via the search tool). MarTech "latest AI-powered martech news" roundup (same URL already shown Nov 27). CMSWire Black Friday piece and Adobe Target/AJO release notes (already shown this week). MIT TR Dec 3 Insights pieces (sponsored / custom content). MarTech "Why AI-driven creative is failing" (conflicting dates). CMSWire Genesys ARR press release (low value, date unconfirmed). Kicker Kimmich-Sperre follow-ups (same story shown Dec 2). SRF Nvidia/Huang Congress piece (overlaps with yesterday's Nvidia item).
+  - 10 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Thursday, December 3, 2026 · 12 articles</div>
+    <div class="date">Friday, December 4, 2026 · 10 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-nationalrat-lehnt-bundesbudget-2027-ab">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme">Zehn gemeldete Fälle: KI-Agenten hacken sich in Schweizer Systeme</a></h3>
-    <div class="meta">SRF News – Schweiz/Wirtschaft · Dec 2, 2026</div>
-    <div class="why">outside / schweiz – Cybersicherheit</div>
-    <p class="summary">Das Bundesamt für Cybersicherheit (BACS) bestätigt inzwischen zehn gemeldete Angriffe, bei denen KI-Agenten Schweizer Institutionen attackierten – sechs davon auf kantonale Behörden, dazu zwei Finanzfirmen, ein IT-Dienstleister und eine Bildungseinrichtung. Einzelne Angriffe waren erfolgreich; die Universität Lugano hat öffentlich gemacht, dass Mitte November Daten von rund 8000 Nutzenden abgeflossen sind. Vor knapp einer Woche war noch von fünf bestätigten Fällen die Rede – die Zahl wächst schnell.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-nationalrat-lehnt-bundesbudget-2027-ab">Nationalrat lehnt das Bundesbudget 2027 ab</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 3, 2026</div>
+    <div class="why">outside / schweiz – Wintersession</div>
+    <p class="summary">Nach einer Marathondebatte hat der Nationalrat den Voranschlag 2027 mit 113 zu 65 Stimmen bei sieben Enthaltungen verworfen – eine unheilige Allianz aus SVP (will tiefere Ausgaben, etwa bei Entwicklungshilfe und Asyl) sowie SP und Grünen (wollen mehr Geld für Klima und Entwicklungszusammenarbeit). Endgültig gescheitert ist das Budget damit noch nicht: Nun ist der Ständerat am Zug, dessen Finanzkommission den Voranschlag klar unterstützt. Lehnen beide Räte ab, müsste der Bundesrat ein Notbudget vorlegen – ein Novum.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot">
+  <article class="card" data-link="https://www.srf.ch/news/international/ukraine/solidaritaet-mit-der-ukraine-was-sagt-die-ukrainische-bevoelkerung-zum-schwindenden-rueckhalt">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot">US-Investor Warren Buffett ist mit 96 Jahren gestorben</a></h3>
-    <div class="meta">SRF News – International · Dec 2, 2026</div>
-    <div class="why">outside / world – Wirtschaft / USA</div>
-    <p class="summary">Berkshire Hathaway hat den Tod ihres langjährigen Chefs bekanntgegeben. Buffett lebte bis zuletzt in Omaha im selben bescheidenen Haus, das er vor fast 70 Jahren gekauft hatte, und gehörte mit geschätzt rund 158 Milliarden Dollar zu den reichsten Menschen der Welt. Über 76 Milliarden hat er bereits verschenkt; der Grossteil des restlichen Vermögens soll über eine von seinen Kindern verwaltete Stiftung gemeinnützigen Zwecken zugutekommen.</p>
+    <h3><a href="https://www.srf.ch/news/international/ukraine/solidaritaet-mit-der-ukraine-was-sagt-die-ukrainische-bevoelkerung-zum-schwindenden-rueckhalt">Experte: «Die Ukrainer sehen keine Alternative zum Weiterkämpfen»</a></h3>
+    <div class="meta">SRF News – International · Dec 3, 2026</div>
+    <div class="why">outside / world – Ukraine / Nato</div>
+    <p class="summary">Nachdem ein Nato-Treffen ohne neue Hilfszusagen für Kiew zu Ende ging, fragt SRF, wie die Ukraine die bröckelnde westliche Unterstützung wahrnimmt. ORF-Korrespondent Christian Wehrschütz sagt, ohne verlässliche Sicherheitsgarantien gegen einen erneuten russischen Angriff sähen die Menschen schlicht keine andere Option, als weiterzukämpfen. SRF-Diplomatiekorrespondent Fredy Gsteiger nennt drei Gründe für die Ukraine-Müdigkeit im Westen: Friedenssehnsucht, hohe Kosten und politische Verschiebungen in Europa.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/schweizer-cup/letzter-cup-achtelfinal-servette-sorgt-frueh-fuer-klare-verhaeltnisse-und-ist-weiter">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende">Cup-Achtelfinal: YB fertigt dezimierten FCB 4:0 ab</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 2, 2026</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/schweizer-cup/letzter-cup-achtelfinal-servette-sorgt-frueh-fuer-klare-verhaeltnisse-und-ist-weiter">Cup-Achtelfinal: Servette siegt 3:0 bei Xamax</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 3, 2026</div>
     <div class="why">outside / sport – Super League / Schweizer Cup</div>
-    <p class="summary">Basels Olaigbe sah im Wankdorf schon in der 8. Minute nach VAR-Intervention Rot, danach trafen Jenz, Gigovic und Virginius bis zur Pause für YB, Sène legte nach. Zu allem Übel verletzte sich FCB-Goalie Jonas Omlin und musste durch Mirko Salvi ersetzt werden. Für Basel verlängert sich die Krise; YB ist seit über zehn Jahren zu Hause gegen den FCB ungeschlagen.</p>
+    <p class="summary">Servette hat den letzten Cup-Achtelfinal schon vor der Pause entschieden: Samuel Mraz traf doppelt, Jesper Karlsson erhöhte nach rund einer halben Stunde auf 3:0. Xamax kam nach dem Seitenwechsel nur noch zu einem Lattentreffer. Im Viertelfinal Anfang Februar empfangen die Genfer Lausanne-Sport zum Westschweizer Derby.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/leverkusen-gegen-leipzig-2026-dfb-pokal-5275750/spielbericht">
+  <article class="card" data-link="https://www.kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/leverkusen-gegen-leipzig-2026-dfb-pokal-5275750/spielbericht">5:4 n.V.: Leipzig gewinnt Pokal-Spektakel in Leverkusen</a></h3>
-    <div class="meta">Kicker – Bundesliga / DFB-Pokal · Dec 2, 2026</div>
+    <h3><a href="https://www.kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel">Bayern vor Paderborn: Kompanys Optionen für den Schlussspurt</a></h3>
+    <div class="meta">Kicker – Bundesliga · ~Dec 3, 2026 (Vorschau aufs Freitagsspiel)</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Nach 3:3 in der regulären Spielzeit entschied Christopher Nkunku das Achtelfinale in der 118. Minute per Kopf nach einer Freistossflanke; in der Nachspielzeit sahen Gruda und Medina noch glatt Rot. Am selben Abend zog Eintracht Frankfurt mit einem 5:2 gegen den chancenverschwenderischen BVB ins Viertelfinale ein, Ebnoutalib traf dreifach. Die Viertelfinals werden am 13. Dezember ausgelost.</p>
+    <p class="summary">Vor dem Heimspiel gegen Aufsteiger Paderborn am Freitagabend gehen die Bayern trotz Personalsorgen als klarer Favorit ins Spiel. Kimmich sitzt das erste Spiel seiner Rotsperre ab, Urbig fällt mit einer Schädelprellung aus, sodass Routinier Ulreich ins Tor rückt; hinter Upamecano steht ein Fragezeichen. Paderborn reist mit Rückenwind an – zuletzt gab es ein 8:1 gegen Schalke.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/">
+  <article class="card" data-link="https://blog.adobe.com/en/publish/2026/12/01/building-the-next-chapter-of-adobe">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/">The CDP space shifts again, as Zeta Global acquires Tealium</a></h3>
-    <div class="meta">MarTech.org · Dec 2, 2026 · also covered by <a href="https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/">CMSWire</a></div>
-    <div class="why">core / cdp – market consolidation</div>
-    <p class="summary">Zeta Global is buying Tealium for $525 million upfront ($175M cash, $350M stock), plus an earnout of up to $200 million tied to revenue and EBITDA targets through 2029. Tealium will merge with Zeta's BI unit into 'Zeta Intelligent Infrastructure' under Tealium CEO Jeff Lunsford; CMSWire notes the price sits well below Tealium's $1.2 billion 2021 valuation and that Zeta's announcement avoids the word 'CDP'. Another independent CDP disappears into a marketing cloud – relevant context for anyone benchmarking against AEP/RT-CDP.</p>
+    <h3><a href="https://blog.adobe.com/en/publish/2026/12/01/building-the-next-chapter-of-adobe">Building the next chapter of Adobe</a></h3>
+    <div class="meta">Adobe Blog · Dec 1, 2026</div>
+    <div class="why">core / adobe – leadership</div>
+    <p class="summary">On his first day as Adobe's president and CEO, Anil Chakravarthy – who previously ran the Digital Experience / Customer Experience Orchestration business – set out his leadership team, naming eight executives who report to him directly. Shantanu Narayen moves to executive chair. Chakravarthy frames Adobe's ambition around Creativity, Productivity and Customer Experience Orchestration in the agentic-AI era and will present the FY27 strategy at the company kickoff on December 15 – worth watching for what it means for the Experience Cloud roadmap.</p>
   </article>
-  <article class="card" data-link="https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/salesforce-openai-launch-chatgptforce-integration/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/">Dear CMO, you&#x27;ve optimized martech for IT, not growth</a></h3>
-    <div class="meta">MarTech.org · Dec 1, 2026</div>
-    <div class="why">core / martech – stack strategy</div>
-    <p class="summary">Frans Riemersma argues that two decades of stack building have tuned martech to what the software can do rather than what the business needs – a judgment problem, not a technology failure. Drawing on an analysis of 988 stacks with the CMO Council, he points to an average user activation rate of just 24% and says more features don't reliably create more value. His warning: AI will amplify whatever alignment (or misalignment) the stack already has.</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/salesforce-openai-launch-chatgptforce-integration/">Salesforce ChatGPTforce brings CRM into ChatGPT</a></h3>
+    <div class="meta">CMSWire · Dec 3, 2026</div>
+    <div class="why">core / martech – CRM &amp; agents</div>
+    <p class="summary">Salesforce and OpenAI announced ChatGPTforce, which pipes Salesforce customer data, workflows and agents straight into ChatGPT via a revamped plugin built on Salesforce's new MCP server, plus Tableau and MuleSoft hooks. In return, Salesforce is rolling out ChatGPT Enterprise and Codex internally. It's another sign that enterprise platforms want to live inside the AI assistant rather than compete with it – a pattern Adobe is pursuing too.</p>
   </article>
-  <article class="card" data-link="https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/">
+  <article class="card" data-link="https://www.cmswire.com/the-wire/chris-andrew-named-sitecores-next-chief-product-officer/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/">Your customer journey wasn&#x27;t built for AI assistants</a></h3>
-    <div class="meta">MarTech.org · ~Dec 2, 2026</div>
-    <div class="why">core / martech – agentic commerce</div>
-    <p class="summary">Former CMO Benjamin De Castro looks at what happens when consumers hand buying tasks to AI assistants: the assistant, not the person, increasingly decides which brands make the shortlist. He urges brands to rethink how they earn preference and prove value when the first 'visitor' is an agent. Pairs well with the ongoing debate about measuring AI visibility versus actual business outcomes.</p>
+    <h3><a href="https://www.cmswire.com/the-wire/chris-andrew-named-sitecores-next-chief-product-officer/">Chris Andrew named Sitecore&#x27;s next Chief Product Officer</a></h3>
+    <div class="meta">CMSWire (The Wire) · Dec 3, 2026</div>
+    <div class="why">core / martech – DXP vendors</div>
+    <p class="summary">Sitecore has appointed Chris Andrew, co-founder and CEO of AI-visibility startup Scrunch, as its next CPO, with Scrunch co-founder Robert MacCloy becoming CTO; current product chief Danny Robinson leaves at year-end. Bringing in founders from an AI-search/visibility company signals where Sitecore wants its DXP roadmap to go. Relevant context when comparing AEM and competing DXPs.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/netomi-openai-launch-agentic-digital-experience-adx-studio/">
+  <article class="card" data-link="https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/netomi-openai-launch-agentic-digital-experience-adx-studio/">Partnering with OpenAI, Netomi ADX Studio reshapes sites in real time</a></h3>
-    <div class="meta">CMSWire · Dec 1, 2026</div>
-    <div class="why">core / cx – agentic personalization</div>
-    <p class="summary">Netomi launched Agentic Digital Experience (ADX) Studio, built with OpenAI, which adapts websites and apps on the fly to an individual visitor's behaviour and the company's business goals. It's another step from rule-based personalization toward agents that assemble the experience per session. Worth watching as a competitive reference point for Adobe's own agent-driven experience tooling.</p>
+    <h3><a href="https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/">3 opportunities to close the AI value gap in marketing</a></h3>
+    <div class="meta">MarTech.org · Dec 3, 2026</div>
+    <div class="why">core / analytics – AI value</div>
+    <p class="summary">Mike Ruff's takeaways from MAICON start from a stark gap: most organisations now use AI, but only a small minority report meaningful financial value from it. He argues hands-on AI work no longer needs engineering skills, that the adoption-vs-value gap is itself an opportunity, and that measurement becomes more important, not less. One idea for analytics teams: let AI write and run the analysis code while humans validate the logic – turning days of work into hours.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/snls-sister-sketch-shows-where-customer-service-fails-older-adults/">
+  <article class="card" data-link="https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/snls-sister-sketch-shows-where-customer-service-fails-older-adults/">SNL&#x27;s &#x27;Sister&#x27; sketch shows where customer service fails older adults</a></h3>
-    <div class="meta">CMSWire · Dec 2, 2026</div>
-    <div class="why">core / cx – service design</div>
-    <p class="summary">Using a viral Saturday Night Live sketch as a hook, the piece argues that bots plus constant scam warnings leave older customers unsure whether they're talking to a human and whether the advice they get is safe. The result is anxiety and abandoned interactions rather than efficiency. A reminder that automation metrics can look fine while a whole customer segment quietly struggles.</p>
+    <h3><a href="https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/">What it really costs to reach someone else&#x27;s audience</a></h3>
+    <div class="meta">MarTech.org · ~Dec 3, 2026</div>
+    <div class="why">core / martech – channel strategy</div>
+    <p class="summary">The piece compares three ways of 'borrowing' attention – influencer partnerships, PR and native advertising – and the trade-off each makes between credibility and control. Earned and influencer reach tends to be more trusted but harder to steer; paid placements are controllable but discounted by audiences. It closes with five questions to ask before investing in someone else's audience.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">Adobe Journey Optimizer – December 2026 release notes</a></h3>
-    <div class="meta">Adobe Experience League · release available Dec 2, 2026</div>
-    <div class="why">core / adobe – AJO</div>
-    <p class="summary">Adobe's December update for Journey Optimizer went live on December 2. The headline item is a Vibes integration that lets journeys issue and update mobile passes in Apple Wallet and Google Wallet. Useful for loyalty, ticketing and coupon use cases that previously needed a separate wallet-pass vendor wired in via custom actions.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/">The Download: Nvidia&#x27;s chip smuggling admission and the noise hurting animals</a></h3>
-    <div class="meta">MIT Technology Review · Dec 2, 2026</div>
-    <div class="why">core / ai – chips &amp; geopolitics</div>
-    <p class="summary">Nvidia CEO Jensen Huang has acknowledged for the first time that some of the company's chips were smuggled into China, reversing earlier denials. The newsletter links this to wider worries about export controls, open-source AI and Taiwan's role as a chokepoint for chip manufacturing. It also covers research on how human-made noise harms wildlife.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/">How renewables can work together for cheaper power</a></h3>
-    <div class="meta">MIT Technology Review · Dec 2, 2026</div>
-    <div class="why">core / tech – energy</div>
-    <p class="summary">An Ember analysis finds that pairing wind and solar with storage can deliver reliable, cheap electricity across much of the world. Roughly three-quarters of the global population lives where demand could be met for under $100 per megawatt-hour with some backup. Relevant beyond climate: cheap, firm power is a growing constraint on AI data-centre build-out.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/">The Download: A renewables power couple and encryption alarm bells</a></h3>
+    <div class="meta">MIT Technology Review · Dec 3, 2026</div>
+    <div class="why">core / ai – security &amp; policy</div>
+    <p class="summary">The NSA says AI labs have privately flagged new weaknesses in encryption, and eight companies including Apple and Google co-signed a warning – though officials stress there is no immediate, widespread threat. The newsletter also notes the NAACP threatening lawsuits against three AI firms over data-centre pollution and Bernie Sanders calling AI a national emergency. A useful snapshot of how AI risk is moving from theory to policy fights.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 12 articles: MeasureCamp had nothing new and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 10 articles: only items from the last few days made the cut, MeasureCamp had nothing new and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>
