@@ -1,46 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-11-27",
-      "link": "https://www.srf.ch/news/schweiz/nach-vierjaehriger-blockade-schweiz-fuehrt-erste-asylsuchende-nach-italien-zurueck",
-      "title": "Nach vier Jahren Blockade: Schweiz schafft erste Asylsuchende nach Italien zurück"
-    },
-    {
-      "date": "2026-11-27",
-      "link": "https://www.srf.ch/news/international/hybrider-krieg-wie-russland-europa-immer-staerker-unter-druck-setzt",
-      "title": "Hybrider Krieg: Wie Russland Europa immer stärker unter Druck setzt"
-    },
-    {
-      "date": "2026-11-27",
-      "link": "https://www.srf.ch/sport/fussball/conference-league/conference-league-4-runde-lugano-muss-gegen-jablonec-erstmals-als-verlierer-vom-platz",
-      "title": "Lugano verliert in Jablonec erstmals in der Conference League"
-    },
-    {
-      "date": "2026-11-27",
-      "link": "https://www.srf.ch/sport/fussball/conference-league/conference-league-4-runde-ajax-eine-nummer-zu-gross-fuer-den-fc-thun",
-      "title": "Ajax eine Nummer zu gross für den FC Thun"
-    },
-    {
-      "date": "2026-11-27",
-      "link": "https://experienceleague.adobe.com/en/docs/target/using/release-notes/release-notes",
-      "title": "Adobe Target 26.11.1 puts Coworker into the Activities list"
-    },
-    {
-      "date": "2026-11-27",
-      "link": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
-      "title": "AI-powered martech releases: MCP servers everywhere"
-    },
-    {
-      "date": "2026-11-27",
-      "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "title": "The next generation of bionic hands is here, and they can feel"
-    },
-    {
-      "date": "2026-11-27",
-      "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "title": "The Download: FCC clears a million SpaceX data-center satellites"
-    },
-    {
       "date": "2026-11-28",
       "link": "https://www.srf.ch/news/schweiz/arena-zu-bundesbudget-2027-schon-vor-dem-showdown-im-parlament-fliegen-die-fetzen",
       "title": "«Arena» zum Bundesbudget 2027: Schon vor dem Showdown fliegen die Fetzen"
@@ -314,6 +274,61 @@
       "date": "2026-12-04",
       "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
       "title": "The Download: A renewables power couple and encryption alarm bells"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf",
+      "title": "Europarat fordert von der Schweiz mehr Klimaschutz"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.srf.ch/news/international/nach-protesten-unabhaengigkeitskonflikt-in-west-papua-eskaliert-dutzende-tote",
+      "title": "Unabhängigkeitskonflikt in West-Papua eskaliert"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/spielbericht",
+      "title": "Bayern – Paderborn 1:0: Ulreich rettet den knappen Sieg"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/",
+      "title": "MOps must move from context to coherence in 2027"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/",
+      "title": "AI can predict customer behavior, but can your organization act on it?"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/",
+      "title": "Consumers want the human touch from brands more than ever"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.cmswire.com/digital-experience/is-your-own-content-misleading-chatgpt-about-your-brand/",
+      "title": "Is your own content misleading ChatGPT about your brand?"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.cmswire.com/digital-experience/your-chatgpt-visibility-score-needs-a-margin-of-error/",
+      "title": "Your ChatGPT visibility score needs a margin of error"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.cmswire.com/digital-marketing/chrome-kept-the-cookie-retargeting-stacks-are-changing-anyway/",
+      "title": "Chrome kept the cookie. Retargeting stacks are changing anyway"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "title": "Here's how AI is hijacking the drug industry from the inside"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "title": "The Download: Air-breathing satellites and AI's drug industry takeover"
     }
   ]
 }
