@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-05</title>
+<title>Morning News Digest — 2026-12-06</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,100 +95,72 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-05, Saturday):
+  Run notes (2026-12-06, Sunday):
   - Direct RSS/Atom fetching still blocked (curl to feed hosts returns no connection). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: MarTech MOps / Franz / human-touch Dec 4 (search listing + article dates); CMSWire misleading-ChatGPT and margin-of-error Dec 4, Chrome cookie Dec 2 (article pages); MIT TR drug-industry piece and Download Dec 4 (URL); SRF Europarat Dec 4 (SRF 4 News 4.12.2026 15:30); SRF West-Papua Dec 4 (search listing for 4.12.); Kicker Bayern-Paderborn Dec 4 (match date).
-  - Used (8 core / 3 outside): MarTech.org x3, CMSWire x3, MIT Technology Review x2; SRF Schweiz, SRF International, Kicker.
-  - Skipped: Adobe Blog (newest post Dec 1, already shown yesterday). MeasureCamp (no new post; last 2026 event Nov 21). BBC News / BBC Sport (bbc domains not reachable via the search tool). SRF Sport Fussball (no fresh football piece with a confirmable date; Super League round 16 is Sunday). SRF Asylstrategie 2027 piece (publish date ambiguous - search metadata suggests it could be a year old). MIT TR Dec 3 Insights pieces (sponsored). MIT TR "race to thin air" (overlaps with the Download item).
-  - 11 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  - Dates confirmed: SRF Parmelin/SVP-Ticket and Waltz (SRF results for 5.12.2026 / Tagesschau 05.12.2026); Frauen-Nati Österreich-Schweiz (SRF resultcenter Sa 05.12.2026); Kicker Leipzig-Mainz (Saturday matchday, same fixture block as Bayern-Paderborn Dec 4); MarTech SEO soft skills Dec 2 (search listing); Progress CEO press release Nov 30, effective Dec 1; MIT TR air-breathing engines Dec 4 (URL).
+  - Used (3 core / 4 outside): MarTech.org, CMSWire, MIT Technology Review; SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: Adobe Blog / Experience League (nothing new since items already shown). MeasureCamp (no new post). BBC News / BBC Sport (bbc domains not reachable via the search tool). MarTech "AI-powered martech news: December 5" (search metadata says ~2 years old and lead survey matches 2024 data - date not confirmable). MarTech "choosing a marketing automation platform" (appears to be ~Dec 2025). MIT TR Dec 3 Insights pieces (sponsored) and Dec 1 Download (overlaps already-shown crypto story). No new MIT TR / CMSWire editorial pieces dated Dec 5 found (weekend). Super League round 16 skipped to keep the outside mix balanced.
+  - 7 articles instead of 15 (freshness beats quota per CLAUDE.md); core share is low today because core sources published little new over the weekend. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Saturday, December 5, 2026 · 11 articles</div>
+    <div class="date">Sunday, December 6, 2026 · 7 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-parmelin-zeigt-sich-enttaeuscht-ueber-ticket-seiner-partei">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf">Europarat fordert von der Schweiz mehr Klimaschutz</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 4, 2026</div>
-    <div class="why">outside / schweiz – Klimaseniorinnen-Urteil</div>
-    <p class="summary">Das Ministerkomitee des Europarats verlangt von der Schweiz zusätzliche Massnahmen und präzisere Angaben dazu, wie sie ihre Emissionsziele bis 2030 erreichen will – mit den bisherigen Plänen drohe das Ziel verfehlt zu werden. Hintergrund ist das Strassburger Urteil zugunsten der Klimaseniorinnen von 2024, dessen Umsetzung politisch umstritten bleibt. Der Europarat will den Fall im Dezember 2027 erneut prüfen.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-parmelin-zeigt-sich-enttaeuscht-ueber-ticket-seiner-partei">Parmelin enttäuscht über das SVP-Ticket für seine Nachfolge</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 5, 2026</div>
+    <div class="why">outside / schweiz – Bundesratswahl</div>
+    <p class="summary">Für die Bundesratswahl vom 9. Dezember schickt die SVP-Fraktion Fraktionschef Thomas Aeschi und den Walliser Nationalrat Michael Graber ins Rennen. Der abtretende Bundesrat Guy Parmelin bedauert öffentlich, dass keine Kandidatur aus der Romandie berücksichtigt wurde. Auch SP, Grüne und Mitte kritisieren das Ticket als zu hart – die FDP will sich dennoch an die offizielle Auswahl halten.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/nach-protesten-unabhaengigkeitskonflikt-in-west-papua-eskaliert-dutzende-tote">
+  <article class="card" data-link="https://www.srf.ch/news/international/usa/ehemaliger-sicherheitsberater-mike-waltz-wird-trumps-neuer-pressesprecher">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/nach-protesten-unabhaengigkeitskonflikt-in-west-papua-eskaliert-dutzende-tote">Unabhängigkeitskonflikt in West-Papua eskaliert</a></h3>
-    <div class="meta">SRF News – International · Dec 4, 2026</div>
-    <div class="why">outside / world – Indonesien</div>
-    <p class="summary">Rund um den 1. Dezember, den die Unabhängigkeitsbewegung traditionell für Proteste nutzt, ist die Gewalt in der indonesischen Region eskaliert: Die Polizei meldet mindestens 62 Tote, darunter Kinder, und über 11&#x27;000 evakuierte Menschen. Auslöser war unter anderem ein Militärangriff auf ein mutmassliches Rebellenversteck, bei dem laut der Bewegung auch Zivilisten starben. Dahinter steht ein alter Konflikt um die rohstoffreiche Region, deren Erträge viele Papua vor allem nach Jakarta abfliessen sehen.</p>
+    <h3><a href="https://www.srf.ch/news/international/usa/ehemaliger-sicherheitsberater-mike-waltz-wird-trumps-neuer-pressesprecher">Mike Waltz wird Trumps neuer Pressesprecher</a></h3>
+    <div class="meta">SRF News – International · Dec 5, 2026</div>
+    <div class="why">outside / world – USA</div>
+    <p class="summary">Donald Trump hat auf Truth Social angekündigt, dass der bisherige UNO-Botschafter Mike Waltz ab 1. Januar das Amt des Pressesprechers im Weissen Haus übernimmt. Der Posten war seit dem Abgang von Katie Zacharia im Oktober unbesetzt. Waltz hatte seinen früheren Job als Sicherheitsberater nach der Signal-Gruppenchat-Affäre abgeben müssen.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/spielbericht">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/frauen-nationalteam/playoff-rueckspiel-wm-quali-brasilien-traum-geplatzt-campbells-kopfball-ins-schweizer-herz">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/spielbericht">Bayern – Paderborn 1:0: Ulreich rettet den knappen Sieg</a></h3>
-    <div class="meta">Kicker – Bundesliga · Dec 4, 2026</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/frauen-nationalteam/playoff-rueckspiel-wm-quali-brasilien-traum-geplatzt-campbells-kopfball-ins-schweizer-herz">Brasilien-Traum geplatzt: Frauen-Nati scheitert an Österreich</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 5, 2026</div>
+    <div class="why">outside / sport – Nati Frauen</div>
+    <p class="summary">Nach dem 0:1 im Hinspiel reichte der Schweiz auch ein 1:1 in Wien nicht für die WM 2027 in Brasilien. Riola Xhemaili hatte per Penalty zur Führung getroffen, Eileen Campbell köpfelte in der 81. Minute den Ausgleich. Bitter: Kurz vor Schluss vergab Sydney Schertenleib einen weiteren Elfmeter, der die Verlängerung gebracht hätte.</p>
+  </article>
+  <article class="card" data-link="https://www.kicker.de/leipzig-gegen-mainz-2026-bundesliga-5226909/spielbericht">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.kicker.de/leipzig-gegen-mainz-2026-bundesliga-5226909/spielbericht">Leipzig – Mainz 1:3: Leipzigs Heimserie reisst</a></h3>
+    <div class="meta">Kicker – Bundesliga · Dec 5, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Michael Olise traf früh zum einzigen Tor des Abends, doch der Aufsteiger aus Paderborn hielt lange mit und kam zu etlichen guten Chancen. Dass die Bayern ohne Punktverlust blieben, lag vor allem an Ersatz-Ersatzkeeper Sven Ulreich, der wegen der Ausfälle im Tor stand und mehrfach stark parierte. Paderborns Trainer Kettemann sprach danach von einem fast perfekten Spiel seiner Mannschaft – nur der Ausgleich fehlte.</p>
+    <p class="summary">RB Leipzig kassierte gegen kämpferische Mainzer die erste Heimniederlage dieser Bundesliga-Saison. Die Entscheidung fiel spät, unter anderem durch ein Eigentor von Finkgräfe in der 85. Minute. Für Leipzig, bisher in der Spitzengruppe, ein empfindlicher Dämpfer.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://martech.org/mops-must-move-from-context-to-coherence-in-2027/">
+  <article class="card" data-link="https://martech.org/4-soft-skills-critical-for-seos-in-2027/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/mops-must-move-from-context-to-coherence-in-2027/">MOps must move from context to coherence in 2027</a></h3>
-    <div class="meta">MarTech.org · Dec 4, 2026</div>
-    <div class="why">core / martech – marketing ops</div>
-    <p class="summary">Frans Riemersma argues that AI agents are pulling marketing&#x27;s strategy and execution layers apart, making coherence the core marketing-ops job for 2027. His survey data shows context is reasonably well understood and documented at the top, but turns negative as soon as it has to work across systems – and much more so in enterprises than in SMBs. He offers five guiding questions (what we know, who may do what, how pieces fit, when things happen, what should change) to apply from company level down to real-time activation.</p>
+    <h3><a href="https://martech.org/4-soft-skills-critical-for-seos-in-2027/">4 soft skills critical for SEOs in 2027</a></h3>
+    <div class="meta">MarTech.org · Dec 2, 2026</div>
+    <div class="why">core / martech – search &amp; skills</div>
+    <p class="summary">Rob Tindula argues that as AI produces SEO recommendations in seconds, the differentiator shifts to deciding which ones matter and getting buy-in for them. He names four skills: storytelling (turning data into a clear next step), empathy (tailoring the message to executives vs. developers), adaptability (search now spans Reddit, YouTube and AI answers) and judgment. Much of it transfers directly to analytics teams presenting insights upward.</p>
   </article>
-  <article class="card" data-link="https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/">
+  <article class="card" data-link="https://www.cmswire.com/the-wire/progress-software-announces-ceo-succession/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/">AI can predict customer behavior, but can your organization act on it?</a></h3>
-    <div class="meta">MarTech.org · Dec 4, 2026</div>
-    <div class="why">core / cx – data activation</div>
-    <p class="summary">Annette Franz describes a &#x27;prediction-to-action gap&#x27;: a churn-risk score is worthless if marketing, service and the frontline lack the shared visibility and authority to respond. The blockers she names are organisational – siloed incentives, unclear decision rights, slow approval and reporting cycles – rather than technical. A relevant reminder for anyone building propensity models in AEP or CJA: define who acts on a signal, and how, before shipping it.</p>
+    <h3><a href="https://www.cmswire.com/the-wire/progress-software-announces-ceo-succession/">Progress Software names Loren Jarrett CEO</a></h3>
+    <div class="meta">CMSWire · Nov 30, 2026 (effective Dec 1)</div>
+    <div class="why">core / dx – vendor landscape</div>
+    <p class="summary">Progress, the company behind the Sitefinity DXP and other digital-experience tools, has handed the CEO role to Loren Jarrett, who previously ran its Digital Experience business. Long-time CEO Yogesh Gupta retires into an advisory role and stays on the board. Coming the same week as Sitecore's product-leadership reshuffle, it's another signal of churn among DXP vendors competing with AEM.</p>
   </article>
-  <article class="card" data-link="https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/">Consumers want the human touch from brands more than ever</a></h3>
-    <div class="meta">MarTech.org · Dec 4, 2026</div>
-    <div class="why">core / martech – consumer research</div>
-    <p class="summary">New survey data covered by MarTech suggests the AI push is meeting a counter-trend: consumers place growing value on human contact with brands and on physical retail experiences. Notably, around three quarters want to be able to switch AI features on or off themselves. Useful context for how aggressively to put AI agents in front of customers.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-experience/is-your-own-content-misleading-chatgpt-about-your-brand/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-experience/is-your-own-content-misleading-chatgpt-about-your-brand/">Is your own content misleading ChatGPT about your brand?</a></h3>
-    <div class="meta">CMSWire · Dec 4, 2026</div>
-    <div class="why">core / dx – AI visibility</div>
-    <p class="summary">The article argues that most wrong chatbot answers about a brand are not hallucinations but come from the brand&#x27;s own stale web pages, orphaned PDFs and files never designed to be machine-readable. One example: a company removed old annual-report pages but left the PDFs online, so AI assistants kept quoting outdated figures. The fix is content hygiene – an AEM/DAM governance topic as much as an SEO one.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-experience/your-chatgpt-visibility-score-needs-a-margin-of-error/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-experience/your-chatgpt-visibility-score-needs-a-margin-of-error/">Your ChatGPT visibility score needs a margin of error</a></h3>
-    <div class="meta">CMSWire · Dec 4, 2026</div>
-    <div class="why">core / analytics – measurement</div>
-    <p class="summary">AI-visibility tools report a single score, but assistants generate every answer fresh – a St. Gallen study found same-day ChatGPT answers overlapped on only about 44% of named brands. The author shows that a 30% score from 40 prompts run once has roughly ±14 points of uncertainty, and recommends multiple runs per prompt across a larger prompt set. A welcome bit of statistical rigour for a metric many teams are starting to report upward.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-marketing/chrome-kept-the-cookie-retargeting-stacks-are-changing-anyway/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-marketing/chrome-kept-the-cookie-retargeting-stacks-are-changing-anyway/">Chrome kept the cookie. Retargeting stacks are changing anyway</a></h3>
-    <div class="meta">CMSWire · Dec 2, 2026</div>
-    <div class="why">core / martech – identity &amp; privacy</div>
-    <p class="summary">Google kept third-party cookies in Chrome and has since retired most Privacy Sandbox APIs, including the one meant to replace retargeting – but the piece argues that&#x27;s no reason to relax. Safari, which blocks third-party cookies by default, accounts for roughly 30% of US browsing, so a big share of audiences is already unreachable the old way. The recommended direction: first-party data and predictive bidding rather than cookie-based retargeting.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/">Here&#x27;s how AI is hijacking the drug industry from the inside</a></h3>
+    <h3><a href="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/">Air-breathing engines are in a race for the lowest Earth orbits</a></h3>
     <div class="meta">MIT Technology Review · Dec 4, 2026</div>
-    <div class="why">core / ai – enterprise adoption</div>
-    <p class="summary">Rather than a sudden cure-everything moment, AI is spreading through pharma quietly – Pfizer uses it for drafting documents, summarising safety reports in many languages and more, and its CSO says it&#x27;s &#x27;creeping into everything&#x27;. The piece is sceptical of Dario Amodei&#x27;s claim that major diseases will be beaten within a decade, noting clinical trials alone take years and can&#x27;t be skipped by an algorithm. A good case study of what realistic enterprise AI adoption looks like.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/">The Download: Air-breathing satellites and AI&#x27;s drug industry takeover</a></h3>
-    <div class="meta">MIT Technology Review · Dec 4, 2026</div>
-    <div class="why">core / ai – industry news</div>
-    <p class="summary">Friday&#x27;s newsletter leads with a DARPA-backed race to build satellites whose electric engines use thin upper-atmosphere air as propellant. Its news round-up flags that OpenAI reportedly missed revenue targets, with annualised revenue stalling around $50 billion and triggering a tech sell-off, plus China&#x27;s proposed emotional &#x27;kill switch&#x27; for companion robots and Amazon cracking down on AI toys. A quick way to catch up on the AI business headlines.</p>
+    <div class="why">core / tech – space</div>
+    <p class="summary">Satellites flying in very low Earth orbit get sharper imagery and faster links, but atmospheric drag drags them down quickly. Several teams, including a DARPA-backed effort, are racing to build electric thrusters that scoop up the thin residual air and use it as propellant, so satellites could stay low without carrying fuel. The full feature behind yesterday's Download teaser, for anyone who wants the details.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 11 articles: only items from the last few days made the cut; Adobe and MeasureCamp had nothing new and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 7 articles: only items from the last few days made the cut; core sources published little new over the weekend, Adobe and MeasureCamp had nothing new and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>
