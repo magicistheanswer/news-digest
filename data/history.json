@@ -1,36 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-11-29",
-      "link": "https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen",
-      "title": "Die Mitte sagt Nein zur Aufhebung des AKW-Neubauverbots"
-    },
-    {
-      "date": "2026-11-29",
-      "link": "https://www.srf.ch/news/international/wohl-fahrlaessigkeit-zehn-schueler-bei-explosion-in-afghanistan-getoetet",
-      "title": "Explosion in Afghanistan: Mindestens zehn Schüler getötet"
-    },
-    {
-      "date": "2026-11-29",
-      "link": "https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel",
-      "title": "Muci schiesst GC in der Nachspielzeit zum Sieg über Basel"
-    },
-    {
-      "date": "2026-11-29",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-samstag-mainz-schlaegt-union-sehr-spaet-kimmich-rot-bei-bayern-remis",
-      "title": "Bundesliga am Samstag: Paderborn 8:1 gegen Schalke, Bayern nur 0:0 in Hamburg"
-    },
-    {
-      "date": "2026-11-29",
-      "link": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
-      "title": "Adobe Black Friday data: shoppers arriving from AI tools outbuy everyone else"
-    },
-    {
-      "date": "2026-11-29",
-      "link": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest",
-      "title": "Customer Journey Analytics release notes: read-only MCP access and Coworker in Workspace"
-    },
-    {
       "date": "2026-11-30",
       "link": "https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden",
       "title": "Abstimmungssonntag: Ja zu Feuerwerksverbot und Kriegsmaterialgesetz, Nein zu AHV-Mehrwertsteuer und Heiratsstrafe-Initiative"
@@ -329,6 +299,31 @@
       "date": "2026-12-06",
       "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
       "title": "Air-breathing engines are in a race for the lowest Earth orbits"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste",
+      "title": "Michael Graber zieht Bundesratskandidatur zurück"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.srf.ch/news/international/regierungsbildung-in-israel-neues-buendnis-um-eisenkot-was-die-einigung-bedeutet",
+      "title": "Eisenkots Koalition steht – aber ohne Mehrheit"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-fernandes-abgefaelschter-schuss-reicht-yb-jubelt-auch-in-vaduz",
+      "title": "YB gewinnt 1:0 in Vaduz"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/spielbericht",
+      "title": "Schalke – Dortmund 0:1: BVB verteidigt Platz 1"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/",
+      "title": "Agentic AI could bring programmatic back to its roots in 2027"
     }
   ]
 }

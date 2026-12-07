@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-06</title>
+<title>Morning News Digest — 2026-12-07</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,72 +95,58 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-06, Sunday):
-  - Direct RSS/Atom fetching still blocked (curl to feed hosts returns no connection). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: SRF Parmelin/SVP-Ticket and Waltz (SRF results for 5.12.2026 / Tagesschau 05.12.2026); Frauen-Nati Österreich-Schweiz (SRF resultcenter Sa 05.12.2026); Kicker Leipzig-Mainz (Saturday matchday, same fixture block as Bayern-Paderborn Dec 4); MarTech SEO soft skills Dec 2 (search listing); Progress CEO press release Nov 30, effective Dec 1; MIT TR air-breathing engines Dec 4 (URL).
-  - Used (3 core / 4 outside): MarTech.org, CMSWire, MIT Technology Review; SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: Adobe Blog / Experience League (nothing new since items already shown). MeasureCamp (no new post). BBC News / BBC Sport (bbc domains not reachable via the search tool). MarTech "AI-powered martech news: December 5" (search metadata says ~2 years old and lead survey matches 2024 data - date not confirmable). MarTech "choosing a marketing automation platform" (appears to be ~Dec 2025). MIT TR Dec 3 Insights pieces (sponsored) and Dec 1 Download (overlaps already-shown crypto story). No new MIT TR / CMSWire editorial pieces dated Dec 5 found (weekend). Super League round 16 skipped to keep the outside mix balanced.
-  - 7 articles instead of 15 (freshness beats quota per CLAUDE.md); core share is low today because core sources published little new over the weekend. Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-07, Monday):
+  - Direct RSS/Atom fetching still blocked (curl returns no connection; WebFetch: martech.org not resolvable). Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
+  - Dates confirmed: SRF Graber withdrawal (Sun 6.12.2026, SRF articles + Tagesschau 06.12.2026); SRF Eisenkot coalition (published in the week before Eisenkot's Sunday 6.12 deadline, i.e. Dec 2-5); SRF Super League round 16 Vaduz-YB (resultcenter Sa 05.12.2026); Kicker Schalke-Dortmund (So 06.12.2026, same fixture-ID block as Dec 4/5 reports); MarTech agentic programmatic (Dec 4/5, search listing "about two days ago").
+  - Used (1 core / 4 outside): MarTech.org; SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: CMSWire (newest editorial items, Dec 4-5, already shown; nothing dated Dec 6-7 found). MIT Technology Review (nothing after Dec 4; Dec 4 pieces already shown; Dec 1-3 Insights items are sponsored). Adobe Blog / Experience League (nothing new since items already shown). MeasureCamp (no new post; last 2026 event was Zurich, Nov 21). BBC News / BBC Sport (bbc domains not reachable via the search tool). MarTech "latest AI-powered martech news" roundup (rolling page, link not stable). Older MarTech items (e.g. "Marketing has outgrown the organization", Oct 14) excluded as stale.
+  - 5 articles instead of 15 (freshness beats quota per CLAUDE.md). Core sources published almost nothing new over the weekend. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Sunday, December 6, 2026 · 7 articles</div>
+    <div class="date">Monday, December 7, 2026 · 5 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-parmelin-zeigt-sich-enttaeuscht-ueber-ticket-seiner-partei">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-parmelin-zeigt-sich-enttaeuscht-ueber-ticket-seiner-partei">Parmelin enttäuscht über das SVP-Ticket für seine Nachfolge</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 5, 2026</div>
+    <h3><a href="https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste">Michael Graber zieht seine Bundesratskandidatur zurück</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 6, 2026</div>
     <div class="why">outside / schweiz – Bundesratswahl</div>
-    <p class="summary">Für die Bundesratswahl vom 9. Dezember schickt die SVP-Fraktion Fraktionschef Thomas Aeschi und den Walliser Nationalrat Michael Graber ins Rennen. Der abtretende Bundesrat Guy Parmelin bedauert öffentlich, dass keine Kandidatur aus der Romandie berücksichtigt wurde. Auch SP, Grüne und Mitte kritisieren das Ticket als zu hart – die FDP will sich dennoch an die offizielle Auswahl halten.</p>
+    <p class="summary">Drei Tage vor der Wahl vom 9. Dezember hat der Walliser SVP-Nationalrat Michael Graber seine Kandidatur für die Parmelin-Nachfolge per Video zurückgezogen. Auslöser war ein von Blick veröffentlichtes Video von 2016, das ihn in einer familiären Auseinandersetzung zeigt. Die SVP-Fraktion berät am Montag über ein neues Zweierticket neben Thomas Aeschi; genannt werden unter anderem Pierre-Alain Schnegg und Marco Chiesa.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/usa/ehemaliger-sicherheitsberater-mike-waltz-wird-trumps-neuer-pressesprecher">
+  <article class="card" data-link="https://www.srf.ch/news/international/regierungsbildung-in-israel-neues-buendnis-um-eisenkot-was-die-einigung-bedeutet">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/usa/ehemaliger-sicherheitsberater-mike-waltz-wird-trumps-neuer-pressesprecher">Mike Waltz wird Trumps neuer Pressesprecher</a></h3>
-    <div class="meta">SRF News – International · Dec 5, 2026</div>
-    <div class="why">outside / world – USA</div>
-    <p class="summary">Donald Trump hat auf Truth Social angekündigt, dass der bisherige UNO-Botschafter Mike Waltz ab 1. Januar das Amt des Pressesprechers im Weissen Haus übernimmt. Der Posten war seit dem Abgang von Katie Zacharia im Oktober unbesetzt. Waltz hatte seinen früheren Job als Sicherheitsberater nach der Signal-Gruppenchat-Affäre abgeben müssen.</p>
+    <h3><a href="https://www.srf.ch/news/international/regierungsbildung-in-israel-neues-buendnis-um-eisenkot-was-die-einigung-bedeutet">Israel: Eisenkots Koalition steht – aber ohne Mehrheit</a></h3>
+    <div class="meta">SRF News – International · early Dec 2026</div>
+    <div class="why">outside / world – Nahost</div>
+    <p class="summary">Gadi Eisenkot hat Koalitionsvereinbarungen mit allen Parteien seines Blocks und mit Naftali Bennetts Bündnis geschlossen. Für eine Mehrheit in der Knesset fehlen ihm aber weiterhin 13 Sitze, weshalb auch eine Minderheitsregierung im Raum steht, die auf Enthaltungen arabischer oder ultraorthodoxer Parteien angewiesen wäre. Bis dahin bleibt Netanjahu geschäftsführend im Amt.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/frauen-nationalteam/playoff-rueckspiel-wm-quali-brasilien-traum-geplatzt-campbells-kopfball-ins-schweizer-herz">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-fernandes-abgefaelschter-schuss-reicht-yb-jubelt-auch-in-vaduz">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/frauen-nationalteam/playoff-rueckspiel-wm-quali-brasilien-traum-geplatzt-campbells-kopfball-ins-schweizer-herz">Brasilien-Traum geplatzt: Frauen-Nati scheitert an Österreich</a></h3>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-fernandes-abgefaelschter-schuss-reicht-yb-jubelt-auch-in-vaduz">YB gewinnt dank abgefälschtem Schuss in Vaduz</a></h3>
     <div class="meta">SRF Sport – Fussball · Dec 5, 2026</div>
-    <div class="why">outside / sport – Nati Frauen</div>
-    <p class="summary">Nach dem 0:1 im Hinspiel reichte der Schweiz auch ein 1:1 in Wien nicht für die WM 2027 in Brasilien. Riola Xhemaili hatte per Penalty zur Führung getroffen, Eileen Campbell köpfelte in der 81. Minute den Ausgleich. Bitter: Kurz vor Schluss vergab Sydney Schertenleib einen weiteren Elfmeter, der die Verlängerung gebracht hätte.</p>
+    <div class="why">outside / sport – Super League</div>
+    <p class="summary">Ein abgefälschter Schuss von Fernandes reichte den Young Boys zum 1:0-Auswärtssieg beim FC Vaduz in der 16. Runde. Weil Leader Lugano beim FCZ nur 1:1 spielte, bleibt YB dem Spitzenreiter dicht auf den Fersen. Ebenfalls am Wochenende: 3:3 zwischen Thun und Luzern, 3:1 für St. Gallen gegen GC.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/leipzig-gegen-mainz-2026-bundesliga-5226909/spielbericht">
+  <article class="card" data-link="https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/spielbericht">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/leipzig-gegen-mainz-2026-bundesliga-5226909/spielbericht">Leipzig – Mainz 1:3: Leipzigs Heimserie reisst</a></h3>
-    <div class="meta">Kicker – Bundesliga · Dec 5, 2026</div>
+    <h3><a href="https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/spielbericht">Schalke – Dortmund 0:1: BVB gewinnt das Revierderby</a></h3>
+    <div class="meta">Kicker – Bundesliga · Dec 6, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">RB Leipzig kassierte gegen kämpferische Mainzer die erste Heimniederlage dieser Bundesliga-Saison. Die Entscheidung fiel spät, unter anderem durch ein Eigentor von Finkgräfe in der 85. Minute. Für Leipzig, bisher in der Spitzengruppe, ein empfindlicher Dämpfer.</p>
+    <p class="summary">Serhou Guirassy erzielte das einzige Tor, Gregor Kobel hielt den Sieg mit starken Paraden fest. Dortmund verteidigt damit Platz eins in der Bundesliga. Für Aufsteiger Schalke geht die Flaute vor eigenem Publikum weiter: Das Team wartet in dieser Saison noch immer auf ein Heimtor.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://martech.org/4-soft-skills-critical-for-seos-in-2027/">
+  <article class="card" data-link="https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/4-soft-skills-critical-for-seos-in-2027/">4 soft skills critical for SEOs in 2027</a></h3>
-    <div class="meta">MarTech.org · Dec 2, 2026</div>
-    <div class="why">core / martech – search &amp; skills</div>
-    <p class="summary">Rob Tindula argues that as AI produces SEO recommendations in seconds, the differentiator shifts to deciding which ones matter and getting buy-in for them. He names four skills: storytelling (turning data into a clear next step), empathy (tailoring the message to executives vs. developers), adaptability (search now spans Reddit, YouTube and AI answers) and judgment. Much of it transfers directly to analytics teams presenting insights upward.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/the-wire/progress-software-announces-ceo-succession/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/the-wire/progress-software-announces-ceo-succession/">Progress Software names Loren Jarrett CEO</a></h3>
-    <div class="meta">CMSWire · Nov 30, 2026 (effective Dec 1)</div>
-    <div class="why">core / dx – vendor landscape</div>
-    <p class="summary">Progress, the company behind the Sitefinity DXP and other digital-experience tools, has handed the CEO role to Loren Jarrett, who previously ran its Digital Experience business. Long-time CEO Yogesh Gupta retires into an advisory role and stays on the board. Coming the same week as Sitecore's product-leadership reshuffle, it's another signal of churn among DXP vendors competing with AEM.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/">Air-breathing engines are in a race for the lowest Earth orbits</a></h3>
-    <div class="meta">MIT Technology Review · Dec 4, 2026</div>
-    <div class="why">core / tech – space</div>
-    <p class="summary">Satellites flying in very low Earth orbit get sharper imagery and faster links, but atmospheric drag drags them down quickly. Several teams, including a DARPA-backed effort, are racing to build electric thrusters that scoop up the thin residual air and use it as propellant, so satellites could stay low without carrying fuel. The full feature behind yesterday's Download teaser, for anyone who wants the details.</p>
+    <h3><a href="https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/">Agentic AI could bring programmatic back to its roots in 2027</a></h3>
+    <div class="meta">MarTech.org · Dec 4–5, 2026</div>
+    <div class="why">core / martech – programmatic &amp; agents</div>
+    <p class="summary">The piece argues that AI buying agents could make complex programmatic buying accessible to smaller advertisers again, citing an EMARKETER forecast of $3.9B in agentic programmatic spend in 2027. IAB Tech Lab's Anthony Katsur expects curated private marketplaces and programmatic-guaranteed deals to gain ground, and floats a trust framework defining whom agents represent. Another expert warns that ROAS and clicks are poor guardrails for autonomous spend because they ignore incremental profitability.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 7 articles: only items from the last few days made the cut; core sources published little new over the weekend, Adobe and MeasureCamp had nothing new and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has only 5 articles: only items from the last few days made the cut. Core sources published almost nothing new over the weekend, Adobe and MeasureCamp had nothing new, and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>
