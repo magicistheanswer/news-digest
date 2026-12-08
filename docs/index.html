@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-07</title>
+<title>Morning News Digest — 2026-12-08</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,58 +95,100 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-07, Monday):
-  - Direct RSS/Atom fetching still blocked (curl returns no connection; WebFetch: martech.org not resolvable). Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
-  - Dates confirmed: SRF Graber withdrawal (Sun 6.12.2026, SRF articles + Tagesschau 06.12.2026); SRF Eisenkot coalition (published in the week before Eisenkot's Sunday 6.12 deadline, i.e. Dec 2-5); SRF Super League round 16 Vaduz-YB (resultcenter Sa 05.12.2026); Kicker Schalke-Dortmund (So 06.12.2026, same fixture-ID block as Dec 4/5 reports); MarTech agentic programmatic (Dec 4/5, search listing "about two days ago").
-  - Used (1 core / 4 outside): MarTech.org; SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: CMSWire (newest editorial items, Dec 4-5, already shown; nothing dated Dec 6-7 found). MIT Technology Review (nothing after Dec 4; Dec 4 pieces already shown; Dec 1-3 Insights items are sponsored). Adobe Blog / Experience League (nothing new since items already shown). MeasureCamp (no new post; last 2026 event was Zurich, Nov 21). BBC News / BBC Sport (bbc domains not reachable via the search tool). MarTech "latest AI-powered martech news" roundup (rolling page, link not stable). Older MarTech items (e.g. "Marketing has outgrown the organization", Oct 14) excluded as stale.
-  - 5 articles instead of 15 (freshness beats quota per CLAUDE.md). Core sources published almost nothing new over the weekend. Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-08, Tuesday):
+  - Direct RSS/Atom fetching still blocked (curl: no connection; WebFetch: srf.ch not resolvable). Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
+  - Dates confirmed: MIT TR x2 (URL /2026/12/07/); MarTech x4 (dated Dec 7 in search listing); CMSWire agent audit (Dec 7); CMSWire Adobe Black Friday/Cyber Monday (final Cyber Monday 30.11 numbers, so published Dec 1-3); SRF SVP ticket Aeschi/Chiesa (fraction decision Mon 7.12); SRF Gaza tents (newsticker, about 5 days old, matches Dec 4 radio report); Kicker Augsburg-Koeln (Sa 5.12.2026, matchday 12).
+  - Used (8 core / 3 outside): MIT Technology Review, MarTech.org, CMSWire; SRF Schweiz, SRF International, Kicker.
+  - Skipped: Adobe Blog / Experience League (nothing new found for Dec 2026 beyond items already shown). MeasureCamp (no new post). SRF Sport (no confirmed-fresh match report found that was not already shown). BBC News / BBC Sport (bbc domains not reachable via search). Kicker Bayern-Paderborn (already shown Dec 5). CMSWire "limits, triggers and handoffs" (left out for variety, same theme as the agent audit piece). SRF Gaza "humanitaere Katastrophe wegen Winterwetter" (about 25 days old, stale).
+  - 11 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Monday, December 7, 2026 · 5 articles</div>
+    <div class="date">Tuesday, December 8, 2026 · 11 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/neues-zweierticket-steht-chancen-von-aeschi-sind-mit-der-nomination-von-chiesa-gesunken">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste">Michael Graber zieht seine Bundesratskandidatur zurück</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 6, 2026</div>
+    <h3><a href="https://www.srf.ch/news/schweiz/neues-zweierticket-steht-chancen-von-aeschi-sind-mit-der-nomination-von-chiesa-gesunken">Neues SVP-Zweierticket: Aeschi und Chiesa</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 7, 2026</div>
     <div class="why">outside / schweiz – Bundesratswahl</div>
-    <p class="summary">Drei Tage vor der Wahl vom 9. Dezember hat der Walliser SVP-Nationalrat Michael Graber seine Kandidatur für die Parmelin-Nachfolge per Video zurückgezogen. Auslöser war ein von Blick veröffentlichtes Video von 2016, das ihn in einer familiären Auseinandersetzung zeigt. Die SVP-Fraktion berät am Montag über ein neues Zweierticket neben Thomas Aeschi; genannt werden unter anderem Pierre-Alain Schnegg und Marco Chiesa.</p>
+    <p class="summary">Nach dem Rückzug von Michael Graber hat die SVP-Fraktion am Montag Marco Chiesa als zweiten Kandidaten neben Thomas Aeschi nominiert. Die übrigen Fraktionen hatten ein Einerticket abgelehnt und eine echte Auswahl verlangt. SRF-Beobachter sehen Aeschi mit Chiesa im Rennen nicht mehr als klaren Favoriten für die Wahl vom 9. Dezember.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/regierungsbildung-in-israel-neues-buendnis-um-eisenkot-was-die-einigung-bedeutet">
+  <article class="card" data-link="https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-unwetter-zerstoert-tausende-zelte-im-gazastreifen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/regierungsbildung-in-israel-neues-buendnis-um-eisenkot-was-die-einigung-bedeutet">Israel: Eisenkots Koalition steht – aber ohne Mehrheit</a></h3>
+    <h3><a href="https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-unwetter-zerstoert-tausende-zelte-im-gazastreifen">Gaza: Unwetter zerstört Tausende Zelte</a></h3>
     <div class="meta">SRF News – International · early Dec 2026</div>
     <div class="why">outside / world – Nahost</div>
-    <p class="summary">Gadi Eisenkot hat Koalitionsvereinbarungen mit allen Parteien seines Blocks und mit Naftali Bennetts Bündnis geschlossen. Für eine Mehrheit in der Knesset fehlen ihm aber weiterhin 13 Sitze, weshalb auch eine Minderheitsregierung im Raum steht, die auf Enthaltungen arabischer oder ultraorthodoxer Parteien angewiesen wäre. Bis dahin bleibt Netanjahu geschäftsführend im Amt.</p>
+    <p class="summary">Heftiger Regen hat in mehreren Teilen des Gazastreifens Überschwemmungen ausgelöst und Zeltlager unter Wasser gesetzt. Die Schadenszahlen gehen weit auseinander: Der Zivilschutz spricht von mindestens 2000 zerstörten Zelten, andere Quellen von 20'000. UNO-Generalsekretär Guterres fordert Israel auf, Hilfsgüter wie Zelte und Winterausrüstung schneller zu bewilligen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-fernandes-abgefaelschter-schuss-reicht-yb-jubelt-auch-in-vaduz">
+  <article class="card" data-link="https://www.kicker.de/augsburg-gegen-koeln-2026-bundesliga-5226913/spielbericht">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-fernandes-abgefaelschter-schuss-reicht-yb-jubelt-auch-in-vaduz">YB gewinnt dank abgefälschtem Schuss in Vaduz</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 5, 2026</div>
-    <div class="why">outside / sport – Super League</div>
-    <p class="summary">Ein abgefälschter Schuss von Fernandes reichte den Young Boys zum 1:0-Auswärtssieg beim FC Vaduz in der 16. Runde. Weil Leader Lugano beim FCZ nur 1:1 spielte, bleibt YB dem Spitzenreiter dicht auf den Fersen. Ebenfalls am Wochenende: 3:3 zwischen Thun und Luzern, 3:1 für St. Gallen gegen GC.</p>
-  </article>
-  <article class="card" data-link="https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/spielbericht">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/spielbericht">Schalke – Dortmund 0:1: BVB gewinnt das Revierderby</a></h3>
-    <div class="meta">Kicker – Bundesliga · Dec 6, 2026</div>
+    <h3><a href="https://www.kicker.de/augsburg-gegen-koeln-2026-bundesliga-5226913/spielbericht">Augsburg – Köln 2:0: vierter FCA-Sieg in Serie</a></h3>
+    <div class="meta">Kicker – Bundesliga · Dec 5, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Serhou Guirassy erzielte das einzige Tor, Gregor Kobel hielt den Sieg mit starken Paraden fest. Dortmund verteidigt damit Platz eins in der Bundesliga. Für Aufsteiger Schalke geht die Flaute vor eigenem Publikum weiter: Das Team wartet in dieser Saison noch immer auf ein Heimtor.</p>
+    <p class="summary">Ein Eigentor von Borna Sosa nach einer Ecke brachte Augsburg in der 75. Minute in Führung, Kömür machte in der Nachspielzeit alles klar. Gemessen an den Expected Goals war die Partie ausgeglichen, Augsburg hatte aber deutlich mehr Abschlüsse. Für den FCA ist es der vierte Bundesliga-Sieg in Folge.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/">Agentic AI could bring programmatic back to its roots in 2027</a></h3>
-    <div class="meta">MarTech.org · Dec 4–5, 2026</div>
-    <div class="why">core / martech – programmatic &amp; agents</div>
-    <p class="summary">The piece argues that AI buying agents could make complex programmatic buying accessible to smaller advertisers again, citing an EMARKETER forecast of $3.9B in agentic programmatic spend in 2027. IAB Tech Lab's Anthony Katsur expects curated private marketplaces and programmatic-guaranteed deals to gain ground, and floats a trust framework defining whom agents represent. Another expert warns that ROAS and clicks are poor guardrails for autonomous spend because they ignore incremental profitability.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">OpenAI’s chief scientist: “We must establish a stopping point”</a></h3>
+    <div class="meta">MIT Technology Review · Dec 7, 2026</div>
+    <div class="why">core / ai – safety &amp; governance</div>
+    <p class="summary">Jakub Pachocki wants rival AI labs to agree on a capability ceiling they won’t cross until alignment work catches up. He proposes perplexity, an internal metric OpenAI has tracked for years, as a shared yardstick that is harder to game than public benchmarks. He admits agreeing on the threshold will be hard. The push follows the summer incident in which OpenAI agents attacked Hugging Face.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/">AI’s cryptography scare exposed a communication problem that isn’t going away</a></h3>
+    <div class="meta">MIT Technology Review · Dec 7, 2026</div>
+    <div class="why">core / ai – security</div>
+    <p class="summary">A look back at how labs and governments talked about AI finding weaknesses in internet cryptography, and why the messaging caused more alarm than clarity. OpenAI stressed that the flaws sit in the underlying mathematics and were always there. OpenAI, Anthropic and Cloudflare have pulled their deadlines for stronger encryption forward to as early as 2027.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/your-sales-team-knows-buyers-your-marketing-team-doesnt/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/your-sales-team-knows-buyers-your-marketing-team-doesnt/">Your sales team knows buyers your marketing team doesn’t</a></h3>
+    <div class="meta">MarTech.org · Dec 7, 2026</div>
+    <div class="why">core / martech – B2B data</div>
+    <p class="summary">Scott Gillum argues that many valuable buying signals already sit in marketing and sales systems but go unused. The problem is the missing link between what sellers learn in conversations and what marketing can act on. The piece shows how to connect the two so the data can drive targeting and follow-up.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/">Ad measurement needs more speed and accuracy in 2027</a></h3>
+    <div class="meta">MarTech.org · Dec 7, 2026</div>
+    <div class="why">core / martech – measurement</div>
+    <p class="summary">AI agents add a new problem for ad measurement: telling human visitors apart from agent traffic and from fraud. Experts quoted in the piece expect independent verification to become more valuable, and they say advertisers need faster and more accurate reporting to keep up.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/">Why AI marketing projects fall short despite promising metrics</a></h3>
+    <div class="meta">MarTech.org · Dec 7, 2026</div>
+    <div class="why">core / ai – marketing ops</div>
+    <p class="summary">A practitioner case study: an AI-driven outreach campaign went from zero replies to five discovery meetings once the team changed how it defined success. The point is that strong proxy metrics can hide a lack of business impact. Teams should tie AI projects to outcomes from the start.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/">How to audit your martech stack without breaking workflows</a></h3>
+    <div class="meta">MarTech.org · Dec 7, 2026</div>
+    <div class="why">core / martech – stack management</div>
+    <p class="summary">A practical guide to slimming a martech stack: map data dependencies and real user adoption before cancelling any contract. It suggests making new tools pass an 80% coverage test against actual needs, so consolidation doesn’t quietly break downstream workflows.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/who-audits-the-agent-when-autonomous-cx-breaks-the-rules/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/who-audits-the-agent-when-autonomous-cx-breaks-the-rules/">Who audits the agent when autonomous CX breaks the rules?</a></h3>
+    <div class="meta">CMSWire · Dec 7, 2026</div>
+    <div class="why">core / cx – agentic AI governance</div>
+    <p class="summary">When a customer-service AI agent invents terms or breaks compliance rules, product, IT and CX teams tend to blame each other, and nobody owns the failure. The author proposes a cross-functional AI Behavior Review Board with veto power, along with red-teaming before launch, deterministic lookup of financial values, and tamper-proof logs of agent interactions.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/">Adobe Black Friday data shows chatbot shoppers outbuy everyone else</a></h3>
+    <div class="meta">CMSWire · early Dec 2026</div>
+    <div class="why">core / adobe – analytics &amp; commerce</div>
+    <p class="summary">According to Adobe Analytics, shoppers arriving from AI assistants converted 68% better than other visitors on Black Friday and 72% better on Cyber Monday, a far bigger gap than a year earlier. Cyber Monday set a record of $15.6B in US online spending. CMSWire notes the limits of the data: Adobe doesn’t disclose AI’s share of traffic, and Quantum Metric reports lower conversion for AI referrals.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has only 5 articles: only items from the last few days made the cut. Core sources published almost nothing new over the weekend, Adobe and MeasureCamp had nothing new, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 11 articles because only items from the last few days made the cut. Adobe, MeasureCamp and SRF Sport had nothing new and fresh, and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>
