@@ -1,36 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-01",
-      "link": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-erster-sessionstag-zu-ende-ahv-und-iv-werden-digitalisiert",
-      "title": "Wintersession eröffnet: Katja Christ erste grünliberale Nationalratspräsidentin, Salzmann präsidiert Ständerat"
-    },
-    {
-      "date": "2026-12-01",
-      "link": "https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt",
-      "title": "Rechtsruck in Spanien: Sánchez abgewählt, PP und Vox mit Mehrheit"
-    },
-    {
-      "date": "2026-12-01",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss",
-      "title": "Bundesliga am Sonntag: Leverkusen dreht Partie in Dortmund, Rieder trifft per Freistoss"
-    },
-    {
-      "date": "2026-12-01",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "title": "AI has helped crack the No. 1 problem in math. What now?"
-    },
-    {
-      "date": "2026-12-01",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "title": "AI learns from us. How can we learn from AI?"
-    },
-    {
-      "date": "2026-12-01",
-      "link": "https://www.cmswire.com/contact-center/the-deflection-fraud-when-voice-bot-containment-hides-customer-churn/",
-      "title": "The deflection fraud: when voice-bot containment hides customer churn"
-    },
-    {
       "date": "2026-12-02",
       "link": "https://www.srf.ch/news/international/ukraine/grenze-zu-russland-warum-estland-seine-grenzen-zu-russland-schliesst",
       "title": "Estland schliesst alle Grenzübergänge zu Russland"
@@ -349,6 +319,56 @@
       "date": "2026-12-08",
       "link": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
       "title": "Adobe Black Friday data shows chatbot shoppers outbuy everyone else"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-wie-stehen-die-wahlchancen-fuer-marco-chiesa",
+      "title": "Bundesratswahl: Wie stehen die Chancen für Marco Chiesa?"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.srf.ch/news/international/von-interlaken-nach-homs-aus-der-schweiz-nach-syrien-ohne-weg-zurueck",
+      "title": "Von Interlaken nach Homs: Rückkehr nach Syrien ohne Weg zurück"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.srf.ch/sport/fussball/super-league/3-3-remis-in-der-super-league-thun-und-luzern-schenken-sich-nichts-und-teilen-die-punkte",
+      "title": "Thun und Luzern trennen sich 3:3"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://kicker.de/elversberg-gegen-stuttgart-2026-bundesliga-5226916/spielbericht",
+      "title": "Elversberg – Stuttgart 5:2: Futkeu feiert Geburtstag mit zwei Toren"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://martech.org/ai-agents-will-make-cx-tougher-in-2027/",
+      "title": "AI agents will make CX tougher in 2027"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://martech.org/ai-search-ad-revenue-to-hit-22-9-billion-in-2027/",
+      "title": "AI search ad revenue to hit $22.9 billion in 2027"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "title": "Why nostalgia and retro tech went mainstream this year"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "title": "The Download: Nvidia, OpenAI and Microsoft form an AI agent alliance"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.cmswire.com/the-wire/callrail-makes-call-and-lead-insights-more-accessible-with-mcp-connector-and-ask-ringo/",
+      "title": "CallRail ships an MCP connector and an in-app assistant"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.cmswire.com/the-wire/zeta-global-completes-acquisition-of-tealium/",
+      "title": "Zeta Global closes its Tealium acquisition"
     }
   ]
 }
