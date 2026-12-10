@@ -1,106 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-02",
-      "link": "https://www.srf.ch/news/international/ukraine/grenze-zu-russland-warum-estland-seine-grenzen-zu-russland-schliesst",
-      "title": "Estland schliesst alle Grenzübergänge zu Russland"
-    },
-    {
-      "date": "2026-12-02",
-      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-quali-playoffs-hinspiel-0-1-nati-findet-keine-antwort-auf-oesterreichischen-geniestreich",
-      "title": "WM-Playoff: Frauen-Nati verliert Hinspiel gegen Österreich 0:1"
-    },
-    {
-      "date": "2026-12-02",
-      "link": "https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel",
-      "title": "DFB sperrt Kimmich für drei Ligaspiele – Bayern legt Einspruch ein"
-    },
-    {
-      "date": "2026-12-02",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "title": "Anthropic's bombshell cryptography breakthrough is kind of fine, actually"
-    },
-    {
-      "date": "2026-12-02",
-      "link": "https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/",
-      "title": "Email marketing faces a reckoning with AI in 2027"
-    },
-    {
-      "date": "2026-12-02",
-      "link": "https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results/",
-      "title": "Are we chasing AI visibility at the expense of business results?"
-    },
-    {
-      "date": "2026-12-02",
-      "link": "https://www.cmswire.com/customer-experience/who-owns-the-ai-after-the-work-is-automated/",
-      "title": "Who owns the AI after the work is automated?"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme",
-      "title": "Zehn gemeldete Fälle: KI-Agenten hacken sich in Schweizer Systeme"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot",
-      "title": "US-Investor Warren Buffett ist mit 96 Jahren gestorben"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinal-im-schweizer-cup-olaigbe-sieht-rot-omlin-verletzt-sich-fcb-tief-nimmt-kein-ende",
-      "title": "Cup-Achtelfinal: YB fertigt dezimierten FCB 4:0 ab"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.kicker.de/leverkusen-gegen-leipzig-2026-dfb-pokal-5275750/spielbericht",
-      "title": "5:4 n.V.: Leipzig gewinnt Pokal-Spektakel in Leverkusen"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
-      "title": "The CDP space shifts again, as Zeta Global acquires Tealium"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/",
-      "title": "Dear CMO, you've optimized martech for IT, not growth"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/",
-      "title": "Your customer journey wasn't built for AI assistants"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.cmswire.com/customer-experience/netomi-openai-launch-agentic-digital-experience-adx-studio/",
-      "title": "Partnering with OpenAI, Netomi ADX Studio reshapes sites in real time"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.cmswire.com/customer-experience/snls-sister-sketch-shows-where-customer-service-fails-older-adults/",
-      "title": "SNL's 'Sister' sketch shows where customer service fails older adults"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes",
-      "title": "Adobe Journey Optimizer – December 2026 release notes"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "title": "The Download: Nvidia's chip smuggling admission and the noise hurting animals"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-      "title": "How renewables can work together for cheaper power"
-    },
-    {
-      "date": "2026-12-03",
-      "link": "https://www.cmswire.com/customer-data-platforms/zeta-global-to-acquire-cdp-provider-tealium-for-525-million/",
-      "title": "Zeta Global to Acquire CDP Provider Tealium for $525 Million"
-    },
-    {
       "date": "2026-12-04",
       "link": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-nationalrat-lehnt-bundesbudget-2027-ab",
       "title": "Nationalrat lehnt das Bundesbudget 2027 ab"
@@ -369,6 +269,56 @@
       "date": "2026-12-09",
       "link": "https://www.cmswire.com/the-wire/zeta-global-completes-acquisition-of-tealium/",
       "title": "Zeta Global closes its Tealium acquisition"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.srf.ch/news/schweiz/bundesratswahl-der-neue-bundesrat-heisst-marco-chiesa",
+      "title": "Marco Chiesa ist neuer Bundesrat"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.srf.ch/news/international/wahl-in-sachsen-anhalt-novum-in-deutschland-siegmund-wird-erster-afd-ministerpraesident",
+      "title": "Sachsen-Anhalt: Siegmund wird erster AfD-Ministerpräsident"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.srf.ch/sport/fussball/super-league/vorsprung-des-leaders-schmilzt-verdirbt-grinch-yb-lugano-die-weihnachtsfreuden",
+      "title": "Lugano schwächelt, YB rückt bis auf zwei Punkte heran"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel",
+      "title": "VfB Stuttgart bindet Talent Yanik Spalt bis 2031"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai",
+      "title": "Adobe and OpenAI expand their partnership around agentic AI"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/",
+      "title": "IAB releases a framework for measuring gaming ad outcomes"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.cmswire.com/digital-marketing/move-fast-pay-later-the-hidden-bill-for-irresponsible-martech/",
+      "title": "Move fast, pay later: the hidden cost of ungoverned marketing AI"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.cmswire.com/digital-marketing/your-brand-shows-up-in-ai-search-your-competitors-get-the-recommendation/",
+      "title": "Your brand shows up in AI search, but competitors get the recommendation"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "title": "A landmark report forecast AI doom by 2030. Is it on track?"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "title": "The Download: AI maps the world, and reverse game theory"
     }
   ]
 }
