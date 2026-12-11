@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-10</title>
+<title>Morning News Digest — 2026-12-11</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,93 +95,100 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-10, Thursday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, srf.ch, feeds.bbci.co.uk). Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
-  - Dates confirmed: Adobe Blog (URL /2026/12/09/); MIT TR x2 (URL /2026/12/09/); MarTech IAB gaming framework (dateline Dec 9); CMSWire Moran and Burkin opinion pieces (dated Dec 9); SRF Chiesa elected (vote on Dec 9); SRF Siegmund (elected Dec 8); SRF Sport Lugano/YB (about 2 days old, refers to Thursday's Copenhagen match); Kicker Spalt (extension signed "am Mittwoch" = Dec 9, article id newer than Dec 2 items).
-  - Used (6 core / 4 outside): Adobe Blog, MarTech.org, CMSWire, MIT Technology Review; SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: MeasureCamp (no new post). BBC News / BBC Sport (bbc domains blocked for search). CMSWire Zenarate launch and Alchemer CTO hire (vendor press releases / personnel). Kicker Palacios-to-Ipswich transfer (could not find a dated kicker article for it). MarTech 2027 prediction pieces (already shown or dates unclear).
-  - 10 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-11, Friday):
+  - Direct RSS/Atom fetching still blocked (proxy 403 for cmswire.com, martech.org, technologyreview.com, srf.ch, feeds.bbci.co.uk, newsfeed.kicker.de). Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
+  - Dates confirmed: MIT TR x2 (URL /2026/12/10/); MarTech AI roundup (items dated Dec 10); MarTech self-healing websites (Dec 8); CMSWire Riordan, DeBois, Athey (all dated Dec 10); SRF SNB decision (Dec 10); SRF von der Leyen (within last day); SRF Sport Lugano-Kopenhagen (match Dec 10); Kicker Capaldo/HSV (article id just below Dec 9 Spalt piece, previews Friday Dec 11 match).
+  - Used (7 core / 4 outside): MIT Technology Review, MarTech.org, CMSWire; SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: Adobe Experience Cloud Blog (nothing newer than the Dec 9 OpenAI post already shown). MeasureCamp (no new post). BBC News / BBC Sport (bbc domains blocked). MarTech "Open source made MMM cheaper" (July 2026, too old). MIT TR Roundtables (subscriber event, not an article). Further Chiesa/Bundesrat coverage (same story as yesterday; picked SNB for variety).
+  - 11 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Thursday, December 10, 2026 · 10 articles</div>
+    <div class="date">Friday, December 11, 2026 · 11 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/bundesratswahl-der-neue-bundesrat-heisst-marco-chiesa">
+  <article class="card" data-link="https://www.srf.ch/news/wirtschaft/schweizer-geldpolitik-die-snb-haelt-weiter-am-nullzins-fest">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/bundesratswahl-der-neue-bundesrat-heisst-marco-chiesa">Marco Chiesa ist neuer Bundesrat</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 9, 2026</div>
-    <div class="why">outside / schweiz – Bundesratswahl</div>
-    <p class="summary">Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa im dritten Wahlgang zum Nachfolger von Guy Parmelin gewählt, mit 132 Stimmen klar vor Thomas Aeschi. Damit sitzen mit Chiesa und Ignazio Cassis nun zwei Tessiner in der Landesregierung. Chiesa versprach nach der Wahl, das Kollegialitätsprinzip zu respektieren; das SVP-Ticket-Debakel der letzten Tage dürfte die Partei aber noch beschäftigen.</p>
+    <h3><a href="https://www.srf.ch/news/wirtschaft/schweizer-geldpolitik-die-snb-haelt-weiter-am-nullzins-fest">Die SNB hält weiter am Nullzins fest</a></h3>
+    <div class="meta">SRF News – Schweiz/Wirtschaft · Dec 10, 2026</div>
+    <div class="why">outside / schweiz – Geldpolitik</div>
+    <p class="summary">Die Schweizerische Nationalbank lässt den Leitzins bei der letzten Lagebeurteilung des Jahres unverändert bei null Prozent. Die Teuerung ist zwar von 0,8 Prozent im August auf 1,4 Prozent im November gestiegen, liegt aber weiter im Zielband unter zwei Prozent. SNB-Präsident Martin Schlegel spricht von einer breiter werdenden Inflationsdynamik, die man genau beobachte – anders als die US-Notenbank, die gerade erhöht hat.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/wahl-in-sachsen-anhalt-novum-in-deutschland-siegmund-wird-erster-afd-ministerpraesident">
+  <article class="card" data-link="https://www.srf.ch/news/international/keine-dritte-amtszeit-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/wahl-in-sachsen-anhalt-novum-in-deutschland-siegmund-wird-erster-afd-ministerpraesident">Sachsen-Anhalt: Siegmund wird erster AfD-Ministerpräsident</a></h3>
-    <div class="meta">SRF News – International · Dec 8, 2026</div>
-    <div class="why">outside / world – Deutschland</div>
-    <p class="summary">Ulrich Siegmund ist im zweiten Wahlgang mit 44 Stimmen zum Regierungschef von Sachsen-Anhalt gewählt worden – zwei mehr als nötig, obwohl die AfD nur 39 Sitze hält. Woher die zusätzlichen Stimmen kamen, blieb zunächst offen. Kanzler Merz sprach von einer «tiefen Zäsur», die Vereidigung wurde von einem Feueralarm und Protesten der Opposition überschattet.</p>
+    <h3><a href="https://www.srf.ch/news/international/keine-dritte-amtszeit-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren">Von der Leyen will 2029 als EU-Kommissionschefin aufhören</a></h3>
+    <div class="meta">SRF News – International · Dec 10, 2026</div>
+    <div class="why">outside / world – EU</div>
+    <p class="summary">Ursula von der Leyen strebt keine dritte Amtszeit an der Spitze der EU-Kommission an. An einem Anlass des Magazins «Politico» in Brüssel sagte die 68-Jährige, nach zehn Jahren sei es Zeit für etwas anderes; was sie danach vorhat, liess sie offen. Ihre zweite Amtszeit läuft bis Ende Oktober 2029, als mögliche Nachfolgerin wird Parlamentspräsidentin Roberta Metsola gehandelt.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/vorsprung-des-leaders-schmilzt-verdirbt-grinch-yb-lugano-die-weihnachtsfreuden">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/conference-league/conference-league-5-runde-trotz-traumstart-lugano-laesst-in-kopenhagen-punkte-liegen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/vorsprung-des-leaders-schmilzt-verdirbt-grinch-yb-lugano-die-weihnachtsfreuden">Lugano schwächelt, YB rückt bis auf zwei Punkte heran</a></h3>
-    <div class="meta">SRF Sport – Fussball · ~Dec 7–8, 2026</div>
-    <div class="why">outside / sport – Super League</div>
-    <p class="summary">Anfang November lag Lugano noch neun Punkte vor YB, vier Runden später sind es nur noch zwei. SRF sieht beim Leader Spuren der Dreifachbelastung aus Liga, Conference League und Cup. Bis zur Winterpause am 20. Dezember stehen noch vier Spiele an, darunter heute Abend das Conference-League-Spiel in Kopenhagen.</p>
+    <h3><a href="https://www.srf.ch/sport/fussball/conference-league/conference-league-5-runde-trotz-traumstart-lugano-laesst-in-kopenhagen-punkte-liegen">Trotz Traumstart: Lugano lässt in Kopenhagen Punkte liegen</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 10, 2026</div>
+    <div class="why">outside / sport – Conference League</div>
+    <p class="summary">Lugano ging in Kopenhagen nach fünf Minuten durch Dereck Moncada in Führung, kassierte aber kurz darauf den Ausgleich durch Andreas Cornelius und musste sich mit einem 1:1 begnügen. Die Playoffs sind den Tessinern damit sicher; ob es für die direkte Achtelfinal-Qualifikation unter den Top 8 reicht, entscheidet sich nächste Woche im Heimspiel gegen Sint-Truiden.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel">
+  <article class="card" data-link="https://www.kicker.de/capaldo-nothelfer-statt-luxus-1279566/artikel">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel">VfB Stuttgart bindet Talent Yanik Spalt bis 2031</a></h3>
-    <div class="meta">Kicker – Bundesliga · Dec 9, 2026 (Wednesday)</div>
+    <h3><a href="https://www.kicker.de/capaldo-nothelfer-statt-luxus-1279566/artikel">HSV muss nach dem Omari-Schock wieder improvisieren</a></h3>
+    <div class="meta">Kicker – Bundesliga · ~Dec 10, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Der VfB hat den Vertrag mit dem 19-jährigen Mittelfeldspieler vorzeitig bis 2031 verlängert, obwohl Spalt derzeit mit einer Hüftbeuger-Verletzung ausfällt. Der frühere U-19-Kapitän kam 2023 aus Österreich nach Stuttgart und hat bereits Einsätze in Bundesliga und Champions League. Sportvorstand Wohlgemuth sieht bei ihm «noch viel Potenzial».</p>
+    <p class="summary">Weil sich Verteidiger Warmed Omari im Training einen Syndesmoseriss zugezogen hat, muss Merlin Polzin seine Dreierkette vor dem Freitagsspiel gegen Schalke erneut umbauen. Nicolas Capaldo, eigentlich eher fürs Mittelfeld vorgesehen, soll die rechte Position übernehmen, Sebastiaan Bornauw rückt nach links. Kicker beschreibt das als Notlösung, nicht als Wunschvariante.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai">Adobe and OpenAI expand their partnership around agentic AI</a></h3>
-    <div class="meta">Adobe Blog · Dec 9, 2026</div>
-    <div class="why">core / adobe – CX &amp; advertising</div>
-    <p class="summary">Adobe is widening its OpenAI tie-up: Adobe Brand Visibility customers can query their data from ChatGPT via Adobe&#x27;s MCP server, and eligible Adobe Advertising customers can run ChatGPT Ads. The two companies are also exploring agent-ready content and bringing ChatGPT support to Adobe&#x27;s local MCP integrations for Creative Cloud. This is Adobe&#x27;s own announcement, building on the ChatGPT ad pilot from earlier this year.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/">The EV transition is coming. What happens to gas stations?</a></h3>
+    <div class="meta">MIT Technology Review · Dec 10, 2026</div>
+    <div class="why">core / tech – energy &amp; infrastructure</div>
+    <p class="summary">A new study modelled how many fuelling stations Alberta could close as drivers switch to EVs, and found that in cities roughly 94% could go while still keeping every driver within reach of fuel. The authors stress that this measures travel distance, not whether the remaining stations could handle today&#x27;s traffic. The piece looks at what the slow shrinking of the station network means for rural drivers and station owners.</p>
   </article>
-  <article class="card" data-link="https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/iab-releases-framework-for-measuring-gaming-ad-outcomes/">IAB releases a framework for measuring gaming ad outcomes</a></h3>
-    <div class="meta">MarTech.org · Dec 9, 2026</div>
-    <div class="why">core / analytics – measurement</div>
-    <p class="summary">The IAB has published a framework that maps 13 types of gaming ads, partnerships and experiences to six outcomes, from awareness to advocacy. It sorts evidence into three tiers, from early-test signals up to incremental proof for big budget shifts. It also warns against common misreadings, such as treating a claimed in-game reward as purchase intent.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-marketing/move-fast-pay-later-the-hidden-bill-for-irresponsible-martech/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-marketing/move-fast-pay-later-the-hidden-bill-for-irresponsible-martech/">Move fast, pay later: the hidden cost of ungoverned marketing AI</a></h3>
-    <div class="meta">CMSWire · Dec 9, 2026</div>
-    <div class="why">core / martech – AI governance</div>
-    <p class="summary">Jonathan Moran argues that the biggest cost of marketing AI isn&#x27;t licences or inference but the rework and overrides that follow when nobody trusts its decisions. He proposes four pillars for responsible AI in customer engagement: data governance, explainability, human oversight and a named owner for every AI-driven decision or workflow.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-marketing/your-brand-shows-up-in-ai-search-your-competitors-get-the-recommendation/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-marketing/your-brand-shows-up-in-ai-search-your-competitors-get-the-recommendation/">Your brand shows up in AI search, but competitors get the recommendation</a></h3>
-    <div class="meta">CMSWire · Dec 9, 2026</div>
-    <div class="why">core / martech – AI search</div>
-    <p class="summary">Ilya Burkin separates being cited by an AI assistant from being recommended by it, and says brands can look visible while losing the purchases that matter. He suggests diagnosing the cause first – missing public evidence, outdated positioning, a real capability gap or a wrong AI answer each need a different fix – and treating better recommendations as a lead to verify, not proof of revenue.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/">A landmark report forecast AI doom by 2030. Is it on track?</a></h3>
-    <div class="meta">MIT Technology Review · Dec 9, 2026</div>
-    <div class="why">core / ai – forecasting</div>
-    <p class="summary">MIT Technology Review checks the much-discussed “AI 2027” scenario against reality. Its technical forecasts (lab revenue, AI power use, data-center spending, coding and hacking ability) have broadly held up, while its predictions about social and economic effects have fared worse. Lead author Daniel Kokotajlo says it still feels “roughly on track”, but the piece notes how thin the public evidence is.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/">The Download: AI maps the world, and reverse game theory</a></h3>
-    <div class="meta">MIT Technology Review · Dec 9, 2026</div>
+    <h3><a href="https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs">The Download: AI attacks knock out unemployment portals</a></h3>
+    <div class="meta">MIT Technology Review · Dec 10, 2026</div>
     <div class="why">core / ai – newsletter roundup</div>
-    <p class="summary">Wednesday&#x27;s newsletter leads with Niantic Spatial&#x27;s Vega, an AI model that builds 3D maps of the world from photos and sensor data. Shorter items include reports that the CIA shares intelligence with AI companies and that a Chinese CEO has been charged over Nvidia chip smuggling. Good for a quick scan of the day&#x27;s tech news.</p>
+    <p class="summary">Thursday&#x27;s newsletter pairs the AI 2027 forecast check with the gas-station study. Its news briefs lead with AI-driven attacks that took unemployment-benefit portals offline in seven US states, with at least 17 targeted, and a House vote to ban Chinese cars that faces an uncertain path in the Senate.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/the-latest-ai-powered-martech-news-and-releases/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/the-latest-ai-powered-martech-news-and-releases/">AI-powered martech releases: Canva Cora, ZoomInfo buys Lavender</a></h3>
+    <div class="meta">MarTech.org · Dec 10, 2026</div>
+    <div class="why">core / martech – product news</div>
+    <p class="summary">MarTech&#x27;s weekly roundup covers Canva&#x27;s Cora, an in-editor assistant that builds whole design projects, and ZoomInfo&#x27;s purchase of email-coaching startup Lavender to feed its GTM data platform. Also listed: Adora&#x27;s agent for ad workflows that stages ads for approval, Profound&#x27;s detection of AI shopping agents on brand sites, a Gemini-agent plugin from Dun &amp; Bradstreet and an MCP-based automation tool from Whalesync.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/how-agentic-ai-enables-self-healing-websites/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/how-agentic-ai-enables-self-healing-websites/">How agentic AI enables self-healing websites</a></h3>
+    <div class="meta">MarTech.org · Dec 8, 2026</div>
+    <div class="why">core / martech – web ops</div>
+    <p class="summary">Benu Aggarwal argues that agents can turn website health from a periodic audit into continuous repair, using a detect, diagnose, repair, verify and learn loop. Low-risk fixes would be applied automatically, medium-risk ones sent for approval and anything touching pricing or payments escalated to humans. The author&#x27;s company sells this kind of tooling, so the results claimed are not independently verified.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/why-does-customer-context-disappear-in-the-last-mile-of-cx/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/why-does-customer-context-disappear-in-the-last-mile-of-cx/">The last mile of customer data is where CX value disappears</a></h3>
+    <div class="meta">CMSWire · Dec 10, 2026</div>
+    <div class="why">core / cx – customer data</div>
+    <p class="summary">Citing a 2026 TTEC Digital survey, Marcy Riordan reports that only a quarter of CX and IT leaders use customer data effectively across the organisation, even though three in four call their stacks well connected. Her central example is a chatbot whose collected context never reaches the human agent who takes over. The author leads analytics at TTEC Digital, so the figures come from the vendor&#x27;s own research.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/which-customer-workflow-should-your-marketing-team-hand-claude-first/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/digital-marketing/which-customer-workflow-should-your-marketing-team-hand-claude-first/">Which customer workflow should your marketing team hand to an AI assistant first?</a></h3>
+    <div class="meta">CMSWire · Dec 10, 2026</div>
+    <div class="why">core / martech – AI adoption</div>
+    <p class="summary">Pierre DeBois recommends voice-of-customer analysis as the safest first workflow for an AI assistant, because it only reads customer data and never writes back to customers. He suggests a four-week pilot producing a weekly digest from support tickets, measuring hours saved and edits needed, with human review at each step before expanding.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/digital-asset-management/i-wrote-dams-obituary-last-year-i-got-the-name-wrong/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/digital-asset-management/i-wrote-dams-obituary-last-year-i-got-the-name-wrong/">I wrote DAM&#x27;s obituary last year. I got the name wrong</a></h3>
+    <div class="meta">CMSWire · Dec 10, 2026</div>
+    <div class="why">core / martech – DAM &amp; content</div>
+    <p class="summary">Jake Athey revisits his 2025 column declaring digital asset management dead. He now argues that DAM didn&#x27;t merge into a larger enterprise layer but moved into the chat tools and AI assistants people already use. Connecting those assistants via the Model Context Protocol decides whether they return the current approved file with its usage rights, or just whatever they find.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 10 articles because only items from the last few days made the cut. MeasureCamp had nothing new, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 11 articles because only items from the last few days made the cut. Adobe and MeasureCamp had nothing new, and the BBC is not reachable from this run.
   </footer>
 </div>
 <script>
