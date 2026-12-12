@@ -1,56 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-04",
-      "link": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-nationalrat-lehnt-bundesbudget-2027-ab",
-      "title": "Nationalrat lehnt das Bundesbudget 2027 ab"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://www.srf.ch/news/international/ukraine/solidaritaet-mit-der-ukraine-was-sagt-die-ukrainische-bevoelkerung-zum-schwindenden-rueckhalt",
-      "title": "Experte: «Die Ukrainer sehen keine Alternative zum Weiterkämpfen»"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://www.srf.ch/sport/fussball/schweizer-cup/letzter-cup-achtelfinal-servette-sorgt-frueh-fuer-klare-verhaeltnisse-und-ist-weiter",
-      "title": "Cup-Achtelfinal: Servette siegt 3:0 bei Xamax"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://www.kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel",
-      "title": "Bayern vor Paderborn: Kompanys Optionen für den Schlussspurt"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://blog.adobe.com/en/publish/2026/12/01/building-the-next-chapter-of-adobe",
-      "title": "Building the next chapter of Adobe"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://www.cmswire.com/customer-experience/salesforce-openai-launch-chatgptforce-integration/",
-      "title": "Salesforce ChatGPTforce brings CRM into ChatGPT"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://www.cmswire.com/the-wire/chris-andrew-named-sitecores-next-chief-product-officer/",
-      "title": "Chris Andrew named Sitecore's next Chief Product Officer"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/",
-      "title": "3 opportunities to close the AI value gap in marketing"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://martech.org/what-it-really-costs-to-reach-someone-elses-audience/",
-      "title": "What it really costs to reach someone else's audience"
-    },
-    {
-      "date": "2026-12-04",
-      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "title": "The Download: A renewables power couple and encryption alarm bells"
-    },
-    {
       "date": "2026-12-05",
       "link": "https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf",
       "title": "Europarat fordert von der Schweiz mehr Klimaschutz"
@@ -374,6 +324,66 @@
       "date": "2026-12-11",
       "link": "https://www.cmswire.com/digital-asset-management/i-wrote-dams-obituary-last-year-i-got-the-name-wrong/",
       "title": "I wrote DAM's obituary last year. I got the name wrong"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.srf.ch/news/schweiz/ausbildung-und-forschung-bundesrat-will-lifesciences-standort-schweiz-staerken",
+      "title": "Bundesrat will den Life-Sciences-Standort Schweiz stärken"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.srf.ch/news/international/nahost/regierungswechsel-in-israel-eisenkots-ruhiger-tonfall-tut-vielen-israelis-gut",
+      "title": "Regierungswechsel in Israel: Eisenkots Worte tun vielen gut"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.kicker.de/hsv-gegen-schalke-2026-bundesliga-5226922/spielbericht",
+      "title": "Schalke siegt 3:1 beim HSV"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/",
+      "title": "Marketers are cutting other investments to pay for AI"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://martech.org/where-your-marketing-teams-ai-time-savings-go/",
+      "title": "Where your marketing team's AI time savings go"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.cmswire.com/customer-experience/your-customer-data-has-a-home-now-give-it-a-job/",
+      "title": "Your customer data has a home. Now give it a job"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.cmswire.com/digital-marketing/after-openais-instant-checkout-demise-where-do-chatgpt-shoppers-actually-finish-buying/",
+      "title": "After Instant Checkout, where do ChatGPT shoppers finish buying?"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.cmswire.com/digital-experience/is-your-design-system-strong-enough-to-hold-back-generated-content/",
+      "title": "Is your design system strong enough to hold back generated content?"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "title": "AI is infiltrating IVF. We don't know if it's actually helping"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+      "title": "Why dim software factories are the way forward"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "title": "Four not-quite-breakthroughs that will shape 2027"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "title": "The Download: AI's IVF gamble and Nvidia's anti-smuggling plan"
     }
   ]
 }
