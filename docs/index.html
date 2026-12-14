@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-13</title>
+<title>Morning News Digest — 2026-12-14</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,65 +95,58 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-13, Sunday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, technologyreview.com, srf.ch and the other feed hosts). Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
-  - Dates confirmed: Adobe connectors post (URL /2026/12/10/); MarTech incrementality piece (listed as ~2 days old, i.e. Dec 10-11); MarTech job-descriptions piece (on the Dec 11 homepage, about a day old); SRF Fahrplan 2027 (Dec 12); SRF Serbien explosion (Saturday Dec 12, Tagesschau 12.12.); SRF Sport YB-Lausanne 5:1 (Sa 12.12.2026, round 17).
-  - Used (3 core / 3 outside): Adobe Blog, MarTech.org; SRF Schweiz, SRF International, SRF Sport.
-  - Skipped: MIT Technology Review (nothing newer than Dec 11, and all Dec 11 pieces were already shown). CMSWire (nothing dated Dec 12; recent pieces already shown; "When Agents Speak for Customers" listed ~Dec 3, too old). MeasureCamp (no new post; 2026 season over). BBC News / BBC Sport (bbc domains blocked for WebSearch too). MarTech "AI-driven bid optimization" (evergreen guide, publish date not confirmable). MarTech MediaScope study (part of the AI news roundup already shown Dec 11). Kicker Paderborn-Elversberg 1:4 (fresh, Sa 12.12., matchday 13) held back so sport does not take two of the outside slots and the core/outside ratio does not tip further.
-  - 6 articles instead of 15 (weekend, thin core output; freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-14, Monday):
+  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, srf.ch, feeds.bbci.co.uk, newsfeed.kicker.de); WebFetch cannot resolve these hosts either. Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
+  - Dates confirmed: SRF Chiesa/WBF decision (Bundesrat decision Fri Dec 11, per SRF); SRF AfD protests (Sat Dec 12, Tagesschau 12.12.); SRF Sport Lugano-Thun 2:1 (So 13.12.2026, round 17); Kicker Hoffenheim-Bayern 3:1 (Sunday Dec 13, matchday 13); Adobe central release notes December 2026 (page updated Dec 4-7; monthly cadence, so the ~2-week window applies).
+  - Used (1 core / 4 outside): Adobe (Experience League release notes, standing in for the Adobe blog); SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: MarTech.org (nothing newer than Dec 11, all already shown; "Email marketing faces a reckoning with AI in 2027" is ~12 days old). CMSWire (nothing dated after Dec 11; "Unlabeled agent edits" piece is from Nov 24). MIT Technology Review (nothing newer than Dec 11, already shown). Adobe Blog (latest Dec 10 post already shown; Dec 1 leadership post too old). MeasureCamp (no new post). BBC News / BBC Sport (bbc domains blocked). SRF Serbia explosion follow-ups (story already shown Dec 13).
+  - 5 articles instead of 15 (weekend gap in US core sources; freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Sunday, December 13, 2026 · 6 articles</div>
+    <div class="date">Monday, December 14, 2026 · 5 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/oeffentlicher-verkehr-der-fahrplanwechsel-steht-an-das-aendert-sich">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/bundesratswahl/departementsverteilung-warum-durfte-beat-jans-nicht-ins-wirtschaftsdepartement-wechseln">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/oeffentlicher-verkehr-der-fahrplanwechsel-steht-an-das-aendert-sich">Fahrplan 2027: Das ändert sich ab heute im öV</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 12, 2026</div>
-    <div class="why">outside / schweiz – öffentlicher Verkehr</div>
-    <p class="summary">Am 13. Dezember tritt der neue Fahrplan in Kraft. Neu sind unter anderem Direktzüge nach Italien und ab Juli 2027 am Wochenende von Basel nach Brüssel, zusätzliche Nachtverbindungen zwischen Chur und Zürich sowie ein stark umgebautes Busnetz in Luzern mit 15 geänderten Linien. Gleichzeitig werden Abos teurer: Das GA 1. Klasse kostet neu 6770 Franken, das Halbtax 195 Franken.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/bundesratswahl/departementsverteilung-warum-durfte-beat-jans-nicht-ins-wirtschaftsdepartement-wechseln">Chiesa wird Wirtschaftsminister, Jans bleibt im Justizdepartement</a></h3>
+    <div class="meta">SRF News – Schweiz · ~Dec 11, 2026</div>
+    <div class="why">outside / schweiz – Bundesrat</div>
+    <p class="summary">Der neu gewählte SVP-Bundesrat Marco Chiesa übernimmt das Wirtschaftsdepartement von Guy Parmelin. Ein Wechsel von Beat Jans ins WBF, über den im Vorfeld spekuliert worden war, kam nicht zustande; laut SRF wollten bürgerliche Kreise einen SP-Wirtschaftsminister verhindern. Der Bundesrat begründete den Entscheid mit Stabilität, die SVP ging mit ihrem Interesse am Justizdepartement leer aus.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/serbien-explosion-in-sprengstofffabrik-bei-belgrad-ueber-1300-verletzte">
+  <article class="card" data-link="https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-zehntausende-protestieren-in-deutschen-staedten-gegen-die-afd">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/serbien-explosion-in-sprengstofffabrik-bei-belgrad-ueber-1300-verletzte">Explosion in Sprengstofffabrik bei Belgrad</a></h3>
+    <h3><a href="https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-zehntausende-protestieren-in-deutschen-staedten-gegen-die-afd">Zehntausende protestieren in deutschen Städten gegen die AfD</a></h3>
     <div class="meta">SRF News – International · Dec 12, 2026</div>
-    <div class="why">outside / world – Serbien</div>
-    <p class="summary">In der Nacht auf Samstag hat eine Kette von Explosionen die Fabrik Prva Iskra in Baric bei Belgrad erschüttert. SRF meldete zuletzt mindestens sieben Tote, darunter ein Feuerwehrmann, und rund 1300 Verletzte; die Zahlen waren im Lauf des Tages mehrfach korrigiert worden. Für die Gemeinde Obrenovac gilt der Notstand, etwa 340 Menschen haben ihr Zuhause verloren. Die Ursache ist noch unklar.</p>
+    <div class="why">outside / world – Deutschland</div>
+    <p class="summary">Wenige Tage nachdem Ulrich Siegmund in Sachsen-Anhalt zum ersten AfD-Ministerpräsidenten Deutschlands gewählt wurde, gingen am Samstag trotz Regen und Kälte in mehreren Grossstädten wie Berlin, Hamburg, Frankfurt und Mainz Menschen auf die Strasse. SRF nennt rund 130&#x27;000 Teilnehmende, mehr als erwartet. Viele forderten, das Bundesverfassungsgericht solle ein AfD-Verbot prüfen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/5-1-heimsieg-gegen-lausanne-dreierpack-essende-schiesst-yb-an-die-tabellenspitze">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/5-1-heimsieg-gegen-lausanne-dreierpack-essende-schiesst-yb-an-die-tabellenspitze">Dreierpack von Essende: YB schlägt Lausanne 5:1 und übernimmt die Spitze</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 12, 2026</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron">Lugano schlägt Thun 2:1 und holt sich die Spitze von YB zurück</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 13, 2026</div>
     <div class="why">outside / sport – Super League</div>
-    <p class="summary">Mit einem Hattrick von Samuel Essende gewann YB in der 17. Runde gegen das Schlusslicht Lausanne klar und überholte Lugano an der Tabellenspitze. Erstmals seit August stehen die Berner wieder zuoberst, allerdings nur bis zu den Sonntagsspielen. Alvyn Sanches war an vier der fünf Tore beteiligt.</p>
+    <p class="summary">Einen Tag nach YBs 5:1 gegen Lausanne konterte Lugano in der 17. Runde: Renato Steffen traf zur Führung, Thun glich durch Nico Maier rasch aus, ehe Antonios Papadopoulos nach einem Fehler des Thuner Goalies den Siegtreffer erzielte. Damit stehen die Tessiner wieder zuoberst, Thun fällt nach der neunten Saisonniederlage auf Rang 8.</p>
+  </article>
+  <article class="card" data-link="https://www.kicker.de/hoffenheim-gegen-bayern-2026-bundesliga-5226919/spielbericht">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.kicker.de/hoffenheim-gegen-bayern-2026-bundesliga-5226919/spielbericht">Hoffenheim – Bayern 3:1: Erste Bundesliga-Niederlage für die Münchner</a></h3>
+    <div class="meta">Kicker – Bundesliga · Dec 13, 2026</div>
+    <div class="why">outside / sport – Bundesliga</div>
+    <p class="summary">Im Sonntagsspiel des 13. Spieltags kassierte der FC Bayern in Sinsheim seine erste Liganiederlage der Saison. Hlozek traf zweimal für die TSG, dazwischen glich Brown aus; Asllani machte kurz vor Schluss alles klar, nachdem Ulreich zuvor noch einen Elfmeter gehalten hatte. Kicker spricht von einem verdienten Sieg nach vielen Münchner Fehlern; Leverkusen nutzte das mit einem 3:0 in Bremen und ist neu Zweiter.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors">Adobe brings its tools to Meta&#x27;s Muse and expands Copilot and Claude connectors</a></h3>
-    <div class="meta">Adobe Blog · Dec 10, 2026</div>
-    <div class="why">core / adobe – AI assistants</div>
-    <p class="summary">Adobe is launching an app for Meta&#x27;s Muse assistant and a single combined connector for Microsoft Copilot that lets users switch between chatting and a hands-on editor. In Claude, users can now open an interactive Adobe editor next to the chat to fine-tune AI edits, adjusting things like saturation, contrast and lighting. It follows the Adobe–OpenAI announcement a day earlier and continues Adobe&#x27;s push to bring its tools into third-party assistants.</p>
-  </article>
-  <article class="card" data-link="https://martech.org/the-ad-industry-is-selling-incrementality-short/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/the-ad-industry-is-selling-incrementality-short/">The ad industry is selling incrementality short</a></h3>
-    <div class="meta">MarTech.org · ~Dec 10–11, 2026</div>
-    <div class="why">core / martech – measurement</div>
-    <p class="summary">The author argues that judging marketing only by immediate incremental sales favours spend that captures existing demand over spend that creates it. That sets up a loop: demand capture looks efficient, gets more budget, and gradually starves brand building. The suggested fix is to pair short-term lift tests with longer-horizon methods such as media mix modelling that connect awareness and consideration to revenue.</p>
-  </article>
-  <article class="card" data-link="https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/">Your job descriptions are an untapped marketing channel</a></h3>
-    <div class="meta">MarTech.org · ~Dec 11, 2026</div>
-    <div class="why">core / martech – brand &amp; HR</div>
-    <p class="summary">Job postings are often read and shared more widely than campaign content, so the article argues marketing should help HR shape them. It recommends that marketing own the company overview so it matches the careers and About pages, and that teams compare recruiting metrics with site traffic and inquiries. It also warns against fake postings used to drive engagement, which damage trust with applicants.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current">Adobe CX Enterprise release notes – December 2026</a></h3>
+    <div class="meta">Adobe Experience League · updated Dec 4–7, 2026</div>
+    <div class="why">core / adobe – AEP, Analytics &amp; CJA release</div>
+    <p class="summary">Adobe&#x27;s monthly roundup brings Coworker Chat deeper into analytics: it can now run Workspace-style analyses on Analytics report suites, dig into why a metric moved, and help migrate Analytics projects to Customer Journey Analytics by checking dimension and metric mappings. In CJA, Coworker can answer questions about Content Analytics data, while total population reporting has been postponed. Journey Optimizer adds a Vibes integration for Apple and Google Wallet passes, plus retargeting in orchestrated campaigns based on earlier message execution (Limited Availability).</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is a short weekend issue with 6 articles: MIT Technology Review, CMSWire and MeasureCamp had nothing new since yesterday, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is a short Monday issue with 5 articles: MarTech.org, CMSWire and MIT Technology Review had nothing new over the weekend, MeasureCamp had no new post, and the BBC is not reachable from this run.
   </footer>
 </div>
 
