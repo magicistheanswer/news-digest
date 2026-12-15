@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-14</title>
+<title>Morning News Digest — 2026-12-15</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,58 +95,87 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-14, Monday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, srf.ch, feeds.bbci.co.uk, newsfeed.kicker.de); WebFetch cannot resolve these hosts either. Fallback: WebSearch limited to each source's domain, plus follow-up searches to confirm publish dates.
-  - Dates confirmed: SRF Chiesa/WBF decision (Bundesrat decision Fri Dec 11, per SRF); SRF AfD protests (Sat Dec 12, Tagesschau 12.12.); SRF Sport Lugano-Thun 2:1 (So 13.12.2026, round 17); Kicker Hoffenheim-Bayern 3:1 (Sunday Dec 13, matchday 13); Adobe central release notes December 2026 (page updated Dec 4-7; monthly cadence, so the ~2-week window applies).
-  - Used (1 core / 4 outside): Adobe (Experience League release notes, standing in for the Adobe blog); SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: MarTech.org (nothing newer than Dec 11, all already shown; "Email marketing faces a reckoning with AI in 2027" is ~12 days old). CMSWire (nothing dated after Dec 11; "Unlabeled agent edits" piece is from Nov 24). MIT Technology Review (nothing newer than Dec 11, already shown). Adobe Blog (latest Dec 10 post already shown; Dec 1 leadership post too old). MeasureCamp (no new post). BBC News / BBC Sport (bbc domains blocked). SRF Serbia explosion follow-ups (story already shown Dec 13).
-  - 5 articles instead of 15 (weekend gap in US core sources; freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-15, Tuesday):
+  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, srf.ch, feeds.bbci.co.uk, technologyreview.com, cmswire.com). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
+  - Dates confirmed: MIT TR doctor clones (URL 2026/12/14); MarTech AI shopping budget (Dec 14, per search); CMSWire x3 (bylines Dec 14); SRF Enzian trial (Regionaljournal audio ID 20261214); SRF G20 Miami (summit Dec 14-15); SRF Sport Luzern-Servette 4:2 (So 13.12.2026, round 17); Kicker Bremen-Leverkusen 0:3 (Dec 13, matchday 13).
+  - Deduplicated: MIT TR "The AI clone economy" and "The Download" (Dec 14) cover the same doctor-clone story; shown once.
+  - Used (5 core / 4 outside): MIT TR, MarTech.org, CMSWire x3; SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: Adobe Experience Cloud Blog (latest posts Dec 9/10 already shown, Dec 1 leadership post too old). MeasureCamp (no new post; last 2026 event was Zurich, Nov 21). BBC News / BBC Sport (bbc domains blocked). CMSWire "Narayen hands Adobe to its CX chief" (Sept 4, too old). SRF AKW Gösgen/Leibstadt piece (publish date unconfirmed, ~4 weeks old per metadata). SRF Akira hacker takedown (publish date unconfirmed).
+  - 9 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Monday, December 14, 2026 · 5 articles</div>
+    <div class="date">Tuesday, December 15, 2026 · 9 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/bundesratswahl/departementsverteilung-warum-durfte-beat-jans-nicht-ins-wirtschaftsdepartement-wechseln">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/polizeieinsatz-in-adelboden-be-toedliche-schuesse-in-adelboden-fuenf-polizisten-vor-gericht">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/bundesratswahl/departementsverteilung-warum-durfte-beat-jans-nicht-ins-wirtschaftsdepartement-wechseln">Chiesa wird Wirtschaftsminister, Jans bleibt im Justizdepartement</a></h3>
-    <div class="meta">SRF News – Schweiz · ~Dec 11, 2026</div>
-    <div class="why">outside / schweiz – Bundesrat</div>
-    <p class="summary">Der neu gewählte SVP-Bundesrat Marco Chiesa übernimmt das Wirtschaftsdepartement von Guy Parmelin. Ein Wechsel von Beat Jans ins WBF, über den im Vorfeld spekuliert worden war, kam nicht zustande; laut SRF wollten bürgerliche Kreise einen SP-Wirtschaftsminister verhindern. Der Bundesrat begründete den Entscheid mit Stabilität, die SVP ging mit ihrem Interesse am Justizdepartement leer aus.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/polizeieinsatz-in-adelboden-be-toedliche-schuesse-in-adelboden-fuenf-polizisten-vor-gericht">Tödliche Schüsse in Adelboden: Fünf Enzian-Polizisten vor Gericht</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 14, 2026</div>
+    <div class="why">outside / schweiz – Justiz</div>
+    <p class="summary">Vor dem Regionalgericht Oberland hat der Prozess gegen fünf Polizisten der Berner Sondereinheit Enzian begonnen. Sie waren 2020 an einem Einsatz beteiligt, bei dem ein 44-jähriger Mann mit Autismus in einer psychischen Krise erschossen wurde. Im Zentrum steht die Frage, ob alle abgegebenen Schüsse noch als verhältnismässige Notwehr gelten können; das Verfahren war erst nach einer Beschwerde der Familie wieder aufgenommen worden.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-zehntausende-protestieren-in-deutschen-staedten-gegen-die-afd">
+  <article class="card" data-link="https://www.srf.ch/news/international/treffen-in-miami-trump-wirbt-auf-g20-gipfel-fuer-investitionen-in-den-usa">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-zehntausende-protestieren-in-deutschen-staedten-gegen-die-afd">Zehntausende protestieren in deutschen Städten gegen die AfD</a></h3>
-    <div class="meta">SRF News – International · Dec 12, 2026</div>
-    <div class="why">outside / world – Deutschland</div>
-    <p class="summary">Wenige Tage nachdem Ulrich Siegmund in Sachsen-Anhalt zum ersten AfD-Ministerpräsidenten Deutschlands gewählt wurde, gingen am Samstag trotz Regen und Kälte in mehreren Grossstädten wie Berlin, Hamburg, Frankfurt und Mainz Menschen auf die Strasse. SRF nennt rund 130&#x27;000 Teilnehmende, mehr als erwartet. Viele forderten, das Bundesverfassungsgericht solle ein AfD-Verbot prüfen.</p>
+    <h3><a href="https://www.srf.ch/news/international/treffen-in-miami-trump-wirbt-auf-g20-gipfel-fuer-investitionen-in-den-usa">G20-Gipfel in Miami: Trump wirbt für Investitionen in den USA</a></h3>
+    <div class="meta">SRF News – International · Dec 14, 2026</div>
+    <div class="why">outside / world – G20</div>
+    <p class="summary">Die Staats- und Regierungschefs der G20 treffen sich am 14. und 15. Dezember im Golfresort des US-Präsidenten in Miami. Laut SRF nutzte Donald Trump den Auftakt, um ausländische Regierungen und Unternehmen zu Investitionen in den USA zu drängen. Der Gipfel läuft heute weiter.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/17-runde-der-super-league-luzern-kann-gegen-servette-doch-noch-gewinnen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron">Lugano schlägt Thun 2:1 und holt sich die Spitze von YB zurück</a></h3>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/17-runde-der-super-league-luzern-kann-gegen-servette-doch-noch-gewinnen">Luzern schlägt Servette 4:2 und zieht an den Genfern vorbei</a></h3>
     <div class="meta">SRF Sport – Fussball · Dec 13, 2026</div>
     <div class="why">outside / sport – Super League</div>
-    <p class="summary">Einen Tag nach YBs 5:1 gegen Lausanne konterte Lugano in der 17. Runde: Renato Steffen traf zur Führung, Thun glich durch Nico Maier rasch aus, ehe Antonios Papadopoulos nach einem Fehler des Thuner Goalies den Siegtreffer erzielte. Damit stehen die Tessiner wieder zuoberst, Thun fällt nach der neunten Saisonniederlage auf Rang 8.</p>
+    <p class="summary">Zum Abschluss der 17. Runde gewann der FC Luzern zuhause 4:2 gegen Servette; Matteo Di Giusto brachte die Innerschweizer früh per Penalty in Führung. Mit dem Sieg klettert Luzern auf Rang 6 und lässt Servette hinter sich. Vor der Winterpause steht noch eine Runde an, unter anderem mit Servette gegen YB am 20. Dezember.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/hoffenheim-gegen-bayern-2026-bundesliga-5226919/spielbericht">
+  <article class="card" data-link="https://www.kicker.de/bremen-gegen-leverkusen-2026-bundesliga-5226924/spielbericht">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/hoffenheim-gegen-bayern-2026-bundesliga-5226919/spielbericht">Hoffenheim – Bayern 3:1: Erste Bundesliga-Niederlage für die Münchner</a></h3>
+    <h3><a href="https://www.kicker.de/bremen-gegen-leverkusen-2026-bundesliga-5226924/spielbericht">Bremen – Leverkusen 0:3: Bayer erstmals in dieser Saison Zweiter</a></h3>
     <div class="meta">Kicker – Bundesliga · Dec 13, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Im Sonntagsspiel des 13. Spieltags kassierte der FC Bayern in Sinsheim seine erste Liganiederlage der Saison. Hlozek traf zweimal für die TSG, dazwischen glich Brown aus; Asllani machte kurz vor Schluss alles klar, nachdem Ulreich zuvor noch einen Elfmeter gehalten hatte. Kicker spricht von einem verdienten Sieg nach vielen Münchner Fehlern; Leverkusen nutzte das mit einem 3:0 in Bremen und ist neu Zweiter.</p>
+    <p class="summary">Leverkusen kontrollierte die Partie in Bremen und nutzte die Bayern-Niederlage in Hoffenheim: Kofane traf vor der Pause, Moreira und der eingewechselte Tillman legten nach. Es war der fünfte Ligasieg in Folge, Werder fällt auf Rang 7 zurück. Bremens einzige echte Chance hatte Füllkrug in der Nachspielzeit, Flekken parierte.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current">Adobe CX Enterprise release notes – December 2026</a></h3>
-    <div class="meta">Adobe Experience League · updated Dec 4–7, 2026</div>
-    <div class="why">core / adobe – AEP, Analytics &amp; CJA release</div>
-    <p class="summary">Adobe&#x27;s monthly roundup brings Coworker Chat deeper into analytics: it can now run Workspace-style analyses on Analytics report suites, dig into why a metric moved, and help migrate Analytics projects to Customer Journey Analytics by checking dimension and metric mappings. In CJA, Coworker can answer questions about Content Analytics data, while total population reporting has been postponed. Journey Optimizer adds a Vibes integration for Apple and Google Wallet passes, plus retargeting in orchestrated campaigns based on earlier message execution (Limited Availability).</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/">Doctors are getting paid $500 an hour to create AI clones of themselves</a></h3>
+    <div class="meta">MIT Technology Review · Dec 14, 2026 · also covered in “The AI clone economy” (same day)</div>
+    <div class="why">core / ai – synthetic respondents</div>
+    <p class="summary">Pharma companies have long paid physicians for market-research interviews; now startups such as Brox recruit doctors to train AI clones that can be interviewed instead, more cheaply and at scale. Brox claims its clones match real answers 87% of the time, but that figure comes from an internal study, and an outside researcher found the clones barely beat a generic model given basic demographics. Relevant for anyone being pitched “synthetic panels” for customer research.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/how-much-ad-budget-should-move-to-ai-shopping-in-2027/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/how-much-ad-budget-should-move-to-ai-shopping-in-2027/">How much ad budget should move to AI shopping in 2027?</a></h3>
+    <div class="meta">MarTech.org · Dec 14, 2026</div>
+    <div class="why">core / martech – AI commerce &amp; retail media</div>
+    <p class="summary">Rather than a fixed percentage, the piece argues for a capped test: price the smallest experiment that could inform a real decision, write down the assumptions, and limit spend. It warns against treating retailer orders, platform-attributed orders and AI mentions as interchangeable evidence of value. Context: AI-platform-driven US retail e-commerce is forecast at about $19.7B for 2026, slightly below earlier projections.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/can-cx-leaders-stop-departmental-bots-from-breaking-customer-journeys/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/can-cx-leaders-stop-departmental-bots-from-breaking-customer-journeys/">Can CX leaders stop departmental bots from breaking customer journeys?</a></h3>
+    <div class="meta">CMSWire · Dec 14, 2026</div>
+    <div class="why">core / cx – AI agents &amp; orchestration</div>
+    <p class="summary">Marketing, service and retention teams are each deploying their own AI agents, and every one can hit its local KPI while the overall customer journey gets worse. The article points out that metrics like containment rate and handle time measure activity rather than resolution. Its remedy: more decision authority for frontline staff and metrics that reward judgment and actual resolution.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/why-your-contact-center-taxonomy-is-lying-to-you/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/why-your-contact-center-taxonomy-is-lying-to-you/">Why your contact center taxonomy is lying to you</a></h3>
+    <div class="meta">CMSWire · Dec 14, 2026</div>
+    <div class="why">core / analytics – data quality</div>
+    <p class="summary">Under handle-time pressure, agents pick the quickest disposition code instead of the correct one, so contact-reason reporting quietly drifts away from reality. The author lays out a five-phase audit to rebuild the code set. A useful reminder that downstream CX analytics are only as good as the labels captured at the source.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/is-frictionless-cx-handing-attackers-the-keys-to-your-customer-journey/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/is-frictionless-cx-handing-attackers-the-keys-to-your-customer-journey/">Is frictionless CX handing attackers the keys to your customer journey?</a></h3>
+    <div class="meta">CMSWire · Dec 14, 2026</div>
+    <div class="why">core / cx – security &amp; fraud</div>
+    <p class="summary">Removing friction from digital journeys also removes checkpoints that stop fraudsters, the article argues. It cites IBM/Ponemon research finding that one in four malicious breaches was AI-enabled, a 56% jump on the previous year. The takeaway is to design risk-based friction into journeys deliberately instead of stripping it out everywhere.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition is a short Monday issue with 5 articles: MarTech.org, CMSWire and MIT Technology Review had nothing new over the weekend, MeasureCamp had no new post, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 9 articles: the Adobe blog and MeasureCamp had nothing new, and the BBC is not reachable from this run.
   </footer>
 </div>
 
