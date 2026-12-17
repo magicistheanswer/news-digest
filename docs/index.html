@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-16</title>
+<title>Morning News Digest — 2026-12-17</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,108 +95,101 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-16, Wednesday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, srf.ch, feeds.bbci.co.uk). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: MIT TR robots op-ed (URL 2026/12/15); CMSWire martech stack (datePublished 2026-12-15T16:33Z), CMO piece (2026-12-15T21:39Z), Zeta/Palantir/Tealium release (Dec 15); MarTech Optimove predictions (Dec 14, 7:00 ET), AI in social media (Dec 14), Creatio (Dec 14); MarTech vendor lock-in (listed Dec 14 per homepage results, exact timestamp not shown); SRF Rüstungsfonds (Nationalrat vote Tuesday Dec 15, also in Tagesschau 15.12.); SRF G20 Miami wrap-up commentary (after the Dec 14-15 summit); SRF Sport FCB/Kreuzer (Dec 15); Kicker Köln-Leipzig (matchday 13, Dec 11-13 weekend, same report series as the Dec 13 Bremen-Leverkusen report).
-  - Deduplicated: Creatio Winter 2027 release covered by both MarTech.org and CMSWire; shown once. MIT TR "The Download" (Dec 15) leads with the robots op-ed and the AI clone story already shown yesterday; not shown separately.
-  - Used (8 core / 4 outside): MIT TR, MarTech.org x4, CMSWire x3; SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: Adobe Experience Cloud Blog (nothing newer than the Dec 9/10 posts already shown). MeasureCamp (no new post; 2026 season ended with Zurich, Nov 21). BBC News / BBC Sport (bbc domains blocked). CMSWire Cvent/Goldcast (2025 story). Kicker 2. Bundesliga matchday 15 (not top flight).
-  - 12 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-17, Thursday):
+  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, srf.ch, technologyreview.com, feeds.bbci.co.uk). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates. WebFetch could not reach news.adobe.com either (DNS blocked), so the Adobe item is summarised from search results.
+  - Dates confirmed: MIT TR bots (URL 2026/12/16); Adobe Personal Agent Optimization (newsroom, Dec 16); MarTech Salesforce + Personalization vs relevance (Dec 16), AI judgment gap (Dec 15); CMSWire Invoca, next-buyer, Cognizant (Dec 16); SRF Grenzschutzinitiative, Guterres, Servette Chenois (all Dec 16).
+  - Deduplicated: Salesforce Marketing Cloud relaunch covered by MarTech.org and CMSWire; shown once.
+  - Used (8 core / 3 outside): MIT TR, Adobe, MarTech.org x3, CMSWire x3; SRF Schweiz, SRF International, SRF Sport.
+  - Skipped: Kicker (Gladbach/Polanski coaching change turned out to be ~3 months old; matchday 14 is only on Dec 18-20; no confirmed fresh top-flight article). MeasureCamp (no new post). BBC News / BBC Sport (bbc domains blocked). MarTech "Branch Universal Ads" (2018) and "marketing skills AI is making more valuable" (~4 months old). MIT TR sponsored pieces (Hitachi/Cisco, Capital One) and older AI open-records / humanoid-cleaning stories (Nov). CMSWire cost-cutting / outages pieces: not enough confirmed detail to summarise accurately.
+  - 11 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Wednesday, December 16, 2026 · 12 articles</div>
+    <div class="date">Thursday, December 17, 2026 · 11 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-kompromiss-bei-ruestungsfonds-budget-in-trockenen-tuechern">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/verschaerfungen-im-asylwesen-staenderat-sagt-nein-zur-svp-grenzschutzinitiative">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-kompromiss-bei-ruestungsfonds-budget-in-trockenen-tuechern">Wintersession: Nationalrat sagt Ja zum Rüstungsfonds, Budget steht</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 15, 2026</div>
-    <div class="why">outside / schweiz – Parlament</div>
-    <p class="summary">Der Nationalrat hat am Dienstag dem geplanten Rüstungsfonds zugestimmt; weil kleine Differenzen bleiben und der Ständerat das Geschäft schon dreimal beraten hat, muss nun die Einigungskonferenz ran. Der Kompromiss lässt den Fonds unabhängig von der Mehrwertsteuer-Frage starten und erlaubt ihm für 2027 eine Verschuldung von rund sechs Milliarden Franken. Über die Mehrwertsteuererhöhung selbst soll das Volk voraussichtlich 2028 abstimmen; auch das Budget ist unter Dach.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/verschaerfungen-im-asylwesen-staenderat-sagt-nein-zur-svp-grenzschutzinitiative" lang="de">Ständerat lehnt SVP-Grenzschutzinitiative klar ab</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 16, 2026</div>
+    <div class="why">outside / schweiz – Asylpolitik</div>
+    <p class="summary" lang="de">Der Ständerat ist dem Bundesrat gefolgt und hat die Grenzschutzinitiative der SVP mit 38 zu 5 Stimmen deutlich abgelehnt. Die Initiative verlangt Verschärfungen im Asylwesen. Als Nächstes berät der Nationalrat darüber.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie">
+  <article class="card" data-link="https://www.srf.ch/news/international/uno-generalsekretaer-guterres-zum-abschied-mangel-an-fuehrungsstaerke-in-der-welt">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie">G20 in Miami: Viel Show, wenig Substanz</a></h3>
-    <div class="meta">SRF News – International · Dec 15, 2026</div>
-    <div class="why">outside / world – G20 (Bilanz)</div>
-    <p class="summary">Fredy Gsteiger bilanziert den G20-Gipfel in Trumps Golfresort als Inszenierung ohne gemeinsame Linie: Zu globalen Themen wie Klima oder KI legte der Gastgeber keine mehrheitsfähigen Vorschläge vor. Konkretes kam vor allem bilateral zustande, etwa die Entschärfung des Whisky-Zollstreits zwischen Indien und Grossbritannien. Putins Videozuschaltung sorgte bei mehreren europäischen Regierungschefs für scharfe Kritik.</p>
+    <h3><a href="https://www.srf.ch/news/international/uno-generalsekretaer-guterres-zum-abschied-mangel-an-fuehrungsstaerke-in-der-welt" lang="de">Guterres zum Abschied: Der Welt fehlt Führungsstärke</a></h3>
+    <div class="meta">SRF News – International · Dec 16, 2026</div>
+    <div class="why">outside / world – UNO</div>
+    <p class="summary" lang="de">An seiner letzten Medienkonferenz in New York beklagte UNO-Generalsekretär António Guterres einen weltweiten Mangel an Führungsstärke. Gleichzeitig konnte sich der Sicherheitsrat auch im elften Wahlgang nicht auf seine Nachfolge einigen. Damit bleibt offen, wer die Vereinten Nationen ab Januar führt.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/er-spielte-einst-beim-fcb-basel-verpflichtet-oliver-kreuzer-als-sportdirektor">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/frauen-fussball/women-s-champions-league-servette-chenois-unterliegt-paris-und-scheidet-aus">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/er-spielte-einst-beim-fcb-basel-verpflichtet-oliver-kreuzer-als-sportdirektor">FC Basel holt Oliver Kreuzer als Sportdirektor</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 15, 2026</div>
-    <div class="why">outside / sport – Super League</div>
-    <p class="summary">Der kriselnde FC Basel hat einen neuen Sportchef: Der frühere FCB-Spieler Oliver Kreuzer übernimmt ab 2027. Er kommt in einer schwierigen Phase, denn Basel wartet seit Mitte September auf einen Sieg in der Super League und verlor zuletzt auch in Sion 2:3.</p>
-  </article>
-  <article class="card" data-link="https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht">Köln schlägt Leipzig überraschend deutlich</a></h3>
-    <div class="meta">Kicker – Bundesliga · Matchday 13 (Dec 11–13, 2026)</div>
-    <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Der 1. FC Köln setzte sich gegen RB Leipzig klar durch; zweimal traf Moore, und Torhüter Zieler hielt in den entscheidenden Momenten. Leipzig hatte zwar eine Drangphase, die aber zu kurz blieb, um die Partie zu drehen. Für Köln ist es ein Achtungserfolg gegen einen Spitzenklub, für RB ein Rückschlag.</p>
+    <h3><a href="https://www.srf.ch/sport/fussball/frauen-fussball/women-s-champions-league-servette-chenois-unterliegt-paris-und-scheidet-aus" lang="de">Servette Chênois verliert gegen Paris FC und scheidet aus</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 16, 2026</div>
+    <div class="why">outside / sport – Women's Champions League</div>
+    <p class="summary" lang="de">Zum Abschluss der Ligaphase verloren die Genferinnen zuhause 0:1 gegen Paris FC. Das einzige Tor erzielte Anaële Le Moguédec in der 68. Minute. Damit ist das Europacup-Abenteuer für Servette Chênois vorbei.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/">AI taught robots to think. Now they need to learn to move.</a></h3>
-    <div class="meta">MIT Technology Review · Dec 15, 2026</div>
-    <div class="why">core / ai – robotics</div>
-    <p class="summary">MIT professor and Eka Robotics cofounder Pulkit Agrawal argues that imitation learning has hit a ceiling for physical tasks: in one of his lab's assembly experiments, success plateaued around 80% even after some 100,000 demonstrations. His proposed route forward is letting robots practise through reinforcement learning in simulation instead of copying humans. A good counterweight to the current humanoid hype.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/">Bots have taken over the internet. The data confirms it.</a></h3>
+    <div class="meta">MIT Technology Review · Dec 16, 2026</div>
+    <div class="why">core / ai – web traffic</div>
+    <p class="summary">According to Cloudflare&#x27;s annual review, bots now generate more web traffic than people, and crawling for AI training has overtaken search as the main reason for bot activity. Human traffic is still growing, so people aren&#x27;t being replaced, but the gap keeps widening. This matters for analytics teams: bot filtering and agent traffic are becoming core measurement questions.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-marketing/your-martech-stack-isnt-broken-you-just-dont-know-what-you-own/">
+  <article class="card" data-link="https://news.adobe.com/news/2026/12/adobe-unveils-new-tools">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-marketing/your-martech-stack-isnt-broken-you-just-dont-know-what-you-own/">Your martech stack isn't broken. You just don't know what you own.</a></h3>
-    <div class="meta">CMSWire · Dec 15, 2026</div>
-    <div class="why">core / martech – stack governance</div>
-    <p class="summary">The piece argues that many “broken stack” complaints are really an inventory and ownership problem: business rules such as lead routing live hidden inside tools that nobody fully documents. Before buying or replacing platforms, teams should map what each system actually does and who owns its logic. Directly relevant to AEP/CJA rollouts where legacy rules surface late.</p>
+    <h3><a href="https://news.adobe.com/news/2026/12/adobe-unveils-new-tools">Adobe unveils new tools for brands as personal AI agents reshape shopping</a></h3>
+    <div class="meta">Adobe Newsroom · Dec 16, 2026</div>
+    <div class="why">core / adobe – CX Enterprise, agentic commerce</div>
+    <p class="summary">Adobe adds a Personal Agent Optimization capability that works with AEM and Adobe Brand Visibility to show how much traffic comes from AI agents, what they look for and where they get stuck. The AEM Sites Optimizer will suggest fixes, and a new Adobe Commerce Business Agent lets merchants recognise shopping agents and control which products and prices they see. Adobe will also support Meta&#x27;s Personal Agent Protocol. Its own data shows LLM-driven Cyber Monday traffic up 91% year over year.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-marketing/when-ai-runs-the-campaign-what-does-the-cmo-lead/">
+  <article class="card" data-link="https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-marketing/when-ai-runs-the-campaign-what-does-the-cmo-lead/">When AI runs the campaign, what does the CMO lead?</a></h3>
-    <div class="meta">CMSWire · Dec 15, 2026</div>
-    <div class="why">core / martech – AI &amp; org design</div>
-    <p class="summary">As autonomous systems take over more campaign decisions such as targeting, bidding and content variants, the article asks where marketing leadership adds value. Its answer centres on setting guardrails, defining what success means and owning the judgment calls that models cannot make. It frames the CMO role as shifting from running campaigns to governing the systems that run them.</p>
+    <h3><a href="https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/">Salesforce stitches AI tools into Marketing Cloud. Now what?</a></h3>
+    <div class="meta">MarTech.org · Dec 16, 2026 · also covered by CMSWire (Dec 16)</div>
+    <div class="why">core / martech – platform news</div>
+    <p class="summary">Salesforce&#x27;s Marketing Cloud relaunch bundles acquired companies, partner integrations and external chat interfaces under one name, with new AI discovery and agent tools such as Campaign Agent. MarTech notes that key pieces, like the Contentful connector for localising approved assets, only arrive later in December, and some autonomous features won&#x27;t reach beta until February. CMSWire adds that the performance figures in the announcement are Salesforce&#x27;s own and unverified.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/the-wire/zeta-global-and-palantir-expand-strategic-partnership-to-include-tealium-advancing-customer-da-01/">
+  <article class="card" data-link="https://www.cmswire.com/the-wire/ai-agent-calls-to-businesses-jump-158-as-bots-shop-for-consumers-invoca-finds/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/the-wire/zeta-global-and-palantir-expand-strategic-partnership-to-include-tealium-advancing-customer-da-01/">Zeta and Palantir extend their partnership to Tealium</a></h3>
-    <div class="meta">CMSWire (press release) · Dec 15, 2026</div>
-    <div class="why">core / cdp – market moves</div>
-    <p class="summary">Fresh off its $525M Tealium acquisition, Zeta Global is bringing Tealium's data infrastructure into its Palantir partnership so Foundry customers can connect Tealium directly. Planned post-training tools would let enterprises fine-tune open-weight AI models on their own first-party data. Another sign the CDP market is reorganising around AI and data-sovereignty pitches.</p>
+    <h3><a href="https://www.cmswire.com/the-wire/ai-agent-calls-to-businesses-jump-158-as-bots-shop-for-consumers-invoca-finds/">AI agent calls to businesses jump 158%, Invoca finds</a></h3>
+    <div class="meta">CMSWire (press release) · Dec 16, 2026</div>
+    <div class="why">core / cx – AI agents</div>
+    <p class="summary">Invoca analysed 29 million inbound calls and found that calls placed by personal AI agents rose 158% between January and November 2026. Meta&#x27;s Muse assistant accounted for many of them and tended to have longer conversations. The fastest-growing agents now ask for quotes, compare options and book appointments for consumers. Vendor data, but a useful signal for call and journey analytics.</p>
   </article>
-  <article class="card" data-link="https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/">
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/your-next-buyer-wont-see-your-ads-their-agent-wont-either/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/">How to protect your data layer from martech vendor lock-in</a></h3>
-    <div class="meta">MarTech.org · Dec 14, 2026</div>
-    <div class="why">core / cdp – composable architecture</div>
-    <p class="summary">The guide recommends treating the cloud warehouse as the system of record and the CDP as an activation layer, so raw events, identity graphs and consent records survive a vendor swap. It also advises keeping tracking plans and identity rules in version-controlled docs rather than vendor UIs. On contracts, insist on full export of profiles, audiences and logs in open formats plus a 90–180-day transition window.</p>
+    <h3><a href="https://www.cmswire.com/digital-marketing/your-next-buyer-wont-see-your-ads-their-agent-wont-either/">Your next buyer won&#x27;t see your ads. Their agent won&#x27;t either.</a></h3>
+    <div class="meta">CMSWire · Dec 16, 2026</div>
+    <div class="why">core / martech – AI visibility</div>
+    <p class="summary">Zach Ball argues that paid social and display don&#x27;t get cited in AI-generated answers, so brands need someone clearly responsible for how often they show up there. He treats AI visibility as its own channel, with its own owner and metrics, rather than a side task for SEO. It fits with today&#x27;s Adobe and Invoca news on agent-driven buying.</p>
   </article>
-  <article class="card" data-link="https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/cognizant-google-cloud-target-healthcare-cx-agents/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/">Where AI fits in social media (and where humans must lead)</a></h3>
-    <div class="meta">MarTech.org · Dec 14, 2026</div>
-    <div class="why">core / martech – AI workflows</div>
-    <p class="summary">Ed Poppe proposes splitting social work into AI on the front end (pattern research) and back end (production help), with humans in the middle owning creative judgment and fact checks. He warns that fully automated copy-image-schedule pipelines produce flat content. Practical tip: agree on approval checkpoints before connecting AI tools to live accounts.</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/cognizant-google-cloud-target-healthcare-cx-agents/">Cognizant and Google Cloud target healthcare CX agents</a></h3>
+    <div class="meta">CMSWire · Dec 16, 2026</div>
+    <div class="why">core / cx – agent quality</div>
+    <p class="summary">Cognizant launched an optimisation service for AI agents built on Google Cloud&#x27;s Gemini for CX, starting with healthcare. The service targets errors that matter there, such as misread drug names and wrong answers to coverage questions. It&#x27;s an example of a new service layer that tests and tunes agents after they go live.</p>
   </article>
-  <article class="card" data-link="https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive/">
+  <article class="card" data-link="https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive/">2027 marketing predictions: why cheap content can get expensive</a></h3>
-    <div class="meta">MarTech.org (sponsored, Optimove) · Dec 14, 2026</div>
+    <h3><a href="https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/">Personalization vs. relevance: What marketers get wrong</a></h3>
+    <div class="meta">MarTech.org · Dec 16, 2026</div>
     <div class="why">core / martech – personalization</div>
-    <p class="summary">This vendor-authored piece argues that since AI made content nearly free to produce, the real 2027 skill is deciding what not to send. It cites Optimove's own research suggesting fewer, better-targeted messages build loyalty faster. It also flags that AI-assistant shopping leaves no clean referral trail, pushing marketers to predict value from first purchases. Treat the numbers as vendor data.</p>
+    <p class="summary">In a short conversation with Mike Pastore, Acoustic CMO Alexi Hatch argues that traditional personalization, such as inserting a name or a segment, no longer sets a brand apart. Her point is that relevance, meaning the right message for the customer&#x27;s current context, is now the real competitive advantage. A quick read that fits the &#x27;send less, but better&#x27; theme in recent coverage.</p>
   </article>
-  <article class="card" data-link="https://martech.org/creatio-brings-agents-into-the-field/">
+  <article class="card" data-link="https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/creatio-brings-agents-into-the-field/">Creatio brings agents into the field</a></h3>
-    <div class="meta">MarTech.org · Dec 14, 2026 · also covered by CMSWire (Dec 15)</div>
-    <div class="why">core / martech – CRM &amp; agents</div>
-    <p class="summary">Creatio's Winter 2027 release extends its “AI Twin” assistant into tools such as Zoom, Outlook and even car dashboards, and adds admin controls for governing autonomous agents. The company also launched an AI Accelerator that it says speeds up implementations by up to 10x. Shows how CRM vendors are racing to put agents where reps already work.</p>
+    <h3><a href="https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/">Closing the AI judgment gap in early-career marketing talent</a></h3>
+    <div class="meta">MarTech.org · Dec 15, 2026</div>
+    <div class="why">core / martech – teams &amp; skills</div>
+    <p class="summary">Milton Hwang notes that AI lets junior marketers produce polished work that they can&#x27;t yet judge, adapt or defend. He proposes a feedback loop modelled on code review: seniors look at the reasoning behind the output, not just the output itself. Useful for anyone mentoring analysts who rely heavily on AI tools.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 12 articles: the Adobe blog and MeasureCamp had nothing new, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 11 articles: Kicker and MeasureCamp had nothing fresh that could be confirmed, and the BBC is not reachable from this run.
   </footer>
 </div>
 
