@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-18</title>
+<title>Morning News Digest — 2026-12-19</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,86 +95,87 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-18, Friday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 for every feed host: martech.org, cmswire.com, technologyreview.com, srf.ch, kicker.de, bbci.co.uk, measurecamp.org, blog.adobe.com). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: MIT TR charts (URL 2026/12/17); CMSWire holiday surge, DXP/agentic, Contentful-Asana (bylines Dec 17); MarTech HubSpot (Dec 15 byline / Dec 17 listing), MarTech real-time decisions (~1 day old per search metadata); SRF Titlis SUST report (Tagesschau 17.12.), SRF Nationalrat Staendemehr (debate Dec 15/16), SRF UNDOF peacekeepers (~Dec 17).
-  - Used (6 core / 3 outside): MIT TR, CMSWire x3, MarTech.org x2; SRF Schweiz x2, SRF International.
-  - Skipped: Adobe (nothing newer than the Dec 16 newsroom item already shown). MarTech "latest AI-powered martech news" roundup (rolling URL already shown Dec 11; new Dec 17 entries incl. ZoomInfo/Lavender not shown to avoid a repeat link). Older MarTech pieces surfaced by search (MOps coherence Dec 4, CMO planning Aug 14, B2B shifts ~Oct). CMSWire "Customers never start over" (sponsored). MIT TR longevity piece (off-topic). Kicker (only post-Hoffenheim follow-ups of a match already covered Dec 14; matchday 14 starts tonight with Bayern-Bremen). SRF Sport (no confirmed fresh football article; Super League's last round is Dec 19/20). MeasureCamp (no new post). BBC News / BBC Sport (blocked). Sport sub-topic therefore empty today.
+  Run notes (2026-12-19, Saturday):
+  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, technologyreview.com, srf.ch; cmswire.com not resolvable). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
+  - Dates confirmed: MIT TR methane + Download (URL 2026/12/18); CMSWire ChatGPT for Marketing (Dec 18 listing), AI call center (Dec 16 byline), 2027 CX predictions (Dec 14 byline); MarTech AI agent costs (search metadata "0 days ago" + Nov 2026 source report, so inferred ~Dec 18/19); SRF Wetzikon + Epstein (18.12.); Kicker Bayern-Bremen (Fri Dec 18, matchday 14).
+  - Used (6 core / 3 outside): CMSWire x3, MIT TR x2, MarTech.org x1; SRF Schweiz, SRF International, Kicker.
+  - Skipped: Adobe blog/newsroom (nothing new since the Dec 10 blog and Dec 16 newsroom items already shown; Adobe's ChatGPT for Marketing plugins are covered via the CMSWire card). MarTech AI judgment gap (shown Dec 17), Ad-hoc creative requests / 2027 KPI pieces (could not confirm dates). CMSWire Salesforce Marketing Cloud AI (same story as MarTech's Salesforce piece shown Dec 17); CMSWire "Your next buyer won't see your ads" (shown Dec 17). MIT TR longevity piece (off-topic). SRF Ruestungsfonds financing vote (follow-up to Dec 16 story; kept Schweiz to one item). SRF Sport (Super League's final round before the break is Dec 19/20, so no fresh report yet). MeasureCamp (no new post; last 2026 event was Nov 21). BBC News / BBC Sport (domain blocked for search too).
+  - CMSWire ChatGPT-for-Marketing item may be tagged "Sponsored" on listing pages (could not verify, as the site is unreachable). It is included because of the Adobe launch-partner news and flagged in the summary.
   - 9 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Friday, December 18, 2026 · 9 articles</div>
+    <div class="date">Saturday, December 19, 2026 · 9 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/gondelunglueck-am-titlis-windalarm-wurde-zwei-stunden-lang-ignoriert">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/kanton-zuerich-spital-wetzikon-ist-konkurs">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/gondelunglueck-am-titlis-windalarm-wurde-zwei-stunden-lang-ignoriert" lang="de">Titlis-Gondelunglück: Windalarm war über zwei Stunden aktiv</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 17, 2026</div>
-    <div class="why">outside / schweiz – Unfalluntersuchung</div>
-    <p class="summary" lang="de">Die SUST hat ihren Schlussbericht zum tödlichen Gondelabsturz der Titlis Xpress veröffentlicht: Eine Kabine geriet bei starkem Seitenwind ins Pendeln, prallte gegen ein Stützenpodest und löste sich vom Seil. Der Windalarm lief bereits seit über zwei Stunden, der Betrieb wurde trotzdem nicht eingestellt – warum, konnte die SUST nicht klären. Die Schuldfrage klärt ein separates Strafverfahren gegen zwei Mitarbeiter.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/kanton-zuerich-spital-wetzikon-ist-konkurs" lang="de">Spital Wetzikon ist Konkurs</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 18, 2026</div>
+    <div class="why">outside / schweiz – Gesundheitswesen</div>
+    <p class="summary" lang="de">Das Bezirksgericht Hinwil hat den Konkurs über das Spital Wetzikon eröffnet, nachdem die Grossgläubiger den Sanierungsplan nach rund zweieinhalb Jahren Nachlassstundung abgelehnt hatten. Der Betrieb läuft vorerst unter der Regie des Konkursamts weiter, der Kanton ist aber auf eine Schliessung vorbereitet. Für die rund 900 Angestellten wurde eine Taskforce aktiviert; eine Übernahme durch Infracore und Swiss Medical Network ist wahrscheinlicher geworden.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu">
+  <article class="card" data-link="https://www.srf.ch/news/international/usa/us-kongress-ueberstimmt-trump-epstein-akten-was-bedeutet-trumps-niederlage-fuer-seine-macht">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu" lang="de">Nationalrat will für das EU-Vertragspaket nur das Volksmehr</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 16, 2026</div>
-    <div class="why">outside / schweiz – Bilaterale III</div>
-    <p class="summary" lang="de">Nach tagelanger Debatte hat sich der Nationalrat dagegen ausgesprochen, das Vertragspaket mit der EU dem Ständemehr zu unterstellen – ein fakultatives Referendum soll genügen. Der Ständerat hatte zuvor das Gegenteil beschlossen. Die Differenz muss nun in der Frühjahrssession bereinigt werden.</p>
+    <h3><a href="https://www.srf.ch/news/international/usa/us-kongress-ueberstimmt-trump-epstein-akten-was-bedeutet-trumps-niederlage-fuer-seine-macht" lang="de">Epstein-Akten: US-Kongress überstimmt Trumps Veto</a></h3>
+    <div class="meta">SRF News – International · Dec 18, 2026</div>
+    <div class="why">outside / world – USA</div>
+    <p class="summary" lang="de">Senat und Repräsentantenhaus haben Trumps Veto gegen die Freigabe weiterer Epstein-Akten mit klarer Mehrheit überstimmt. SRF ordnet ein, was diese seltene Niederlage im eigenen Lager über die Machtverhältnisse in Washington aussagt. Für Trump ist es eines der deutlichsten Signale, dass seine Partei ihm nicht mehr in allem folgt.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-nepal-verlangt-aufklaerung-zum-tod-von-uno-friedenssoldaten">
+  <article class="card" data-link="https://www.kicker.de/bayern-gegen-bremen-2026-bundesliga-5226926/spielbericht">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-nepal-verlangt-aufklaerung-zum-tod-von-uno-friedenssoldaten" lang="de">Vier UNO-Blauhelme bei israelischem Beschuss in Syrien getötet</a></h3>
-    <div class="meta">SRF News – International · Dec 17, 2026</div>
-    <div class="why">outside / world – Nahost / UNO</div>
-    <p class="summary" lang="de">Bei israelischem Artilleriefeuer auf eine Einrichtung der UNDOF-Mission im Süden Syriens sind vier nepalesische Friedenssoldaten ums Leben gekommen. Israels Armee spricht von einem unbeabsichtigten Treffer, Nepal verurteilt den Angriff scharf und verlangt eine Untersuchung. Die UNDOF überwacht seit 1974 den Waffenstillstand auf den Golanhöhen.</p>
+    <h3><a href="https://www.kicker.de/bayern-gegen-bremen-2026-bundesliga-5226926/spielbericht" lang="de">Bayern schlägt Bremen 2:0 und beendet die Mini-Krise</a></h3>
+    <div class="meta">Kicker – Bundesliga · Dec 18, 2026</div>
+    <div class="why">outside / sport – Bundesliga</div>
+    <p class="summary" lang="de">Zum Auftakt des 14. Spieltags gewinnt der FC Bayern verdient 2:0 gegen Werder Bremen: Luis Díaz trifft früh, Upamecano köpft nach einer Ecke zur Entscheidung. Die Münchner dominieren mit rund zwei Dritteln Ballbesitz und 19:7 Torschüssen; Gnabry feiert sein Startelf-Comeback. Damit geht Bayern versöhnlich in die Winterpause, weiter geht es am 9. Januar in Gladbach.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/">
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/">These 10 charts show what changed in AI in 2026</a></h3>
-    <div class="meta">MIT Technology Review · Dec 17, 2026</div>
-    <div class="why">core / ai – year in review</div>
-    <p class="summary">MIT Technology Review&#x27;s year-end chart pack argues that simply scaling models is hitting limits from data scarcity and chip costs, while Chinese open-weight models trail US ones by only a few months. It also tracks AI-assisted cyberattacks on federal systems and a sharp rise in local moratoriums on data centres. A handy one-stop recap for 2027 planning conversations.</p>
+    <h3><a href="https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/">OpenAI launches ChatGPT for Marketing – Adobe ships two plugins</a></h3>
+    <div class="meta">CMSWire · Dec 18, 2026</div>
+    <div class="why">core / adobe – CX Enterprise Coworker in ChatGPT</div>
+    <p class="summary">OpenAI introduced ChatGPT for Marketing, with a plugin that connects to tools such as HubSpot, Canva, Figma, Semrush and Salesforce Marketing Cloud across six campaign stages. Adobe is a launch partner with two plugins: CX Enterprise Coworker (insights, governed briefs, audiences and approvals using CJA, AEM, Workfront and AJO) and Adobe for ChatGPT (Photoshop, Express, Firefly). Which features you get depends on your Adobe entitlements and admin settings. Note: some CMSWire listings label this piece as sponsored.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/did-the-holiday-surge-prove-ai-agents-for-cx-have-arrived/">
+  <article class="card" data-link="https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/did-the-holiday-surge-prove-ai-agents-for-cx-have-arrived/">Did the holiday surge prove AI agents for CX have arrived?</a></h3>
-    <div class="meta">CMSWire · Dec 17, 2026</div>
-    <div class="why">core / cx – AI agents</div>
-    <p class="summary">Pierre DeBois looks at Salesforce&#x27;s claim that AI agents influenced nearly one in four Cyber Week dollars. Routine questions such as order status were handled well, but the hand-off to human staff still decided how many interactions ended. The takeaway: agent success metrics need to include the escalation path, not just deflection.</p>
+    <h3><a href="https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/">AI agent costs depend on the work they do and the way they do it</a></h3>
+    <div class="meta">MarTech.org · ~Dec 18, 2026</div>
+    <div class="why">core / martech – AI agents / budgeting</div>
+    <p class="summary">Drawing on a Wharton AI &amp; Analytics and Accenture study of more than 18,000 tasks across 923 occupations, the article explains why there is no single price tag for an AI agent. Costs scale with task complexity, compute and how much human oversight remains. The estimates are a floor for mature enterprises, which is worth knowing before 2027 budget talks.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-experience/dxp-is-dead-dont-let-agentic-become-the-same-buzzword/">
+  <article class="card" data-link="https://www.cmswire.com/contact-center/is-this-the-year-ai-dominates-the-call-center/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-experience/dxp-is-dead-dont-let-agentic-become-the-same-buzzword/">DXP is dead. Will &#x27;agentic&#x27; become the next empty buzzword?</a></h3>
-    <div class="meta">CMSWire · Dec 17, 2026</div>
-    <div class="why">core / martech – DXP / positioning</div>
-    <p class="summary">Derek Barka notes that since June three of the biggest digital-experience vendors have stopped calling themselves DXPs. He warns that &#x27;agentic&#x27; risks the same fate as a vague, stretched label, and urges buyers to ask what concretely changes in workflows. Relevant context for how Adobe and its competitors are repositioning.</p>
+    <h3><a href="https://www.cmswire.com/contact-center/is-this-the-year-ai-dominates-the-call-center/">Is 2027 the year the AI call center grows up?</a></h3>
+    <div class="meta">CMSWire · Dec 16, 2026</div>
+    <div class="why">core / cx – contact center AI</div>
+    <p class="summary">Scott Clark notes that contact centers are moving budget from pure automation toward tools that support human agents. He cites Gartner: service AI spending is up 38%, but only 4% of leaders have seen the return they expected. A Metrigy study adds that more than a third of interactions now start with an AI triage agent.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-experience/contentful-launches-asana-app-for-workflow-sync/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-experience/contentful-launches-asana-app-for-workflow-sync/">Contentful&#x27;s new Asana app puts project tasks inside content entries</a></h3>
-    <div class="meta">CMSWire · Dec 17, 2026</div>
-    <div class="why">core / martech – content operations</div>
-    <p class="summary">Contentful released an app, launched December 16, that lets editors create and update Asana tasks without leaving a content entry. The aim is to stop status and review work from drifting between the CMS and the project tool. A small but practical step toward tighter content-ops workflows.</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/">2027 CX predictions: your next caller may be an AI agent</a></h3>
+    <div class="meta">CMSWire · Dec 14, 2026</div>
+    <div class="why">core / cx – 2027 outlook</div>
+    <p class="summary">Adrian Swinscoe collected predictions from 39 CX leaders. Two themes recur: customers' own AI agents will contact brands for them, changing call volumes and how identity is checked, and brands that are open about using AI while offering a quick route to a human will win trust. The leaders also warn against &quot;agent-washing&quot;.</p>
   </article>
-  <article class="card" data-link="https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/">HubSpot updates: the self-updating CRM takes shape</a></h3>
-    <div class="meta">MarTech.org · Dec 15–17, 2026</div>
-    <div class="why">core / martech – CRM / AI</div>
-    <p class="summary">MarTech&#x27;s review of HubSpot&#x27;s latest releases shows the &#x27;self-updating CRM&#x27; from Unbound turning into features: Deal Progression fills qualification fields (e.g. MEDDIC, SPICED) from calls and emails. A segment sentiment analysis in private beta pulls recurring themes from conversations. Note the cost model: each AI update to a custom property consumes credits.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/">The shocking methane math of the data center boom</a></h3>
+    <div class="meta">MIT Technology Review · Dec 18, 2026</div>
+    <div class="why">core / ai – infrastructure &amp; climate</div>
+    <p class="summary">About 100 off-grid power plants for data centers, totalling more than 115 GW, have been proposed, many using gas-fired reciprocating engines. The piece shows that these engines can let a lot of unburned methane escape, so the climate cost of AI compute may be far higher than CO2 figures suggest. This is useful background on the energy debate around AI.</p>
   </article>
-  <article class="card" data-link="https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/">Which customer engagement decisions need to be in real time?</a></h3>
-    <div class="meta">MarTech.org · ~Dec 17, 2026</div>
-    <div class="why">core / martech – decisioning</div>
-    <p class="summary">The piece argues that speed is not the goal in itself: marketers should audit their touchpoints and identify the few decision points where real-time changes outcomes. It suggests a middle ground in which AI proposes the next message, channel or timing while marketers keep the business rules. Useful framing for real-time CDP and journey-orchestration use cases.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology">The Download: Anthropic funds tests of Claude's biology ideas</a></h3>
+    <div class="meta">MIT Technology Review · Dec 18, 2026</div>
+    <div class="why">core / ai – daily briefing</div>
+    <p class="summary">The Download newsletter leads with Anthropic putting $100 million into lab tests of hypotheses that its Claude models generated in biology. It also covers a record €2 billion EU fine against TikTok for addictive design and House Democrats' plans for taxing and regulating AI. It is a quick way to catch up on AI policy and research news.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 9 articles: Adobe, Kicker, SRF Sport and MeasureCamp had nothing fresh that could be confirmed, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 9 articles: Adobe (no new post beyond the ChatGPT plugins covered above), SRF Sport and MeasureCamp had nothing fresh that could be confirmed, and the BBC is not reachable from this run.
   </footer>
 </div>
 

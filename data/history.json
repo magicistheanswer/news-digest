@@ -1,61 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-11",
-      "link": "https://www.srf.ch/news/wirtschaft/schweizer-geldpolitik-die-snb-haelt-weiter-am-nullzins-fest",
-      "title": "Die SNB hält weiter am Nullzins fest"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.srf.ch/news/international/keine-dritte-amtszeit-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren",
-      "title": "Von der Leyen will 2029 als EU-Kommissionschefin aufhören"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.srf.ch/sport/fussball/conference-league/conference-league-5-runde-trotz-traumstart-lugano-laesst-in-kopenhagen-punkte-liegen",
-      "title": "Trotz Traumstart: Lugano lässt in Kopenhagen Punkte liegen"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.kicker.de/capaldo-nothelfer-statt-luxus-1279566/artikel",
-      "title": "HSV muss nach dem Omari-Schock wieder improvisieren"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "title": "The EV transition is coming. What happens to gas stations?"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs",
-      "title": "The Download: AI attacks knock out unemployment portals"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
-      "title": "AI-powered martech releases: Canva Cora, ZoomInfo buys Lavender"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://martech.org/how-agentic-ai-enables-self-healing-websites/",
-      "title": "How agentic AI enables self-healing websites"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.cmswire.com/customer-experience/why-does-customer-context-disappear-in-the-last-mile-of-cx/",
-      "title": "The last mile of customer data is where CX value disappears"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.cmswire.com/digital-marketing/which-customer-workflow-should-your-marketing-team-hand-claude-first/",
-      "title": "Which customer workflow should your marketing team hand to an AI assistant first?"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.cmswire.com/digital-asset-management/i-wrote-dams-obituary-last-year-i-got-the-name-wrong/",
-      "title": "I wrote DAM's obituary last year. I got the name wrong"
-    },
-    {
       "date": "2026-12-12",
       "link": "https://www.srf.ch/news/schweiz/ausbildung-und-forschung-bundesrat-will-lifesciences-standort-schweiz-staerken",
       "title": "Bundesrat will den Life-Sciences-Standort Schweiz stärken"
@@ -374,6 +319,51 @@
       "date": "2026-12-18",
       "link": "https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/",
       "title": "Which customer engagement decisions need to be in real time?"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.srf.ch/news/schweiz/kanton-zuerich-spital-wetzikon-ist-konkurs",
+      "title": "Spital Wetzikon ist Konkurs"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.srf.ch/news/international/usa/us-kongress-ueberstimmt-trump-epstein-akten-was-bedeutet-trumps-niederlage-fuer-seine-macht",
+      "title": "Epstein-Akten: US-Kongress überstimmt Trumps Veto"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.kicker.de/bayern-gegen-bremen-2026-bundesliga-5226926/spielbericht",
+      "title": "Bayern schlägt Bremen 2:0 und beendet die Mini-Krise"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/",
+      "title": "OpenAI launches ChatGPT for Marketing – Adobe ships two plugins"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/",
+      "title": "AI agent costs depend on the work they do and the way they do it"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.cmswire.com/contact-center/is-this-the-year-ai-dominates-the-call-center/",
+      "title": "Is 2027 the year the AI call center grows up?"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/",
+      "title": "2027 CX predictions: your next caller may be an AI agent"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "title": "The shocking methane math of the data center boom"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology",
+      "title": "The Download: Anthropic funds tests of Claude's biology ideas"
     }
   ]
 }
