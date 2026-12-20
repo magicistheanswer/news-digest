@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-19</title>
+<title>Morning News Digest — 2026-12-20</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,87 +95,58 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-19, Saturday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, technologyreview.com, srf.ch; cmswire.com not resolvable). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: MIT TR methane + Download (URL 2026/12/18); CMSWire ChatGPT for Marketing (Dec 18 listing), AI call center (Dec 16 byline), 2027 CX predictions (Dec 14 byline); MarTech AI agent costs (search metadata "0 days ago" + Nov 2026 source report, so inferred ~Dec 18/19); SRF Wetzikon + Epstein (18.12.); Kicker Bayern-Bremen (Fri Dec 18, matchday 14).
-  - Used (6 core / 3 outside): CMSWire x3, MIT TR x2, MarTech.org x1; SRF Schweiz, SRF International, Kicker.
-  - Skipped: Adobe blog/newsroom (nothing new since the Dec 10 blog and Dec 16 newsroom items already shown; Adobe's ChatGPT for Marketing plugins are covered via the CMSWire card). MarTech AI judgment gap (shown Dec 17), Ad-hoc creative requests / 2027 KPI pieces (could not confirm dates). CMSWire Salesforce Marketing Cloud AI (same story as MarTech's Salesforce piece shown Dec 17); CMSWire "Your next buyer won't see your ads" (shown Dec 17). MIT TR longevity piece (off-topic). SRF Ruestungsfonds financing vote (follow-up to Dec 16 story; kept Schweiz to one item). SRF Sport (Super League's final round before the break is Dec 19/20, so no fresh report yet). MeasureCamp (no new post; last 2026 event was Nov 21). BBC News / BBC Sport (domain blocked for search too).
-  - CMSWire ChatGPT-for-Marketing item may be tagged "Sponsored" on listing pages (could not verify, as the site is unreachable). It is included because of the Adobe launch-partner news and flagged in the summary.
-  - 9 articles instead of 15 (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-20, Sunday):
+  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, technologyreview.com, srf.ch, kicker.de, bbci.co.uk). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
+  - Dates confirmed: SRF France protests (Tagesschau 19.12. lists them); SRF Basel-FCZ abandonment (match Sa 19.12.2026); Kicker Leverkusen-Frankfurt (matchday 14, the day after Bayern-Bremen on Fri Dec 18); MarTech referral-data piece (Dec 14 per a MarTech related-articles listing, "4 days ago" in search metadata, so approximate); Adobe blog (URL 2026/12/16).
+  - Used (2 core / 3 outside): MarTech.org, Adobe Blog; SRF International, SRF Sport, Kicker.
+  - Skipped: MIT Technology Review (newest items Dec 17/18 already shown or overlapping; nothing dated Dec 19 found). CMSWire (nothing new beyond items already shown; Salesforce MC AI piece = same story as MarTech Dec 17). MarTech "MOps ... coherence in 2027" (Dec 4, too old), "Dear [First Name]" and "2027 KPIs" (dates unconfirmed). SRF Schweiz (only a minor Zurich club incident piece; Spital Wetzikon already shown). SRF Ebola (~7000 deaths) and Putin army expansion (dates unconfirmed). MeasureCamp (no new post). BBC News / BBC Sport (blocked).
+  - 5 articles instead of 15, with the mix tilted to outside on a quiet weekend (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Saturday, December 19, 2026 · 9 articles</div>
+    <div class="date">Sunday, December 20, 2026 · 5 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/kanton-zuerich-spital-wetzikon-ist-konkurs">
+  <article class="card" data-link="https://srf.ch/news/international/proteste-in-frankreich-zehntausende-sicherheitskraefte-wenig-demonstrierende">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/kanton-zuerich-spital-wetzikon-ist-konkurs" lang="de">Spital Wetzikon ist Konkurs</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 18, 2026</div>
-    <div class="why">outside / schweiz – Gesundheitswesen</div>
-    <p class="summary" lang="de">Das Bezirksgericht Hinwil hat den Konkurs über das Spital Wetzikon eröffnet, nachdem die Grossgläubiger den Sanierungsplan nach rund zweieinhalb Jahren Nachlassstundung abgelehnt hatten. Der Betrieb läuft vorerst unter der Regie des Konkursamts weiter, der Kanton ist aber auf eine Schliessung vorbereitet. Für die rund 900 Angestellten wurde eine Taskforce aktiviert; eine Übernahme durch Infracore und Swiss Medical Network ist wahrscheinlicher geworden.</p>
+    <h3><a href="https://srf.ch/news/international/proteste-in-frankreich-zehntausende-sicherheitskraefte-wenig-demonstrierende" lang="de">Proteste in Frankreich: riesiges Polizeiaufgebot, weniger Demonstrierende als befürchtet</a></h3>
+    <div class="meta">SRF News – International · Dec 19, 2026</div>
+    <div class="why">outside / world – Frankreich</div>
+    <p class="summary" lang="de">Frankreich hat für einen landesweiten Protesttag im Stil der «Gilets jaunes» Zehntausende Sicherheitskräfte aufgeboten, auch in Paris. Die Beteiligung blieb deutlich hinter den Befürchtungen zurück. Die Angaben zur Zahl der Teilnehmenden gehen je nach Quelle und Zeitpunkt weit auseinander.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/usa/us-kongress-ueberstimmt-trump-epstein-akten-was-bedeutet-trumps-niederlage-fuer-seine-macht">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/usa/us-kongress-ueberstimmt-trump-epstein-akten-was-bedeutet-trumps-niederlage-fuer-seine-macht" lang="de">Epstein-Akten: US-Kongress überstimmt Trumps Veto</a></h3>
-    <div class="meta">SRF News – International · Dec 18, 2026</div>
-    <div class="why">outside / world – USA</div>
-    <p class="summary" lang="de">Senat und Repräsentantenhaus haben Trumps Veto gegen die Freigabe weiterer Epstein-Akten mit klarer Mehrheit überstimmt. SRF ordnet ein, was diese seltene Niederlage im eigenen Lager über die Machtverhältnisse in Washington aussagt. Für Trump ist es eines der deutlichsten Signale, dass seine Partei ihm nicht mehr in allem folgt.</p>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen" lang="de">Basel – Zürich wegen Starkregens beim Stand von 1:0 abgebrochen</a></h3>
+    <div class="meta">SRF Sport – Super League · Dec 19, 2026</div>
+    <div class="why">outside / sport – Super League</div>
+    <p class="summary" lang="de">Der Klassiker im St. Jakob-Park wurde nach rund 15 Minuten abgebrochen, weil sich auf dem Rasen tiefe Pfützen gebildet hatten. Basel führte nach Celars Tor in der 2. Minute. Die Partie wird im neuen Jahr ab der 15. Minute fortgesetzt; das Datum steht noch nicht fest. Für den unter Druck stehenden FCB-Trainer Jokanovic kommt die Pause ungelegen. In der gleichen Runde trennten sich Lausanne und St. Gallen 2:2.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/bayern-gegen-bremen-2026-bundesliga-5226926/spielbericht">
+  <article class="card" data-link="https://www.kicker.de/leverkusen-gegen-frankfurt-2026-bundesliga-5226928/spielbericht">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/bayern-gegen-bremen-2026-bundesliga-5226926/spielbericht" lang="de">Bayern schlägt Bremen 2:0 und beendet die Mini-Krise</a></h3>
-    <div class="meta">Kicker – Bundesliga · Dec 18, 2026</div>
+    <h3><a href="https://www.kicker.de/leverkusen-gegen-frankfurt-2026-bundesliga-5226928/spielbericht" lang="de">Leverkusen schlägt Frankfurt 4:1 und springt an die Spitze</a></h3>
+    <div class="meta">Kicker – Bundesliga · Dec 19, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary" lang="de">Zum Auftakt des 14. Spieltags gewinnt der FC Bayern verdient 2:0 gegen Werder Bremen: Luis Díaz trifft früh, Upamecano köpft nach einer Ecke zur Entscheidung. Die Münchner dominieren mit rund zwei Dritteln Ballbesitz und 19:7 Torschüssen; Gnabry feiert sein Startelf-Comeback. Damit geht Bayern versöhnlich in die Winterpause, weiter geht es am 9. Januar in Gladbach.</p>
+    <p class="summary" lang="de">Bayer Leverkusen gewinnt am 14. Spieltag klar gegen Eintracht Frankfurt, das nach einer Roten Karte für Baum die letzte halbe Stunde zu zehnt spielte. Nach dem frühen 1:0 entschied Leverkusen die Partie spät, unter anderem per Schick-Elfmeter; Tella traf in der Nachspielzeit zum 4:1. Damit übernimmt Bayer vorerst die Tabellenführung vor Dortmund, das in Leipzig mit zwei Platzverweisen 0:2 verlor.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/">
+  <article class="card" data-link="https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/">OpenAI launches ChatGPT for Marketing – Adobe ships two plugins</a></h3>
-    <div class="meta">CMSWire · Dec 18, 2026</div>
-    <div class="why">core / adobe – CX Enterprise Coworker in ChatGPT</div>
-    <p class="summary">OpenAI introduced ChatGPT for Marketing, with a plugin that connects to tools such as HubSpot, Canva, Figma, Semrush and Salesforce Marketing Cloud across six campaign stages. Adobe is a launch partner with two plugins: CX Enterprise Coworker (insights, governed briefs, audiences and approvals using CJA, AEM, Workfront and AJO) and Adobe for ChatGPT (Photoshop, Express, Firefly). Which features you get depends on your Adobe entitlements and admin settings. Note: some CMSWire listings label this piece as sponsored.</p>
+    <h3><a href="https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/">Proving AI&#x27;s marketing impact when referral data disappears</a></h3>
+    <div class="meta">MarTech.org · ~Dec 14, 2026</div>
+    <div class="why">core / analytics – AI attribution &amp; measurement</div>
+    <p class="summary">When buyers find a brand through an AI answer, they often arrive without a referral click, and the visit shows up as direct traffic in GA4. The piece argues that no single metric proves AI&#x27;s contribution. Instead, it suggests combining open-ended &quot;where did you hear about us&quot; surveys, branded search trends and a weekly AI-answer visibility score, which can also feed a media mix model. It also warns against presenting AI-linked pipeline as ROI.</p>
   </article>
-  <article class="card" data-link="https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/">
+  <article class="card" data-link="https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/">AI agent costs depend on the work they do and the way they do it</a></h3>
-    <div class="meta">MarTech.org · ~Dec 18, 2026</div>
-    <div class="why">core / martech – AI agents / budgeting</div>
-    <p class="summary">Drawing on a Wharton AI &amp; Analytics and Accenture study of more than 18,000 tasks across 923 occupations, the article explains why there is no single price tag for an AI agent. Costs scale with task complexity, compute and how much human oversight remains. The estimates are a floor for mature enterprises, which is worth knowing before 2027 budget talks.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/contact-center/is-this-the-year-ai-dominates-the-call-center/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/contact-center/is-this-the-year-ai-dominates-the-call-center/">Is 2027 the year the AI call center grows up?</a></h3>
-    <div class="meta">CMSWire · Dec 16, 2026</div>
-    <div class="why">core / cx – contact center AI</div>
-    <p class="summary">Scott Clark notes that contact centers are moving budget from pure automation toward tools that support human agents. He cites Gartner: service AI spending is up 38%, but only 4% of leaders have seen the return they expected. A Metrigy study adds that more than a third of interactions now start with an AI triage agent.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/">2027 CX predictions: your next caller may be an AI agent</a></h3>
-    <div class="meta">CMSWire · Dec 14, 2026</div>
-    <div class="why">core / cx – 2027 outlook</div>
-    <p class="summary">Adrian Swinscoe collected predictions from 39 CX leaders. Two themes recur: customers' own AI agents will contact brands for them, changing call volumes and how identity is checked, and brands that are open about using AI while offering a quick route to a human will win trust. The leaders also warn against &quot;agent-washing&quot;.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/">The shocking methane math of the data center boom</a></h3>
-    <div class="meta">MIT Technology Review · Dec 18, 2026</div>
-    <div class="why">core / ai – infrastructure &amp; climate</div>
-    <p class="summary">About 100 off-grid power plants for data centers, totalling more than 115 GW, have been proposed, many using gas-fired reciprocating engines. The piece shows that these engines can let a lot of unburned methane escape, so the climate cost of AI compute may be far higher than CO2 figures suggest. This is useful background on the energy debate around AI.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology">The Download: Anthropic funds tests of Claude's biology ideas</a></h3>
-    <div class="meta">MIT Technology Review · Dec 18, 2026</div>
-    <div class="why">core / ai – daily briefing</div>
-    <p class="summary">The Download newsletter leads with Anthropic putting $100 million into lab tests of hypotheses that its Claude models generated in biology. It also covers a record €2 billion EU fine against TikTok for addictive design and House Democrats' plans for taxing and regulating AI. It is a quick way to catch up on AI policy and research news.</p>
+    <h3><a href="https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud">Adobe adds a switch to turn off generative AI in Photoshop and Lightroom</a></h3>
+    <div class="meta">Adobe Blog · Dec 16, 2026</div>
+    <div class="why">core / adobe – generative AI governance</div>
+    <p class="summary">A new preference lets users disable all generative AI features in Photoshop and Lightroom. The features stay visible but greyed out, while non-generative tools such as Select Subject keep working. The setting does not remove existing AI metadata and does not affect third-party plugins. Adobe plans the same control for Illustrator and InDesign in January and for Premiere and After Effects in the spring.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. Today's edition has 9 articles: Adobe (no new post beyond the ChatGPT plugins covered above), SRF Sport and MeasureCamp had nothing fresh that could be confirmed, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. It is a quiet weekend, so today's edition is short (5 articles). MIT Technology Review, CMSWire and MeasureCamp had nothing new that could be confirmed, and the BBC is not reachable from this run.
   </footer>
 </div>
 
