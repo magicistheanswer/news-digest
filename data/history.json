@@ -1,36 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-13",
-      "link": "https://www.srf.ch/news/schweiz/oeffentlicher-verkehr-der-fahrplanwechsel-steht-an-das-aendert-sich",
-      "title": "Fahrplan 2027: Das ändert sich ab heute im öV"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://www.srf.ch/news/international/serbien-explosion-in-sprengstofffabrik-bei-belgrad-ueber-1300-verletzte",
-      "title": "Explosion in Sprengstofffabrik bei Belgrad"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://www.srf.ch/sport/fussball/super-league/5-1-heimsieg-gegen-lausanne-dreierpack-essende-schiesst-yb-an-die-tabellenspitze",
-      "title": "Dreierpack von Essende: YB schlägt Lausanne 5:1 und übernimmt die Spitze"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors",
-      "title": "Adobe brings its tools to Meta's Muse and expands Copilot and Claude connectors"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://martech.org/the-ad-industry-is-selling-incrementality-short/",
-      "title": "The ad industry is selling incrementality short"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/",
-      "title": "Your job descriptions are an untapped marketing channel"
-    },
-    {
       "date": "2026-12-14",
       "link": "https://www.srf.ch/news/schweiz/bundesratswahl/departementsverteilung-warum-durfte-beat-jans-nicht-ins-wirtschaftsdepartement-wechseln",
       "title": "Chiesa wird Wirtschaftsminister, Jans bleibt im Justizdepartement"
@@ -329,6 +299,31 @@
       "date": "2026-12-20",
       "link": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
       "title": "Adobe adds a switch to turn off generative AI in Photoshop and Lightroom"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten",
+      "title": "Bis zu einem Meter Neuschnee im Süden: grosse Lawinengefahr, aber kaum weisse Weihnachten im Flachland"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-soll-trump-noch-im-dezember-treffen",
+      "title": "Israels neuer Premier Eisenkot soll Trump noch im Dezember treffen"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.srf.ch/sport/fussball/super-league/2-1-sieg-gegen-servette-yb-nutzt-lugano-patzer-und-ist-wintermeister",
+      "title": "YB gewinnt in Genf 2:1 und überwintert an der Spitze"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/spielbericht",
+      "title": "Joker Goto köpft Freiburg spät zum Sieg gegen Stuttgart"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+      "title": "Martech launch roundup: Adobe tracks AI-agent visitors, Copley automates ABM, Canva adds Cora"
     }
   ]
 }
