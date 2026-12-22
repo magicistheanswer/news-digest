@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-21</title>
+<title>Morning News Digest — 2026-12-22</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,58 +95,100 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-21, Monday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 for martech.org, cmswire.com, srf.ch, bbci.co.uk). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates.
-  - Dates confirmed: SRF YB-Servette (match So 20.12.2026); Kicker Freiburg-Stuttgart (Sunday 20.12., matchday 14); SRF snow/avalanche piece (~Dec 20, search metadata "about a day ago" and refers to snowfall "since Friday"); SRF Eisenkot/Trump ticker (~Dec 20, matches Tagesschau 20.12.); MarTech AI roundup (Dec 17).
-  - Used (1 core / 4 outside): MarTech.org; SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: MIT Technology Review (nothing new after Dec 18, and the Dec 14-18 items are already shown or overlap; "Introducing AI @ Work" is just a newsletter announcement). CMSWire (newest items Dec 14-18 all already shown; Salesforce Marketing Cloud piece covers the same story as MarTech Dec 17). Adobe Blog/Newsroom (newest relevant posts Dec 9, too old; Dec 16 post already shown). MarTech "State of AI in marketing Q4" (Nov 13) and "Marketers are cutting other investments" (Dec 10), too old. MeasureCamp (no new post). BBC News / BBC Sport (blocked for WebSearch too).
-  - 5 articles instead of 15: core sources published little over the weekend (freshness beats quota per CLAUDE.md). Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-22, Tuesday):
+  - Direct RSS/Atom fetching still blocked for all 11 feeds (proxy 403). Fallback: WebSearch limited to each source's domain, with follow-up searches to confirm publish dates. Summaries are based on search extracts, not full articles.
+  - Dates: MIT Technology Review from URLs; CMSWire, MarTech and Adobe Target from article/release-page dates in search results; SRF Migros and Premier League match events of Dec 20/21; SRF Pollard is approximate (reported as new on Dec 21).
+  - Used (8 core / 3 outside): CMSWire (3), MIT Technology Review (3), MarTech.org (1), Adobe Experience League (1, in place of the Adobe blog; release notes, ~2-week window); SRF Schweiz, SRF International, SRF Sport.
+  - Skipped: Adobe blog (Dec 18 ChatGPT for Marketing post is the same story as CMSWire, shown Dec 19). MeasureCamp (nothing newer than October). Kicker (fresh items available, left out to keep the core/outside mix). BBC News / BBC Sport (blocked for WebSearch too). MarTech "AI agents will make CX tougher in 2027" (Dec 9), too old; its Dec 17 AI off-switch piece overlaps the Adobe post shown Dec 20. CMSWire "The Maturity Curve" (sponsored).
+  - 11 articles instead of 15: freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Monday, December 21, 2026 · 5 articles</div>
+    <div class="date">Tuesday, December 22, 2026 · 11 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten">
+  <article class="card" data-link="https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten" lang="de">Bis zu einem Meter Neuschnee im Süden: grosse Lawinengefahr, aber kaum weisse Weihnachten im Flachland</a></h3>
-    <div class="meta">SRF News – Schweiz · ~Dec 20, 2026</div>
-    <div class="why">outside / schweiz – Wetter &amp; Lawinen</div>
-    <p class="summary" lang="de">Eine Südstaulage hat seit Freitag am Alpensüdhang fast einen Meter Schnee gebracht, etwa in Maloja und am San Bernardino. Im Tessin und in Teilen Graubündens gilt die zweithöchste Lawinengefahrenstufe. Oberhalb von rund 1500 Metern sind weisse Weihnachten so gut wie sicher, im Flachland dürfte es über die Festtage aber zu mild für Schnee sein.</p>
+    <h3><a href="https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo" lang="de">Migros ernennt Thomas Eisele zum neuen CEO</a></h3>
+    <div class="meta">SRF News – Wirtschaft · Dec 21, 2026</div>
+    <div class="why">outside / schweiz – Wirtschaft</div>
+    <p class="summary" lang="de">Thomas Eisele, bisher Transformationschef des Migros-Genossenschafts-Bunds, übernimmt am 1. Juli 2027 die Leitung von Mario Irminger. Martin Lutz wird gleichzeitig Chef des Supermarktgeschäfts. Eisele soll den Umbau zu einer zentraleren Gruppe führen, doch die zehn regionalen Genossenschaften müssen dem geplanten Zusammenschluss erst noch zustimmen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-soll-trump-noch-im-dezember-treffen">
+  <article class="card" data-link="https://www.srf.ch/news/international/catherine-pollard-uno-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-soll-trump-noch-im-dezember-treffen" lang="de">Israels neuer Premier Eisenkot soll Trump noch im Dezember treffen</a></h3>
-    <div class="meta">SRF News – International · ~Dec 20, 2026</div>
-    <div class="why">outside / world – Israel / USA</div>
-    <p class="summary" lang="de">Gut eine Woche nach dem Regierungswechsel soll Ministerpräsident Gadi Eisenkot bereits in dieser Woche zum Antrittsbesuch bei US-Präsident Trump reisen. Nach israelischen Angaben ist ein erstes Treffen für Dienstag geplant. Zu Hause steht Eisenkot unter Druck: Tausende Anhänger des abgewählten Netanjahu protestierten in Tel Aviv gegen die neue Koalition, und Eisenkot warnte die Opposition vor Gewalt auf der Strasse.</p>
+    <h3><a href="https://www.srf.ch/news/international/catherine-pollard-uno-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin" lang="de">UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin</a></h3>
+    <div class="meta">SRF News – International · ~Dec 21, 2026</div>
+    <div class="why">outside / world – UNO</div>
+    <p class="summary" lang="de">Weil sich der Sicherheitsrat nicht auf eine Nachfolge für António Guterres einigen konnte, soll Catherine Pollard aus Guyana die UNO ab Januar für zwei Monate kommissarisch führen. Die Generalversammlung muss die Nominierung noch bestätigen. Laut Experten gab es eine solche Übergangslösung wegen einer Blockade im Rat noch nie.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/2-1-sieg-gegen-servette-yb-nutzt-lugano-patzer-und-ist-wintermeister">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-16-runde-ndoye-trifft-bei-forest-sieg-manchester-united-nun-letzter">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/2-1-sieg-gegen-servette-yb-nutzt-lugano-patzer-und-ist-wintermeister" lang="de">YB gewinnt in Genf 2:1 und überwintert an der Spitze</a></h3>
-    <div class="meta">SRF Sport – Super League · Dec 20, 2026</div>
-    <div class="why">outside / sport – Super League</div>
-    <p class="summary" lang="de">Samuel Essende traf bei Servette zweimal per Penalty und schoss die Young Boys zum sechsten Ligasieg in Folge. Weil Lugano in Vaduz nur 2:2 spielte, zieht YB am punktgleichen Tessiner Klub vorbei und ist Wintermeister. Mit 22 Toren nach 18 Runden stellt Essende zudem einen neuen Rekord auf.</p>
-  </article>
-  <article class="card" data-link="https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/spielbericht">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/spielbericht" lang="de">Joker Goto köpft Freiburg spät zum Sieg gegen Stuttgart</a></h3>
-    <div class="meta">Kicker – Bundesliga · Dec 20, 2026</div>
-    <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary" lang="de">Im baden-württembergischen Duell am 14. Spieltag hatte Stuttgart lange mehr vom Spiel, kam gegen sehr kompakte Freiburger aber kaum zu Chancen. Der eingewechselte Goto entschied die Partie in den Schlussminuten per Kopf zum 2:1. Damit überwintert der SC Freiburg auf Rang 2. Am selben Sonntag verlor Union Berlin daheim 1:5 gegen Hoffenheim.</p>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-16-runde-ndoye-trifft-bei-forest-sieg-manchester-united-nun-letzter" lang="de">Ndoye trifft bei Forest-Sieg, Manchester United ist Letzter</a></h3>
+    <div class="meta">SRF Sport – Premier League · Dec 20, 2026</div>
+    <div class="why">outside / sport – Premier League</div>
+    <p class="summary" lang="de">Dan Ndoye brachte Nottingham Forest gegen Everton kurz vor der Pause in Führung. Es war sein vierter Saisontreffer in der Liga, am Ende stand es 2:1. Manchester United verlor beim Leader Arsenal trotz zweier Tore von Bruno Fernandes 2:3 und rutschte auf den letzten Platz, weil Crystal Palace in Sunderland einen Punkt holte.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://martech.org/the-latest-ai-powered-martech-news-and-releases/">
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/what-will-martech-buyers-need-in-2027-coherence-not-features/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/the-latest-ai-powered-martech-news-and-releases/">Martech launch roundup: Adobe tracks AI-agent visitors, Copley automates ABM, Canva adds Cora</a></h3>
-    <div class="meta">MarTech.org · Dec 17, 2026</div>
-    <div class="why">core / adobe &amp; martech – AI product releases</div>
-    <p class="summary">MarTech&#x27;s latest roundup of AI launches leads with Adobe&#x27;s Personal Agent Optimization in CX Enterprise. The feature measures how consumers&#x27; personal AI agents find and interact with brand sites. Copley raised a $5M seed round for an agent that researches target accounts and builds ABM campaigns across LinkedIn, Meta and X. Canva introduced Cora, an in-editor assistant that builds complete design projects, and Salesforce&#x27;s Campaign Agent is now generally available.</p>
+    <h3><a href="https://www.cmswire.com/digital-marketing/what-will-martech-buyers-need-in-2027-coherence-not-features/">What will martech buyers need in 2027? Coherence, not features</a></h3>
+    <div class="meta">CMSWire · Dec 21, 2026</div>
+    <div class="why">core / martech – stack strategy</div>
+    <p class="summary">Drawing on Scott Brinker and Frans Riemersma&#x27;s Martech for 2027 report, Scott Clark argues that buyers should judge platforms by how well they fit together, not by feature count. CRM, automation and CDP vendors now ship overlapping AI features, which adds cost and governance work. Of 15,536 products reviewed, 63% mention an API but only 13% promote MCP access, so buyers are advised to test agent access themselves.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/how-cmos-can-delegate-to-copilots-without-hollowing-out-their-teams/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/digital-marketing/how-cmos-can-delegate-to-copilots-without-hollowing-out-their-teams/">How CMOs can delegate to copilots without hollowing out their teams</a></h3>
+    <div class="meta">CMSWire · Dec 21, 2026</div>
+    <div class="why">core / AI – marketing teams</div>
+    <p class="summary">Michelle Wicmandy proposes a &quot;delegate, deliberate or develop&quot; test that weighs productivity, proficiency and risk before a task goes to AI. Oversight should grow with the stakes and with the system&#x27;s autonomy. She also suggests that junior staff do some work unaided first, so they build the judgment needed to check AI output.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead">Why biologists sense an AI reckoning ahead</a></h3>
+    <div class="meta">MIT Technology Review · Dec 21, 2026</div>
+    <div class="why">core / AI – science</div>
+    <p class="summary">A follow-up to last week&#x27;s news that Anthropic published more than 250 untested hypotheses generated by Claude from genomic data. Some biologists are impressed. Others object to the six-month publication deadline attached to grants of up to $120,000, or worry that their own chats could feed the company&#x27;s ideas. An Anthropic researcher denied one such allegation.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/">The Download: US Senate passes three bills restricting AI chip sales to China</a></h3>
+    <div class="meta">MIT Technology Review · Dec 21, 2026</div>
+    <div class="why">core / AI – policy</div>
+    <p class="summary">Monday&#x27;s newsletter reports that the US Senate has passed three bills limiting AI chip sales to China, a package that would bar exports of top chips to US adversaries. The edition also revisits the methane footprint of new data centers and opens nominations for the next Innovators Under 35 list.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/stop-automating-work-you-should-be-eliminating/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/stop-automating-work-you-should-be-eliminating/">Stop automating work you should be eliminating</a></h3>
+    <div class="meta">MarTech.org · Dec 18, 2026</div>
+    <div class="why">core / martech – marketing ops</div>
+    <p class="summary">Cheap AI tools make it tempting to automate trivial tasks, or even to invent tasks to automate. Jaimon Hancock recommends listing the work first and asking of each item whether dropping it would hurt the business. Only what survives that check is worth automating.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/before-you-scale-the-machine-reengineer-your-marketing-leadership/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/digital-marketing/before-you-scale-the-machine-reengineer-your-marketing-leadership/">Before you scale the machine, reengineer your marketing leadership</a></h3>
+    <div class="meta">CMSWire · Dec 18, 2026</div>
+    <div class="why">core / martech – leadership</div>
+    <p class="summary">Ryan Mayes argues that automation amplifies whatever it touches, including broken workflows and siloed teams. His &quot;3A model&quot; asks CMOs to clarify processes and data before adding AI, and to set governance limits for brand and quality. It also calls for feedback loops between frontline customer insight and executive decisions.</p>
+  </article>
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/target/using/release-notes/release-notes">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/target/using/release-notes/release-notes">Adobe Target 26.12.2 adds an &quot;Actionable priorities&quot; page</a></h3>
+    <div class="meta">Adobe Experience League · Dec 11, 2026 (page updated Dec 15)</div>
+    <div class="why">core / adobe – Target release notes</div>
+    <p class="summary">Target Standard/Premium has a new page that gathers the items in an account needing a decision. The Needs attention tab flags live A/B tests that are ready to call, trending to a winner or unlikely to reach a conclusive result. A Cleanup tab lists saved audiences that are no longer used.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/">Why is the world so worried about China&#x27;s control of rare earths?</a></h3>
+    <div class="meta">MIT Technology Review · Dec 17, 2026</div>
+    <div class="why">core / tech – supply chains</div>
+    <p class="summary">The IEA ranks China as the leading refiner of 19 out of 20 strategic minerals, with about 70% of the market overall. Some of these metals, such as dysprosium, go into the magnets used in EV motors and wind turbines and have few quick substitutes. Export licenses are already hard to obtain, and further restrictions are due in January.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and reporting, not copies of article text. Follow the links for the full stories. After a quiet weekend for the trade press, today's edition is short (5 articles). MIT Technology Review, CMSWire, the Adobe Blog and MeasureCamp had nothing new that could be confirmed, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Today's edition has 11 articles instead of 15 because older pieces are left out. MeasureCamp had nothing new, and the BBC is not reachable from this run.
   </footer>
 </div>
 
