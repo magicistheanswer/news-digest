@@ -1,66 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-16",
-      "link": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-kompromiss-bei-ruestungsfonds-budget-in-trockenen-tuechern",
-      "title": "Wintersession: Nationalrat sagt Ja zum Rüstungsfonds, Budget steht"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie",
-      "title": "G20 in Miami: Viel Show, wenig Substanz"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.srf.ch/sport/fussball/super-league/er-spielte-einst-beim-fcb-basel-verpflichtet-oliver-kreuzer-als-sportdirektor",
-      "title": "FC Basel holt Oliver Kreuzer als Sportdirektor"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/spielbericht",
-      "title": "Köln schlägt Leipzig überraschend deutlich"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "title": "AI taught robots to think. Now they need to learn to move."
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.cmswire.com/digital-marketing/your-martech-stack-isnt-broken-you-just-dont-know-what-you-own/",
-      "title": "Your martech stack isn't broken. You just don't know what you own."
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.cmswire.com/digital-marketing/when-ai-runs-the-campaign-what-does-the-cmo-lead/",
-      "title": "When AI runs the campaign, what does the CMO lead?"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.cmswire.com/the-wire/zeta-global-and-palantir-expand-strategic-partnership-to-include-tealium-advancing-customer-da-01/",
-      "title": "Zeta and Palantir extend their partnership to Tealium"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/",
-      "title": "How to protect your data layer from martech vendor lock-in"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/",
-      "title": "Where AI fits in social media (and where humans must lead)"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive/",
-      "title": "2027 marketing predictions: why cheap content can get expensive"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://martech.org/creatio-brings-agents-into-the-field/",
-      "title": "Creatio brings agents into the field"
-    },
-    {
       "date": "2026-12-17",
       "link": "https://www.srf.ch/news/schweiz/verschaerfungen-im-asylwesen-staenderat-sagt-nein-zur-svp-grenzschutzinitiative",
       "title": "Ständerat lehnt SVP-Grenzschutzinitiative klar ab"
@@ -379,6 +319,76 @@
       "date": "2026-12-23",
       "link": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
       "title": "Why ad hoc creative requests slow down your marketing"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
+      "title": "Corona vor Weihnachten auf Mehrjahreshoch, Spitäler teils am Limit"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.srf.ch/news/international/nahost/israel-in-den-usa-trump-empfaengt-eisenkot-was-bedeutet-dieses-erste-treffen",
+      "title": "Trump empfängt Eisenkot: Vorerst kein neuer Angriff auf den Iran geplant"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic",
+      "title": "FC Basel trennt sich von Trainer Jokanovic"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.kicker.de/naechste-etappe-in-richtung-comeback-neuer-steht-wieder-auf-dem-platz-1283637/artikel",
+      "title": "Manuel Neuer steht wieder auf dem Platz"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.cmswire.com/digital-marketing/companies-keep-buying-tools-their-operating-models-cant-support/",
+      "title": "Companies keep buying martech tools their operating models can't support"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://martech.org/where-should-your-next-marketing-dollar-go/",
+      "title": "Where should your next marketing dollar go?"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
+      "title": "Adobe's December round-up: larger campaign canvases and wallet passes in Journey Optimizer"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "title": "AI in science: 5 existential questions, answered"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.cmswire.com/customer-experience/the-era-of-analyze-report-repeat-is-over-for-cx/",
+      "title": "The era of analyze, report, repeat is over for customer experience"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://martech.org/3-predictions-for-brand-marketing-in-2027/",
+      "title": "3 predictions for brand marketing in 2027"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "title": "The Download: public records under AI pressure, and SpaceX recovers a full rocket"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/",
+      "title": "AI referrals convert best, but agents still place few orders"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "title": "Border cameras could help explain migrant deaths, but investigators rarely see the footage"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "title": "The problem with crop-based jet fuel"
     }
   ]
 }

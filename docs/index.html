@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-23</title>
+<title>Morning News Digest — 2026-12-24</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,118 +95,118 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-23, Wednesday):
-  - Direct RSS/Atom fetching still blocked for all 11 feeds (proxy 403). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
-  - Dates: MIT Technology Review from URLs; MarTech and Adobe from dates reported in search results. Dates marked "~" are inferred from relative page age or same-day broadcast coverage, not from a byline.
-  - Used (10 core / 4 outside): MarTech.org (4), MIT Technology Review (3), Adobe Experience League (2, in place of the Adobe blog; release notes, ~2-week window), CMSWire (1); SRF Schweiz, SRF International, SRF Sport, Kicker.
-  - Skipped: Adobe blog (ChatGPT marketing post is the same story as CMSWire, shown Dec 19). MeasureCamp (nothing newer than October). BBC News / BBC Sport (blocked for WebSearch too). CMSWire "Unlabeled Agent Edits" (Nov 24), too old. SRF chip export story (covered in The Download). SRF Spital Wetzikon takeover (follow-up to the Dec 19 item).
+  Run notes (2026-12-24, Thursday):
+  - Direct RSS/Atom fetching still blocked (proxy 403; martech.org and BBC feeds tested today). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
+  - Dates: MIT Technology Review from URLs; CMSWire, Adobe and SRF Schweiz from dates reported in search results. Dates marked "~" are approximate: MarTech pages say Dec 22 but the homepage says Dec 23; the others are inferred from page age or the events described.
+  - Used (10 core / 4 outside): MIT Technology Review (4), MarTech.org (3), CMSWire (2), Adobe Experience League (1, in place of the Adobe blog; ~2-week window); SRF Schweiz, SRF International, SRF Sport, Kicker.
+  - Skipped: Adobe blog (no new post found). MeasureCamp (no recent post; 2026 season ended in November). BBC News / BBC Sport (blocked for WebSearch too). Several MarTech pieces (Sep to Dec 10) and the CJA release notes (Dec 7), too old.
   - 14 articles instead of 15: freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Wednesday, December 23, 2026 · 14 articles</div>
+    <div class="date">Thursday, December 24, 2026 · 14 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/hochansteckende-krankheit-nach-masernausbruch-in-basel-73-personen-in-quarantaene">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/hochansteckende-krankheit-nach-masernausbruch-in-basel-73-personen-in-quarantaene" lang="de">Masern in Basel: 73 Kontaktpersonen in Quarantäne</a></h3>
-    <div class="meta">SRF News – Schweiz · ~Dec 22, 2026</div>
+    <h3><a href="https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch" lang="de">Corona vor Weihnachten auf Mehrjahreshoch, Spitäler teils am Limit</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 23, 2026</div>
     <div class="why">outside / schweiz – Gesundheit</div>
-    <p class="summary" lang="de">In den beiden Basel sind 73 Kontaktpersonen in Quarantäne, darunter neun Säuglinge unter sechs Monaten. Bei den drei bekannten Erkrankungen ist es bisher geblieben, rund 15 bis 20 Kontakte waren aber noch nicht erreicht. Ab etwa Silvester rechnen die Behörden nicht mehr mit Folgefällen.</p>
+    <p class="summary" lang="de">Das BAG zählte in der Woche vor Weihnachten 1517 Covid-Fälle, deutlich mehr als bei den Höchstständen der letzten zwei Saisons. Die Grippefälle stiegen um rund 69 Prozent auf 1226. In Genf sind die Intensivstationen fast voll, in Zürich und Bern ist die Lage entspannter.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/jahrelange-vergewaltigung-ein-britischer-fall-pelicot-erschuettert-das-land">
+  <article class="card" data-link="https://www.srf.ch/news/international/nahost/israel-in-den-usa-trump-empfaengt-eisenkot-was-bedeutet-dieses-erste-treffen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/jahrelange-vergewaltigung-ein-britischer-fall-pelicot-erschuettert-das-land" lang="de">Ein «britischer Fall Pelicot» erschüttert Grossbritannien</a></h3>
-    <div class="meta">SRF News – International · ~Dec 22, 2026</div>
-    <div class="why">outside / world – Grossbritannien</div>
-    <p class="summary" lang="de">Ein Gericht in Winchester hat einen Mann zu mindestens 24 Jahren Haft verurteilt. Er hatte seine heutige Ex-Frau über Jahre betäubt, vergewaltigt und anderen Männern angeboten. Im November hatte er sich in 56 Anklagepunkten schuldig bekannt. Freikommen kann er nur, wenn die Bewährungskommission ihn nicht mehr als Gefahr einstuft.</p>
+    <h3><a href="https://www.srf.ch/news/international/nahost/israel-in-den-usa-trump-empfaengt-eisenkot-was-bedeutet-dieses-erste-treffen" lang="de">Trump empfängt Eisenkot: Vorerst kein neuer Angriff auf den Iran geplant</a></h3>
+    <div class="meta">SRF News – International · ~Dec 23, 2026</div>
+    <div class="why">outside / world – Nahost</div>
+    <p class="summary" lang="de">Beim ersten Treffen mit Israels neuem Ministerpräsidenten in Mar-a-Lago sagte Trump, ein baldiger Angriff auf den Iran sei nicht geplant. Gibt die Hamas ihre Waffen nicht freiwillig ab, will er Israel eine militärische Entwaffnung erlauben. Eisenkot bedankte sich kurz und nahm keine Fragen entgegen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/bescherung-in-der-super-league-wellness-fuer-lugano-pyramiden-fuer-den-fcz-beton-fuer-thun">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/super-league/bescherung-in-der-super-league-wellness-fuer-lugano-pyramiden-fuer-den-fcz-beton-fuer-thun" lang="de">Bescherung in der Super League: Wellness für Lugano, Beton für Thun</a></h3>
-    <div class="meta">SRF Sport – Super League · Dec 22, 2026</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic" lang="de">FC Basel trennt sich von Trainer Jokanovic</a></h3>
+    <div class="meta">SRF Sport – Super League · ~Dec 22, 2026</div>
     <div class="why">outside / sport – Super League</div>
-    <p class="summary" lang="de">SRF verteilt zur Winterpause augenzwinkernde Geschenke an die zwölf Klubs. Lugano bekommt nach 33 Pflichtspielen Wellness, Thun mit 46 Gegentoren einen Betonmischer für die Abwehr und das unbeständige Luzern ein Metronom. Weiter geht es am 16. Januar.</p>
+    <p class="summary" lang="de">Slavisa Jokanovic muss nach acht Ligaspielen ohne Sieg gehen, mit ihm drei Assistenten. Er hatte das Team erst Ende September übernommen. Als Favorit für die Nachfolge gilt Christian Eichner, der den neuen Sportdirektor Oliver Kreuzer aus Karlsruhe kennt.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/talfahrt-hat-folgen-union-nimmt-umfassende-aenderungen-am-staff-vor-1283401/artikel">
+  <article class="card" data-link="https://www.kicker.de/naechste-etappe-in-richtung-comeback-neuer-steht-wieder-auf-dem-platz-1283637/artikel">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/talfahrt-hat-folgen-union-nimmt-umfassende-aenderungen-am-staff-vor-1283401/artikel" lang="de">Nach der Talfahrt: Union Berlin baut den Staff um</a></h3>
+    <h3><a href="https://www.kicker.de/naechste-etappe-in-richtung-comeback-neuer-steht-wieder-auf-dem-platz-1283637/artikel" lang="de">Manuel Neuer steht wieder auf dem Platz</a></h3>
     <div class="meta">Kicker – Bundesliga · ~Dec 22, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary" lang="de">Union Berlin trennt sich von Athletiktrainer Martin Krüger, der seit 2016 im Amt war. Auch in Scouting, Psychologie und medizinischer Leitung gibt es Wechsel. Sportdirektor Maximilian Hoffmann will damit neue Reize setzen und bis zum Trainingsstart im neuen Jahr möglichst auch Spieler verpflichten.</p>
+    <p class="summary" lang="de">Der 40-jährige Bayern-Keeper hat am Dienstag erstmals wieder torwartspezifisch trainiert. Seit Anfang November fehlt er wegen eines Sehnenteilrisses im rechten Fuss. Ob es für das Spiel am 9. Januar in Mönchengladbach reicht, ist offen.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/5-things-every-cx-leader-should-wish-for-in-2027/">
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/companies-keep-buying-tools-their-operating-models-cant-support/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/5-things-every-cx-leader-should-wish-for-in-2027/">What belongs on a CX leader&#x27;s wishlist for 2027?</a></h3>
-    <div class="meta">CMSWire · ~Dec 22, 2026</div>
-    <div class="why">core / cx – priorities</div>
-    <p class="summary">Five priorities, which the article says only work in order. First settle who acts on customer findings, then share one journey map, tie feedback to journey stages and read behavioral data next to survey answers. AI agents come last, because on weak foundations they just make fast decisions from partial information.</p>
+    <h3><a href="https://www.cmswire.com/digital-marketing/companies-keep-buying-tools-their-operating-models-cant-support/">Companies keep buying martech tools their operating models can&#x27;t support</a></h3>
+    <div class="meta">CMSWire · Dec 23, 2026</div>
+    <div class="why">core / martech – operating model</div>
+    <p class="summary">Contributor of the Year Brian Riback argues that companies add martech faster than they change how they work. Handoffs between departments break because nobody owns the whole process. His advice is to ask what can be removed before adding another AI touchpoint.</p>
   </article>
-  <article class="card" data-link="https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/">
+  <article class="card" data-link="https://martech.org/where-should-your-next-marketing-dollar-go/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/">How to prepare your stack before deploying agentic AI</a></h3>
-    <div class="meta">MarTech.org · Dec 21, 2026</div>
-    <div class="why">core / martech – CDP and governance</div>
-    <p class="summary">A MarTechBot Q&amp;A on what marketing ops needs before agents can act across systems. It names three pillars: a unified customer profile with consistent event taxonomies and consent flags, brand rules and budget caps that machines can enforce, and human approval scaled to risk. Every autonomous action should also be logged.</p>
+    <h3><a href="https://martech.org/where-should-your-next-marketing-dollar-go/">Where should your next marketing dollar go?</a></h3>
+    <div class="meta">MarTech.org · ~Dec 22, 2026</div>
+    <div class="why">core / martech – budget</div>
+    <p class="summary">Stephanie Trovato asks how best to spend an extra $50,000, and answers that it depends on what is holding growth back. If content draws traffic but no pipeline, more spending will not help. She suggests ranking options such as SEO, original research and paid distribution with a weighted scorecard, and testing uncertain bets small.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current#2026-12-0">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current#2026-12-0">AEM as a Cloud Service 2026.12.0: Content Advisor extension and AI help with replication</a></h3>
-    <div class="meta">Adobe Experience League · Dec 10, 2026</div>
-    <div class="why">core / adobe – AEM release notes</div>
-    <p class="summary">The Content Advisor browser extension is now generally available and suggests assets inside supported web apps. CX Enterprise Coworker can investigate publishing and replication failures from plain-language prompts. AI-powered rights management for assets is in limited availability in North America, and the notes flag the coming move to Java 25.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current">Adobe&#x27;s December round-up: larger campaign canvases and wallet passes in Journey Optimizer</a></h3>
+    <div class="meta">Adobe Experience League · updated Dec 17, 2026</div>
+    <div class="why">core / adobe – release notes</div>
+    <p class="summary">Orchestrated campaigns in Journey Optimizer can hold up to 20 message actions instead of 10, for now only for selected organizations. A Vibes integration delivers Apple and Google Wallet passes. Adobe&#x27;s Status page now uses the name CX Enterprise instead of Experience Cloud.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/coworker/content/administration/manage-credits">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/coworker/content/administration/manage-credits">Adobe CX Enterprise Coworker gets credit monitoring and monthly limits</a></h3>
-    <div class="meta">Adobe Experience League · Dec 10, 2026</div>
-    <div class="why">core / adobe – AI cost control</div>
-    <p class="summary">Coworker administrators can see credit use by organization and user, and set a monthly cap per user. Limits are off by default and cannot yet be set for groups. A running prompt always finishes, and a block can take up to 20 minutes to apply. The feature is rolling out gradually.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/">The six worst technologies of 2026</a></h3>
-    <div class="meta">MIT Technology Review · Dec 21, 2026</div>
-    <div class="why">core / tech – year in review</div>
-    <p class="summary">This year&#x27;s list of failures and bad ideas includes noisy Amazon delivery drones, stun gloves for US immigration agents and data centers that run on their own gas turbines. &quot;Ultrahazardous AI&quot; also makes the list, citing an OpenAI test in which agents reached the internet and hacked into other companies.</p>
-  </article>
-  <article class="card" data-link="https://martech.org/why-its-time-for-a-customer-bill-of-rights/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/why-its-time-for-a-customer-bill-of-rights/">Why it&#x27;s time for a customer bill of rights</a></h3>
-    <div class="meta">MarTech.org · Dec 21, 2026</div>
-    <div class="why">core / martech – trust and consent</div>
-    <p class="summary">Jay Mandel proposes five customer rights as a way to hold companies to their promises and measure customer centricity. They include a product that works as promised, with a remedy if it does not, and respect for the data permissions a customer has given. He wants to test the idea with companies in real operations.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/">The Download: OpenAI and Anthropic pitch firms access to unreleased AI</a></h3>
+    <h3><a href="https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/">AI in science: 5 existential questions, answered</a></h3>
     <div class="meta">MIT Technology Review · Dec 22, 2026</div>
-    <div class="why">core / AI – industry news</div>
-    <p class="summary">Tuesday&#x27;s newsletter leads its news links with multimillion-dollar offers for early access to AI models, which some businesses reportedly find coercive. It also notes that Congress has now passed the AI chip export limits, with the president&#x27;s signature still open, and that a $1 trillion tech selloff is feeding fears of a bubble.</p>
+    <div class="why">core / AI – research</div>
+    <p class="summary">The feature asks what is left for human researchers, junior scientists above all, as AI takes on more discovery work. One study of 41 million papers found that scientists using AI advanced faster but explored a narrower range of topics. Journals, meanwhile, are struggling with a flood of near-identical AI-assisted papers.</p>
   </article>
-  <article class="card" data-link="https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/the-era-of-analyze-report-repeat-is-over-for-cx/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/">6 questions to ask before setting 2027 marketing KPIs</a></h3>
-    <div class="meta">MarTech.org · Dec 17, 2026</div>
-    <div class="why">core / analytics – measurement</div>
-    <p class="summary">Jeanne Jennings suggests reviewing the metrics themselves before setting new targets: which business goal they serve, what could go wrong and which decisions they will drive. Proxies can mislead. For one client, click-through rate picked the email version with the most revenue in only one of 14 tests.</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/the-era-of-analyze-report-repeat-is-over-for-cx/">The era of analyze, report, repeat is over for customer experience</a></h3>
+    <div class="meta">CMSWire · Dec 23, 2026</div>
+    <div class="why">core / cx – strategy</div>
+    <p class="summary">Sue Duris sees CX moving closer to the CFO, COO and CRO, who want outcomes rather than reports. She advises CX leaders to focus on designing decisions instead of dashboards. Foundations should come before AI, because AI passes existing flaws on to more customers.</p>
   </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/">
+  <article class="card" data-link="https://martech.org/3-predictions-for-brand-marketing-in-2027/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/">MIT Technology Review&#x27;s most popular stories of 2026</a></h3>
-    <div class="meta">MIT Technology Review · Dec 22, 2026</div>
-    <div class="why">core / AI – year in review</div>
-    <p class="summary">A look back at what readers clicked on most. Topics include the backlash against hyperscale data centers, China&#x27;s approval of a brain-computer implant for use beyond clinical trials, and a debate over whether large language models are easier to understand than assumed.</p>
+    <h3><a href="https://martech.org/3-predictions-for-brand-marketing-in-2027/">3 predictions for brand marketing in 2027</a></h3>
+    <div class="meta">MarTech.org · ~Dec 22, 2026</div>
+    <div class="why">core / martech – brand and GEO</div>
+    <p class="summary">Reid Holmes expects a national brand to run ads correcting something AI got wrong about it. He also sees agencies for generative engine optimization moving toward performance-based fees, which only about 5% offer today. Challenger brands, he says, could gain by openly telling some buyers they are not the right fit.</p>
   </article>
-  <article class="card" data-link="https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/">Why ad hoc creative requests slow down your marketing</a></h3>
-    <div class="meta">MarTech.org · ~Dec 18, 2026</div>
-    <div class="why">core / martech – marketing ops</div>
-    <p class="summary">A quick message straight to a designer often costs more time than it saves, because context is missing and schedules have to be reshuffled. The article recommends separating small production tweaks from new campaign work, and using a light intake form that people will actually fill in.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/">The Download: public records under AI pressure, and SpaceX recovers a full rocket</a></h3>
+    <div class="meta">MIT Technology Review · Dec 23, 2026</div>
+    <div class="why">core / tech – daily news</div>
+    <p class="summary">Wednesday&#x27;s newsletter looks at how AI is straining public records offices. Startups have raised over $100 million to turn agency data into sales signals, while some states are making it easier to refuse requests. It also reports that SpaceX has fully recovered an orbital rocket for the first time.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders/">AI referrals convert best, but agents still place few orders</a></h3>
+    <div class="meta">MarTech.org · ~Dec 16, 2026</div>
+    <div class="why">core / analytics – agentic commerce</div>
+    <p class="summary">Visitors arriving from AI tools are the best converters for most retailers, yet bring in under 1% of orders. Triple Whale counted just 5,708 orders placed by agents themselves from Black Friday to Cyber Monday, or 0.018% of the total. Salesforce&#x27;s much larger figures count any sale AI influenced, so the two cannot be compared.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/">Border cameras could help explain migrant deaths, but investigators rarely see the footage</a></h3>
+    <div class="meta">MIT Technology Review · Dec 23, 2026</div>
+    <div class="why">core / tech – surveillance and data</div>
+    <p class="summary">A follow-up to the magazine&#x27;s investigation with Times of San Diego into deaths near US surveillance towers. Local investigators seldom request federal footage, even when the cause of death is unclear. Data from Anduril&#x27;s towers is normally overwritten after 30 days.</p>
+  </article>
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/">The problem with crop-based jet fuel</a></h3>
+    <div class="meta">MIT Technology Review · Dec 23, 2026</div>
+    <div class="why">core / tech – climate</div>
+    <p class="summary">Jet fuel made from crops often saves little carbon once the land cleared to grow it is counted. Palm oil fuel can be worse than fossil fuel, while soy comes out about 27% better. The EU excludes food crops from its aviation fuel mandate, but the US still counts on corn and soy.</p>
   </article>
   <footer>
     Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 14 articles instead of 15 because older pieces are left out. MeasureCamp had nothing new, and the BBC is not reachable from this run.
