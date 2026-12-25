@@ -1,61 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-17",
-      "link": "https://www.srf.ch/news/schweiz/verschaerfungen-im-asylwesen-staenderat-sagt-nein-zur-svp-grenzschutzinitiative",
-      "title": "Ständerat lehnt SVP-Grenzschutzinitiative klar ab"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://www.srf.ch/news/international/uno-generalsekretaer-guterres-zum-abschied-mangel-an-fuehrungsstaerke-in-der-welt",
-      "title": "Guterres zum Abschied: Der Welt fehlt Führungsstärke"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://www.srf.ch/sport/fussball/frauen-fussball/women-s-champions-league-servette-chenois-unterliegt-paris-und-scheidet-aus",
-      "title": "Servette Chênois verliert gegen Paris FC und scheidet aus"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "title": "Bots have taken over the internet. The data confirms it."
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
-      "title": "Adobe unveils new tools for brands as personal AI agents reshape shopping"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/",
-      "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://www.cmswire.com/the-wire/ai-agent-calls-to-businesses-jump-158-as-bots-shop-for-consumers-invoca-finds/",
-      "title": "AI agent calls to businesses jump 158%, Invoca finds"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://www.cmswire.com/digital-marketing/your-next-buyer-wont-see-your-ads-their-agent-wont-either/",
-      "title": "Your next buyer won't see your ads. Their agent won't either."
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://www.cmswire.com/customer-experience/cognizant-google-cloud-target-healthcare-cx-agents/",
-      "title": "Cognizant and Google Cloud target healthcare CX agents"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/",
-      "title": "Personalization vs. relevance: What marketers get wrong"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/",
-      "title": "Closing the AI judgment gap in early-career marketing talent"
-    },
-    {
       "date": "2026-12-18",
       "link": "https://www.srf.ch/news/schweiz/gondelunglueck-am-titlis-windalarm-wurde-zwei-stunden-lang-ignoriert",
       "title": "Titlis-Gondelunglück: Windalarm war über zwei Stunden aktiv"
@@ -389,6 +334,56 @@
       "date": "2026-12-24",
       "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
       "title": "The problem with crop-based jet fuel"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
+      "title": "Verhaltenes Weihnachtsgeschäft trotz Endspurt an Heiligabend"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.srf.ch/news/schweiz/staenderatswahlen-2027-die-kleine-kammer-wird-umgekrempelt",
+      "title": "Ständeratswahlen 2027: Rund ein Drittel der Sitze wird frei"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-schlaegt-verlaengerung-der-waffenruhe-vor",
+      "title": "Weihnachtswaffenruhe in der Ukraine: Selenski schlägt Verlängerung vor"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.kicker.de/adeyemi-diomande-goretzka-das-brachten-ihre-wechsel-im-sommer-1283481/slideshow",
+      "title": "Adeyemi, Diomande, Goretzka: Wie es 18 Bundesliga-Abgängen im Ausland geht"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://business.adobe.com/blog/adobe-expands-end-to-end-marketing-in-chatgpt",
+      "title": "Adobe brings the full campaign cycle into ChatGPT"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/",
+      "title": "Why AI is making your GA4 traffic reports look wrong"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.cmswire.com/customer-experience/stop-trusting-workflow-success-rates-to-tell-you-customers-were-served/",
+      "title": "Stop trusting workflow success rates to tell you customers were served"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "title": "AI is giving people an extreme case of future shock"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://martech.org/ethical-hyper-personalized-marketing/",
+      "title": "10 hyper-personalization plays that won't creep people out"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.cmswire.com/customer-experience/next-frontier-of-b2b-revenue-growth/",
+      "title": "The next frontier of B2B revenue growth is customer experience"
     }
   ]
 }
