@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-25</title>
+<title>Morning News Digest — 2026-12-26</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,93 +95,100 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-25, Friday):
-  - Direct RSS/Atom fetching still blocked (proxy 403; martech.org and BBC feeds tested today). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
-  - Dates: MIT Technology Review from URLs; CMSWire, Adobe and SRF Schweiz from dates reported in search results. Dates marked "~" are approximate: MarTech listings disagree by a day or so, the SRF ticker is updated continuously, and the Kicker date is inferred from its article number.
-  - Used (6 core / 4 outside): MarTech.org (2), CMSWire (2), MIT Technology Review (1), Adobe for Business blog (1, in place of blog.adobe.com; ~2-week window); SRF Schweiz (2), SRF International (1), Kicker (1).
-  - Skipped: blog.adobe.com (newest usable post already shown). MeasureCamp (event pages only, no recent post). SRF Sport (nothing new since the Basel story shown yesterday). BBC News / BBC Sport (blocked for WebSearch too). Too old: MarTech pieces from Dec 4 to 16, CJA release notes (Dec 7), Adobe posts from Dec 9/10. MIT Technology Review border-deaths dataset (Dec 23): same story as yesterday.
-  - 10 articles instead of 15, and core share below 75%: few new posts over Christmas; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-26, Saturday):
+  - Direct RSS/Atom fetching still blocked (proxy 403; martech.org, BBC and SRF feeds tested today). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
+  - Dates: MIT Technology Review from the URL; CMSWire and SRF Sport from dates reported in search results. Dates marked "~" are approximate: SRF politics from a relative age, SRF Finland from the events described (the shootdown date of Dec 23 was cross-checked with other news outlets), Kicker inferred from its article number, MarTech from a listing. Workfront is a continuously updated page; Dec 17 is the fast-release date of many of its features.
+  - Used (7 core / 4 outside): CMSWire (4, one sponsored), MarTech.org (1), MIT Technology Review (1), Adobe Experience League (1, in place of blog.adobe.com; ~2-week window); SRF Schweiz (1), SRF International (1), SRF Sport (1), Kicker (1).
+  - Skipped: blog.adobe.com (newest unused post is from Dec 9, too old). MeasureCamp (no December post found). BBC News / BBC Sport (blocked for WebSearch too). CMSWire Five9 pieces (Aug, Oct, Nov) and Zeta/Tealium (Dec 3): too old. Kicker on Kane's contract: date unclear.
+  - 11 articles instead of 15, and core share below 75%: few new posts over Christmas; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Friday, December 25, 2026 · 10 articles</div>
+    <div class="date">Saturday, December 26, 2026 · 11 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/wahlen-europa-und-ahv-das-sind-die-grossen-polit-ereignisse-im-jahr-2027">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen" lang="de">Verhaltenes Weihnachtsgeschäft trotz Endspurt an Heiligabend</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 24, 2026</div>
-    <div class="why">outside / schweiz – Detailhandel</div>
-    <p class="summary" lang="de">Im Glattzentrum in Wallisellen kauften an Heiligabend viele noch Lebensmittel und letzte Geschenke. Bis Mitte Dezember lief das Geschäft schleppend, der Zentrumsleiter rechnet am Ende etwa mit dem Vorjahresniveau. Ein Handelsexperte erklärt die Zurückhaltung mit den hohen Lebenshaltungskosten, viele greifen zu Aktionen und Eigenmarken.</p>
-  </article>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/staenderatswahlen-2027-die-kleine-kammer-wird-umgekrempelt">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/staenderatswahlen-2027-die-kleine-kammer-wird-umgekrempelt" lang="de">Ständeratswahlen 2027: Rund ein Drittel der Sitze wird frei</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 24, 2026</div>
+    <h3><a href="https://www.srf.ch/news/schweiz/wahlen-europa-und-ahv-das-sind-die-grossen-polit-ereignisse-im-jahr-2027">Wahlen, Europa und AHV: Das bringt das Schweizer Politjahr 2027</a></h3>
+    <div class="meta">SRF News – Schweiz · ~Dec 24, 2026</div>
     <div class="why">outside / schweiz – Politik</div>
-    <p class="summary" lang="de">Mindestens 14 Ständerätinnen und Ständeräte treten im Herbst 2027 nicht mehr an. Damit gehen zusammen 169 Jahre Ratserfahrung verloren. Für FDP und Mitte wird es schwieriger, ihre starke Stellung in der kleinen Kammer zu halten.</p>
+    <p class="summary">Am 24. Oktober 2027 wird das Parlament neu gewählt. Umstritten bleiben die Bilateralen III, über die das Volk wohl erst 2028 abstimmt. Nach dem Nein zur höheren Mehrwertsteuer für die 13. AHV-Rente will der Bundesrat zudem die Reform «AHV 2030» voranbringen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-schlaegt-verlaengerung-der-waffenruhe-vor">
+  <article class="card" data-link="https://www.srf.ch/news/international/vorfall-in-nato-land-russische-rakete-ueber-finnland-wie-gefaehrlich-ist-der-vorfall">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-schlaegt-verlaengerung-der-waffenruhe-vor" lang="de">Weihnachtswaffenruhe in der Ukraine: Selenski schlägt Verlängerung vor</a></h3>
-    <div class="meta">SRF News – International (Newsticker) · ~Dec 24, 2026</div>
-    <div class="why">outside / world – Ukraine</div>
-    <p class="summary" lang="de">Unter Vermittlung der USA haben Moskau und Kiew für den 24. und 25. Dezember eine Waffenruhe vereinbart, zwei weitere zu je 48 Stunden sollen um den Jahreswechsel folgen. An den meisten Frontabschnitten ist es laut SRF ruhig, Russland meldet aber einzelne Verstösse. Selenski und europäische Regierungschefs wollen eine Verlängerung, der Kreml verweist auf die drei vereinbarten Pausen.</p>
+    <h3><a href="https://www.srf.ch/news/international/vorfall-in-nato-land-russische-rakete-ueber-finnland-wie-gefaehrlich-ist-der-vorfall">Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?</a></h3>
+    <div class="meta">SRF News – International · ~Dec 25, 2026</div>
+    <div class="why">outside / world – Nato</div>
+    <p class="summary">Finnische Kampfjets haben am 23. Dezember ein Flugobjekt abgeschossen. Laut Regierung war es sehr wahrscheinlich ein russischer Marschflugkörper mit Sprengstoff. Helsinki geht nicht von einem gezielten Angriff aus, auch weil Russland vorab gewarnt habe. Der Kreml weist die Verantwortung bisher zurück.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/adeyemi-diomande-goretzka-das-brachten-ihre-wechsel-im-sommer-1283481/slideshow">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/7-spiele-in-der-premier-league-dieses-jahr-bietet-der-boxing-day-wieder-volles-programm">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/adeyemi-diomande-goretzka-das-brachten-ihre-wechsel-im-sommer-1283481/slideshow" lang="de">Adeyemi, Diomande, Goretzka: Wie es 18 Bundesliga-Abgängen im Ausland geht</a></h3>
-    <div class="meta">Kicker – Bundesliga (Bildstrecke) · ~Dec 23, 2026</div>
-    <div class="why">outside / sport – Bundesliga und Premier League</div>
-    <p class="summary" lang="de">Kicker zieht Bilanz über 18 Spieler, die im Sommer die Bundesliga verlassen haben. Karim Adeyemi kommt bei Barcelona auf neun Scorerpunkte in 18 Ligaspielen, Yan Diomande bei Real Madrid nach zähem Start auf sechs in 17. Leon Goretzka wurde bei Aston Villa von Verletzungen gebremst, steht aber inzwischen bei neun Einsätzen in der Premier League.</p>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/7-spiele-in-der-premier-league-dieses-jahr-bietet-der-boxing-day-wieder-volles-programm">Boxing Day mit vollem Programm: heute sieben Premier-League-Spiele</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 25, 2026</div>
+    <div class="why">outside / sport – Premier League</div>
+    <p class="summary">Der 26. Dezember fällt auf einen Samstag, deshalb gibt es wieder einen vollen Boxing Day. Den Auftakt macht um 13.30 Uhr Aston Villa mit Johan Manzambi gegen Leeds mit Nico Elvedi und Noah Okafor. Am Abend spielen Liverpool bei Hull und Manchester City in Newcastle.</p>
+  </article>
+  <article class="card" data-link="https://www.kicker.de/diese-20-bundesliga-spieler-hatten-2026-den-besten-kicker-notenschnitt-1283623/slideshow">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.kicker.de/diese-20-bundesliga-spieler-hatten-2026-den-besten-kicker-notenschnitt-1283623/slideshow">Die 20 notenbesten Bundesliga-Spieler 2026: Kane vor Kobel</a></h3>
+    <div class="meta">Kicker – Bundesliga (Bildstrecke) · ~Dec 24, 2026</div>
+    <div class="why">outside / sport – Bundesliga</div>
+    <p class="summary">Harry Kane führt die Jahreswertung des Kicker mit einem Schnitt von 2,52 an, Dortmunds Torhüter Gregor Kobel folgt auf Platz 2. Acht der 20 Spieler sind Torhüter. Paderborns Nahuel Noll hatte mit 2,39 zwar die bessere Note, kam aber nicht auf die nötigen 17 benoteten Einsätze.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://business.adobe.com/blog/adobe-expands-end-to-end-marketing-in-chatgpt">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/workfront/using/product-announcements/product-releases/release-27-q1/27-q1-release-overview">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://business.adobe.com/blog/adobe-expands-end-to-end-marketing-in-chatgpt">Adobe brings the full campaign cycle into ChatGPT</a></h3>
-    <div class="meta">Adobe for Business Blog · Dec 18, 2026</div>
-    <div class="why">core / adobe – CJA, AJO and agents</div>
-    <p class="summary">Adobe describes how two plugins, CX Enterprise Coworker and Adobe for ChatGPT, cover a campaign from brief to measurement. Coworker uses Customer Journey Analytics data to find an opportunity, approvals run through Workfront, and approved content moves into Journey Optimizer. This is Adobe&#x27;s own account, so treat its claims as marketing.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/workfront/using/product-announcements/product-releases/release-27-q1/27-q1-release-overview">Adobe Workfront Q1 2027: Coworker prompt on Home and configurable AI agents</a></h3>
+    <div class="meta">Adobe Experience League · release notes, fast-release date Dec 17, 2026</div>
+    <div class="why">core / adobe – Workfront</div>
+    <p class="summary">The next quarterly release adds a Coworker prompt box to the Home page and lets teams configure agents for request review and intake. Unified document approvals can be delegated, and Planning records can appear in Canvas Dashboards. Dates vary by feature: many are listed for fast release on December 17 and for everyone on January 21.</p>
   </article>
-  <article class="card" data-link="https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/">
+  <article class="card" data-link="https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/">Why AI is making your GA4 traffic reports look wrong</a></h3>
-    <div class="meta">MarTech.org · ~Dec 22, 2026</div>
-    <div class="why">core / analytics – attribution</div>
-    <p class="summary">Visits influenced by AI assistants often end up in GA4 as direct, unassigned or generic referral traffic, because the referrer is lost or the tags match no default rule. The article recommends strict UTM discipline and a custom channel group for AI sources. A jump in direct visits to deep pages is a useful warning sign, since few people type those URLs by hand.</p>
+    <h3><a href="https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/">How to protect your data layer from martech vendor lock-in</a></h3>
+    <div class="meta">MarTech.org · ~Dec 21, 2026</div>
+    <div class="why">core / martech – CDP and data</div>
+    <p class="summary">The advice is to make your cloud warehouse the system of record and use the CDP mainly for orchestration and activation. Event collection should not depend on one vendor&#x27;s SDK, and tracking plans belong in version control. Contracts should cover free data export in open formats and what happens if the vendor is acquired.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/stop-trusting-workflow-success-rates-to-tell-you-customers-were-served/">
+  <article class="card" data-link="https://www.cmswire.com/digital-experience/aeo-and-geo-myths-that-fall-apart-in-chatgpt-and-google/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/stop-trusting-workflow-success-rates-to-tell-you-customers-were-served/">Stop trusting workflow success rates to tell you customers were served</a></h3>
+    <h3><a href="https://www.cmswire.com/digital-experience/aeo-and-geo-myths-that-fall-apart-in-chatgpt-and-google/">Which AEO and GEO myths are skewing your ChatGPT strategy?</a></h3>
     <div class="meta">CMSWire · Dec 22, 2026</div>
-    <div class="why">core / cx – automation</div>
-    <p class="summary">A workflow marked successful only means the last step returned no error, not that anyone helped the customer. Mukesh Kumar describes a lead-routing flow that showed all green while four leads sat unanswered, the oldest for three days. He suggests measuring time to first human contact and giving every automation a named owner.</p>
+    <div class="why">core / martech – AI search</div>
+    <p class="summary">Nikolett Vilmos tracked luxury property questions in ChatGPT and Google&#x27;s AI Overviews for seven weeks, and six popular beliefs did not hold up. One brand was named in 45% of the Google overviews but only 3% of ChatGPT answers, so a single visibility score hides a lot. The sample is a narrow niche, so treat the numbers as indicative.</p>
   </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/">AI is giving people an extreme case of future shock</a></h3>
-    <div class="meta">MIT Technology Review · Dec 24, 2026</div>
-    <div class="why">core / AI – society</div>
-    <p class="summary">Lee Vinsel reviews new books by Cory Doctorow and Christopher Kelty on life with AI and on the open internet that never came to be. Technology is moving faster than regulation, but he argues that such phases have come and gone before. What worries him most is the belief that industrial elites always win, because earlier waves of reform suggest otherwise.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects">Tiny trackers are unlocking the lives of insects</a></h3>
+    <div class="meta">MIT Technology Review · Dec 25, 2026</div>
+    <div class="why">core / tech – sensors</div>
+    <p class="summary">Solar-powered tags lighter than a grain of rice now make it possible to follow single butterflies and bumblebees, and one monarch was tracked for several hundred miles north from Mexico. The tags report their position through nearby Bluetooth phones, so they work poorly in remote areas. At about $200 each, they are still used in small numbers.</p>
   </article>
-  <article class="card" data-link="https://martech.org/ethical-hyper-personalized-marketing/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/chatgpt-ads-just-became-your-cx-teams-problem/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/ethical-hyper-personalized-marketing/">10 hyper-personalization plays that won&#x27;t creep people out</a></h3>
-    <div class="meta">MarTech.org · ~Dec 23, 2026</div>
-    <div class="why">core / martech – personalization</div>
-    <p class="summary">The ideas range from preference centers people can actually find to recommendations based on similar companies instead of individual tracking. Another is to use personalization to help poor-fit buyers say no. A simple test runs through the piece: would customers still be comfortable if they saw which data you used and why?</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/chatgpt-ads-just-became-your-cx-teams-problem/">What happens to customer trust when ChatGPT starts selling?</a></h3>
+    <div class="meta">CMSWire · Dec 22, 2026</div>
+    <div class="why">core / cx – ChatGPT ads</div>
+    <p class="summary">Media buyers may place the ads in ChatGPT, but Pierre DeBois argues that CX teams own what happens after the click. Someone arriving from a specific conversation loses the thread if they land on a generic homepage. OpenAI says ads are labeled, kept apart from answers and do not influence them.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/next-frontier-of-b2b-revenue-growth/">
+  <article class="card" data-link="https://www.cmswire.com/digital-experience/software-delivery-needs-a-new-experience-model-for-the-agentic-era/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/next-frontier-of-b2b-revenue-growth/">The next frontier of B2B revenue growth is customer experience</a></h3>
-    <div class="meta">CMSWire (vendor interview with TTEC) · Dec 23, 2026</div>
-    <div class="why">core / cx – B2B</div>
-    <p class="summary">TTEC&#x27;s Holden Olsen argues that onboarding and support shape B2B revenue as much as the sales team does. Problems show up as inconsistent promises, costly handoffs, uneven service and missed signals from service conversations. TTEC sells services in this area, so read it as a vendor&#x27;s view.</p>
+    <h3><a href="https://www.cmswire.com/digital-experience/software-delivery-needs-a-new-experience-model-for-the-agentic-era/">Software delivery needs a new experience model for the agentic era</a></h3>
+    <div class="meta">CMSWire · Dec 22, 2026</div>
+    <div class="why">core / AI – ways of working</div>
+    <p class="summary">If coding agents work through the night, engineering capacity stops being the bottleneck and human judgment, context and review take its place. Ricardo Saltz Gulko describes three levels: assisted, supervised and outcome-driven delivery. At the middle level, agents do the structured work and people step in only at review gates.</p>
+  </article>
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/ai-maturity-curve/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.cmswire.com/customer-experience/ai-maturity-curve/">The maturity curve: from &quot;we have AI&quot; to &quot;we have the right AI&quot;</a></h3>
+    <div class="meta">CMSWire Studio (sponsored) · Dec 21, 2026</div>
+    <div class="why">core / cx – contact center</div>
+    <p class="summary">Most contact centers use some AI, but according to this piece only about a quarter of those use it every day. It recommends measuring solved problems instead of deflected calls, because a customer who gives up and hangs up also counts as deflected. This is sponsored content, so read the figures with that in mind.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 10 articles instead of 15 because little new was published over Christmas and older pieces are left out. MeasureCamp and SRF Sport had nothing new, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 11 articles instead of 15 because little new was published over Christmas and older pieces are left out. MeasureCamp had nothing new, and the BBC is not reachable from this run.
   </footer>
 </div>
 

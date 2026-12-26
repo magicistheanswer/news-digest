@@ -1,51 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-18",
-      "link": "https://www.srf.ch/news/schweiz/gondelunglueck-am-titlis-windalarm-wurde-zwei-stunden-lang-ignoriert",
-      "title": "Titlis-Gondelunglück: Windalarm war über zwei Stunden aktiv"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu",
-      "title": "Nationalrat will für das EU-Vertragspaket nur das Volksmehr"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-nepal-verlangt-aufklaerung-zum-tod-von-uno-friedenssoldaten",
-      "title": "Vier UNO-Blauhelme bei israelischem Beschuss in Syrien getötet"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "title": "These 10 charts show what changed in AI in 2026"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://www.cmswire.com/customer-experience/did-the-holiday-surge-prove-ai-agents-for-cx-have-arrived/",
-      "title": "Did the holiday surge prove AI agents for CX have arrived?"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://www.cmswire.com/digital-experience/dxp-is-dead-dont-let-agentic-become-the-same-buzzword/",
-      "title": "DXP is dead. Will 'agentic' become the next empty buzzword?"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://www.cmswire.com/digital-experience/contentful-launches-asana-app-for-workflow-sync/",
-      "title": "Contentful's new Asana app puts project tasks inside content entries"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/",
-      "title": "HubSpot updates: the self-updating CRM takes shape"
-    },
-    {
-      "date": "2026-12-18",
-      "link": "https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time/",
-      "title": "Which customer engagement decisions need to be in real time?"
-    },
-    {
       "date": "2026-12-19",
       "link": "https://www.srf.ch/news/schweiz/kanton-zuerich-spital-wetzikon-ist-konkurs",
       "title": "Spital Wetzikon ist Konkurs"
@@ -384,6 +339,61 @@
       "date": "2026-12-25",
       "link": "https://www.cmswire.com/customer-experience/next-frontier-of-b2b-revenue-growth/",
       "title": "The next frontier of B2B revenue growth is customer experience"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.srf.ch/news/schweiz/wahlen-europa-und-ahv-das-sind-die-grossen-polit-ereignisse-im-jahr-2027",
+      "title": "Wahlen, Europa und AHV: Das bringt das Schweizer Politjahr 2027"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.srf.ch/news/international/vorfall-in-nato-land-russische-rakete-ueber-finnland-wie-gefaehrlich-ist-der-vorfall",
+      "title": "Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/7-spiele-in-der-premier-league-dieses-jahr-bietet-der-boxing-day-wieder-volles-programm",
+      "title": "Boxing Day mit vollem Programm: heute sieben Premier-League-Spiele"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.kicker.de/diese-20-bundesliga-spieler-hatten-2026-den-besten-kicker-notenschnitt-1283623/slideshow",
+      "title": "Die 20 notenbesten Bundesliga-Spieler 2026: Kane vor Kobel"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://experienceleague.adobe.com/en/docs/workfront/using/product-announcements/product-releases/release-27-q1/27-q1-release-overview",
+      "title": "Adobe Workfront Q1 2027: Coworker prompt on Home and configurable AI agents"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/",
+      "title": "How to protect your data layer from martech vendor lock-in"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.cmswire.com/digital-experience/aeo-and-geo-myths-that-fall-apart-in-chatgpt-and-google/",
+      "title": "Which AEO and GEO myths are skewing your ChatGPT strategy?"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "title": "Tiny trackers are unlocking the lives of insects"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.cmswire.com/customer-experience/chatgpt-ads-just-became-your-cx-teams-problem/",
+      "title": "What happens to customer trust when ChatGPT starts selling?"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.cmswire.com/digital-experience/software-delivery-needs-a-new-experience-model-for-the-agentic-era/",
+      "title": "Software delivery needs a new experience model for the agentic era"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.cmswire.com/customer-experience/ai-maturity-curve/",
+      "title": "The maturity curve: from \"we have AI\" to \"we have the right AI\""
     }
   ]
 }
