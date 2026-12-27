@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-26</title>
+<title>Morning News Digest — 2026-12-27</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,100 +95,72 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-26, Saturday):
-  - Direct RSS/Atom fetching still blocked (proxy 403; martech.org, BBC and SRF feeds tested today). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
-  - Dates: MIT Technology Review from the URL; CMSWire and SRF Sport from dates reported in search results. Dates marked "~" are approximate: SRF politics from a relative age, SRF Finland from the events described (the shootdown date of Dec 23 was cross-checked with other news outlets), Kicker inferred from its article number, MarTech from a listing. Workfront is a continuously updated page; Dec 17 is the fast-release date of many of its features.
-  - Used (7 core / 4 outside): CMSWire (4, one sponsored), MarTech.org (1), MIT Technology Review (1), Adobe Experience League (1, in place of blog.adobe.com; ~2-week window); SRF Schweiz (1), SRF International (1), SRF Sport (1), Kicker (1).
-  - Skipped: blog.adobe.com (newest unused post is from Dec 9, too old). MeasureCamp (no December post found). BBC News / BBC Sport (blocked for WebSearch too). CMSWire Five9 pieces (Aug, Oct, Nov) and Zeta/Tealium (Dec 3): too old. Kicker on Kane's contract: date unclear.
-  - 11 articles instead of 15, and core share below 75%: few new posts over Christmas; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-27, Sunday):
+  - Direct RSS/Atom fetching still blocked (proxy 403 on all 11 feeds). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
+  - Dates: SRF items from dates reported in search results. "~" = approximate (CMSWire, from a relative age). The two Adobe items are continuously updated pages; the date is the reported last page update, and individual Journey Optimizer features date from Dec 1 and Dec 9.
+  - Used (3 core / 4 outside): CMSWire (1), Adobe Experience League (2, in place of blog.adobe.com; ~2-week window); SRF Schweiz (1), SRF International (2), SRF Sport (1, final City result and assist ranking from Kicker).
+  - Skipped: MarTech.org (newest unused pieces found are from Dec 18 or earlier). MIT Technology Review (nothing newer than Dec 25 found; everything found from Dec 21-25 was already shown). blog.adobe.com (newest unused post is from Dec 9). MeasureCamp (no December post). Kicker Bundesliga (no datable new article; winter break). BBC News / BBC Sport (feeds blocked; not searched today, WebSearch was refused for them on Dec 26). Other CMSWire pieces: Dec 17 or older.
+  - 7 articles instead of 15, and core share far below 75%: hardly any new core posts over Christmas; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Saturday, December 26, 2026 · 11 articles</div>
+    <div class="date">Sunday, December 27, 2026 · 7 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/wahlen-europa-und-ahv-das-sind-die-grossen-polit-ereignisse-im-jahr-2027">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/rueckblick-2026-das-waren-die-kuriosesten-polizeieinsaetze-der-schweiz">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/wahlen-europa-und-ahv-das-sind-die-grossen-polit-ereignisse-im-jahr-2027">Wahlen, Europa und AHV: Das bringt das Schweizer Politjahr 2027</a></h3>
-    <div class="meta">SRF News – Schweiz · ~Dec 24, 2026</div>
-    <div class="why">outside / schweiz – Politik</div>
-    <p class="summary">Am 24. Oktober 2027 wird das Parlament neu gewählt. Umstritten bleiben die Bilateralen III, über die das Volk wohl erst 2028 abstimmt. Nach dem Nein zur höheren Mehrwertsteuer für die 13. AHV-Rente will der Bundesrat zudem die Reform «AHV 2030» voranbringen.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/rueckblick-2026-das-waren-die-kuriosesten-polizeieinsaetze-der-schweiz">Rückblick 2026: Die kuriosesten Polizeieinsätze der Schweiz</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 26, 2026</div>
+    <div class="why">outside / schweiz – Jahresrückblick</div>
+    <p class="summary">SRF blickt auf die skurrilsten Einsätze des Jahres zurück. In Bern entpuppte sich ein als Hund registriertes Tier nach einem Gentest als Wolf, in Niederteufen AR blockierten Schafe nachts die Strasse. In Zürich-Oerlikon suchte die Polizei vergeblich einen Mann mit Engelsflügeln.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/vorfall-in-nato-land-russische-rakete-ueber-finnland-wie-gefaehrlich-ist-der-vorfall">
+  <article class="card" data-link="https://www.srf.ch/news/international/ausbruch-ausser-kontrolle-mehr-als-7000-ebola-tote-in-kongo-kinshasa">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/vorfall-in-nato-land-russische-rakete-ueber-finnland-wie-gefaehrlich-ist-der-vorfall">Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?</a></h3>
-    <div class="meta">SRF News – International · ~Dec 25, 2026</div>
-    <div class="why">outside / world – Nato</div>
-    <p class="summary">Finnische Kampfjets haben am 23. Dezember ein Flugobjekt abgeschossen. Laut Regierung war es sehr wahrscheinlich ein russischer Marschflugkörper mit Sprengstoff. Helsinki geht nicht von einem gezielten Angriff aus, auch weil Russland vorab gewarnt habe. Der Kreml weist die Verantwortung bisher zurück.</p>
+    <h3><a href="https://www.srf.ch/news/international/ausbruch-ausser-kontrolle-mehr-als-7000-ebola-tote-in-kongo-kinshasa">Ebola in Kongo-Kinshasa: Mehr als 7000 Tote</a></h3>
+    <div class="meta">SRF News – International · Dec 26, 2026</div>
+    <div class="why">outside / world – Gesundheit</div>
+    <p class="summary">Die Regierung meldet 7021 Todesopfer und fast 14'000 bestätigte Fälle in acht Provinzen. Mitte Dezember waren es noch 6635 Tote. Gegen die Bundibugyo-Variante gibt es bisher weder einen zugelassenen Impfstoff noch eine zugelassene Behandlung.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/7-spiele-in-der-premier-league-dieses-jahr-bietet-der-boxing-day-wieder-volles-programm">
+  <article class="card" data-link="https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/7-spiele-in-der-premier-league-dieses-jahr-bietet-der-boxing-day-wieder-volles-programm">Boxing Day mit vollem Programm: heute sieben Premier-League-Spiele</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 25, 2026</div>
+    <h3><a href="https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf">OSZE einigt sich auf Vorsitz bis 2030, Georgien lenkt ein</a></h3>
+    <div class="meta">SRF News – International · Dec 26, 2026</div>
+    <div class="why">outside / world – Diplomatie</div>
+    <p class="summary">Norwegen, Aserbaidschan, Österreich und Armenien sollen die OSZE von 2027 bis 2030 führen. Formell gilt der Beschluss erst, wenn innert fünf Tagen kein Teilnehmerstaat schriftlich widerspricht. Bundesrat Ignazio Cassis, der den Vorsitz derzeit innehat, spricht von einem grossen Schritt.</p>
+  </article>
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/boxing-day-in-premier-league-manzambi-erneut-mit-assist-huerzelers-brighton-weiter-im-hoch">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/boxing-day-in-premier-league-manzambi-erneut-mit-assist-huerzelers-brighton-weiter-im-hoch">Boxing Day: Manzambi mit Assist, Hürzelers Brighton gewinnt 4:0</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 26, 2026 (auch bei Kicker)</div>
     <div class="why">outside / sport – Premier League</div>
-    <p class="summary">Der 26. Dezember fällt auf einen Samstag, deshalb gibt es wieder einen vollen Boxing Day. Den Auftakt macht um 13.30 Uhr Aston Villa mit Johan Manzambi gegen Leeds mit Nico Elvedi und Noah Okafor. Am Abend spielen Liverpool bei Hull und Manchester City in Newcastle.</p>
-  </article>
-  <article class="card" data-link="https://www.kicker.de/diese-20-bundesliga-spieler-hatten-2026-den-besten-kicker-notenschnitt-1283623/slideshow">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/diese-20-bundesliga-spieler-hatten-2026-den-besten-kicker-notenschnitt-1283623/slideshow">Die 20 notenbesten Bundesliga-Spieler 2026: Kane vor Kobel</a></h3>
-    <div class="meta">Kicker – Bundesliga (Bildstrecke) · ~Dec 24, 2026</div>
-    <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Harry Kane führt die Jahreswertung des Kicker mit einem Schnitt von 2,52 an, Dortmunds Torhüter Gregor Kobel folgt auf Platz 2. Acht der 20 Spieler sind Torhüter. Paderborns Nahuel Noll hatte mit 2,39 zwar die bessere Note, kam aber nicht auf die nötigen 17 benoteten Einsätze.</p>
+    <p class="summary">Johan Manzambi bereitete beim 2:0 von Aston Villa gegen Leeds den ersten Treffer vor. Laut Kicker führt er die Vorlagenwertung mit acht Assists an. Brighton siegte bei Fulham 4:0 und war kurz Zweiter, bis Manchester City am Abend in Newcastle 2:1 gewann.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/workfront/using/product-announcements/product-releases/release-27-q1/27-q1-release-overview">
+  <article class="card" data-link="https://www.cmswire.com/digital-marketing/why-marketing-leaders-are-actually-betting-on-bigger-teams/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/workfront/using/product-announcements/product-releases/release-27-q1/27-q1-release-overview">Adobe Workfront Q1 2027: Coworker prompt on Home and configurable AI agents</a></h3>
-    <div class="meta">Adobe Experience League · release notes, fast-release date Dec 17, 2026</div>
-    <div class="why">core / adobe – Workfront</div>
-    <p class="summary">The next quarterly release adds a Coworker prompt box to the Home page and lets teams configure agents for request review and intake. Unified document approvals can be delegated, and Planning records can appear in Canvas Dashboards. Dates vary by feature: many are listed for fast release on December 17 and for everyone on January 21.</p>
+    <h3><a href="https://www.cmswire.com/digital-marketing/why-marketing-leaders-are-actually-betting-on-bigger-teams/">Why marketing leaders are betting on bigger teams, actually</a></h3>
+    <div class="meta">CMSWire · ~Dec 22, 2026</div>
+    <div class="why">core / martech – teams and budgets</div>
+    <p class="summary">AI has made content so easy to produce that rival brands now sound alike, so this piece argues companies still need people who can set them apart. Three-quarters of fintech CMOs expect bigger budgets in 2027. Money is moving from paid search and large expo booths to brand building and small executive events.</p>
   </article>
-  <article class="card" data-link="https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/">How to protect your data layer from martech vendor lock-in</a></h3>
-    <div class="meta">MarTech.org · ~Dec 21, 2026</div>
-    <div class="why">core / martech – CDP and data</div>
-    <p class="summary">The advice is to make your cloud warehouse the system of record and use the CDP mainly for orchestration and activation. Event collection should not depend on one vendor&#x27;s SDK, and tracking plans belong in version control. Contracts should cover free data export in open formats and what happens if the vendor is acquired.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">Journey Optimizer: Coworker side panel and query-based waits</a></h3>
+    <div class="meta">Adobe Experience League · release notes, page updated Dec 15, 2026</div>
+    <div class="why">core / adobe – Journey Optimizer</div>
+    <p class="summary">Coworker now opens in a side panel inside Journey Optimizer, where it can help build journeys and content and analyze performance; you need existing Coworker access. Orchestrated campaigns can also pause until a query meets a condition, with a separate path if it times out. That second feature is in limited availability.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-experience/aeo-and-geo-myths-that-fall-apart-in-chatgpt-and-google/">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/coworker/content/global-readiness">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-experience/aeo-and-geo-myths-that-fall-apart-in-chatgpt-and-google/">Which AEO and GEO myths are skewing your ChatGPT strategy?</a></h3>
-    <div class="meta">CMSWire · Dec 22, 2026</div>
-    <div class="why">core / martech – AI search</div>
-    <p class="summary">Nikolett Vilmos tracked luxury property questions in ChatGPT and Google&#x27;s AI Overviews for seven weeks, and six popular beliefs did not hold up. One brand was named in 45% of the Google overviews but only 3% of ChatGPT answers, so a single visibility score hides a lot. The sample is a narrow niche, so treat the numbers as indicative.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects">Tiny trackers are unlocking the lives of insects</a></h3>
-    <div class="meta">MIT Technology Review · Dec 25, 2026</div>
-    <div class="why">core / tech – sensors</div>
-    <p class="summary">Solar-powered tags lighter than a grain of rice now make it possible to follow single butterflies and bumblebees, and one monarch was tracked for several hundred miles north from Mexico. The tags report their position through nearby Bluetooth phones, so they work poorly in remote areas. At about $200 each, they are still used in small numbers.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/chatgpt-ads-just-became-your-cx-teams-problem/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/chatgpt-ads-just-became-your-cx-teams-problem/">What happens to customer trust when ChatGPT starts selling?</a></h3>
-    <div class="meta">CMSWire · Dec 22, 2026</div>
-    <div class="why">core / cx – ChatGPT ads</div>
-    <p class="summary">Media buyers may place the ads in ChatGPT, but Pierre DeBois argues that CX teams own what happens after the click. Someone arriving from a specific conversation loses the thread if they land on a generic homepage. OpenAI says ads are labeled, kept apart from answers and do not influence them.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/digital-experience/software-delivery-needs-a-new-experience-model-for-the-agentic-era/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-experience/software-delivery-needs-a-new-experience-model-for-the-agentic-era/">Software delivery needs a new experience model for the agentic era</a></h3>
-    <div class="meta">CMSWire · Dec 22, 2026</div>
-    <div class="why">core / AI – ways of working</div>
-    <p class="summary">If coding agents work through the night, engineering capacity stops being the bottleneck and human judgment, context and review take its place. Ricardo Saltz Gulko describes three levels: assisted, supervised and outcome-driven delivery. At the middle level, agents do the structured work and people step in only at review gates.</p>
-  </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/ai-maturity-curve/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/ai-maturity-curve/">The maturity curve: from &quot;we have AI&quot; to &quot;we have the right AI&quot;</a></h3>
-    <div class="meta">CMSWire Studio (sponsored) · Dec 21, 2026</div>
-    <div class="why">core / cx – contact center</div>
-    <p class="summary">Most contact centers use some AI, but according to this piece only about a quarter of those use it every day. It recommends measuring solved problems instead of deflected calls, because a customer who gives up and hangs up also counts as deflected. This is sponsored content, so read the figures with that in mind.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/coworker/content/global-readiness">Adobe Coworker: which languages it supports, and where</a></h3>
+    <div class="meta">Adobe Experience League · documentation, page updated Dec 17, 2026</div>
+    <div class="why">core / adobe – Coworker</div>
+    <p class="summary">Coworker's interface and chat work in 10 languages, including German, French and Italian, while content localization covers 21. A glossary entry for general French does not automatically apply to a country variant, which matters for multilingual markets. Images and videos are not translated, and answers in Workspace may mix languages.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 11 articles instead of 15 because little new was published over Christmas and older pieces are left out. MeasureCamp had nothing new, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 7 articles instead of 15, and fewer core topics than usual, because little new was published over Christmas and older pieces are left out. No new, unshown articles were found from MarTech.org, MIT Technology Review or MeasureCamp, and the BBC is not reachable from this run.
   </footer>
 </div>
 
