@@ -1,31 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-20",
-      "link": "https://srf.ch/news/international/proteste-in-frankreich-zehntausende-sicherheitskraefte-wenig-demonstrierende",
-      "title": "Proteste in Frankreich: riesiges Polizeiaufgebot, weniger Demonstrierende als befürchtet"
-    },
-    {
-      "date": "2026-12-20",
-      "link": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
-      "title": "Basel – Zürich wegen Starkregens beim Stand von 1:0 abgebrochen"
-    },
-    {
-      "date": "2026-12-20",
-      "link": "https://www.kicker.de/leverkusen-gegen-frankfurt-2026-bundesliga-5226928/spielbericht",
-      "title": "Leverkusen schlägt Frankfurt 4:1 und springt an die Spitze"
-    },
-    {
-      "date": "2026-12-20",
-      "link": "https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/",
-      "title": "Proving AI's marketing impact when referral data disappears"
-    },
-    {
-      "date": "2026-12-20",
-      "link": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-      "title": "Adobe adds a switch to turn off generative AI in Photoshop and Lightroom"
-    },
-    {
       "date": "2026-12-21",
       "link": "https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten",
       "title": "Bis zu einem Meter Neuschnee im Süden: grosse Lawinengefahr, aber kaum weisse Weihnachten im Flachland"
@@ -384,6 +359,51 @@
       "date": "2026-12-27",
       "link": "https://experienceleague.adobe.com/en/docs/coworker/content/global-readiness",
       "title": "Adobe Coworker: which languages it supports, and where"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.srf.ch/news/schweiz/tante-ju-bundesanwaltschaft-will-verfahren-zu-ju-52-absturz-einstellen",
+      "title": "Ju-52-Absturz: Bundesanwaltschaft stellt Strafverfahren ein"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar",
+      "title": "Serbien: Studentenkandidat Saicic gewinnt Präsidentenwahl klar"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.srf.ch/news/international/kuba-konflikt-us-abgeordnete-warnen-trump-vor-militaerschlag-gegen-kuba",
+      "title": "US-Abgeordnete beider Parteien warnen vor Angriff auf Kuba"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-tabellenende-arsenal-patzt",
+      "title": "Manchester United verlässt das Tabellenende, Arsenal patzt"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel",
+      "title": "Tah: Bayern-Bosse könnten sich bei Musiala entschuldigen"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://experienceleague.adobe.com/en/docs/workfront/using/ai-in-workfront/coworker-in-workfront/coworker-overview",
+      "title": "Coworker in Workfront is read-only until an admin says otherwise"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows",
+      "title": "Coworker Chat: the list of audience and journey skills"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://experienceleague.adobe.com/en/docs/experience-platform/profile/unstructured-data",
+      "title": "Real-Time Customer Profile can now draw on conversations (beta)"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://martech.org/what-is-personalized-marketing-and-how-is-it-used-today/",
+      "title": "What is personalized marketing, and how is it used today?"
     }
   ]
 }

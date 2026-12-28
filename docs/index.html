@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-27</title>
+<title>Morning News Digest — 2026-12-28</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,72 +95,86 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-27, Sunday):
-  - Direct RSS/Atom fetching still blocked (proxy 403 on all 11 feeds). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
-  - Dates: SRF items from dates reported in search results. "~" = approximate (CMSWire, from a relative age). The two Adobe items are continuously updated pages; the date is the reported last page update, and individual Journey Optimizer features date from Dec 1 and Dec 9.
-  - Used (3 core / 4 outside): CMSWire (1), Adobe Experience League (2, in place of blog.adobe.com; ~2-week window); SRF Schweiz (1), SRF International (2), SRF Sport (1, final City result and assist ranking from Kicker).
-  - Skipped: MarTech.org (newest unused pieces found are from Dec 18 or earlier). MIT Technology Review (nothing newer than Dec 25 found; everything found from Dec 21-25 was already shown). blog.adobe.com (newest unused post is from Dec 9). MeasureCamp (no December post). Kicker Bundesliga (no datable new article; winter break). BBC News / BBC Sport (feeds blocked; not searched today, WebSearch was refused for them on Dec 26). Other CMSWire pieces: Dec 17 or older.
-  - 7 articles instead of 15, and core share far below 75%: hardly any new core posts over Christmas; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-28, Monday):
+  - Direct RSS/Atom fetching still blocked (martech.org, srf.ch and feeds.bbci.co.uk tested, all rejected by the proxy; the others not retried). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
+  - Dates: "~" = approximate, from a relative age in the search results. Adobe items are documentation pages; the date is the last page update, not a launch date. The MarTech item is a guide dated Dec 22, possibly a refresh of an older page.
+  - Used (4 core / 5 outside): Adobe Experience League (3, in place of blog.adobe.com; ~2-week window), MarTech.org (1); SRF Schweiz (1), SRF International (2), SRF Sport (1), Kicker (1).
+  - Skipped: CMSWire (no unshown article newer than Dec 17 found). MIT Technology Review (nothing newer than Dec 25 found; recent pieces already shown). blog.adobe.com (no new post found). MeasureCamp (no December post). BBC News / BBC Sport (WebSearch refuses the BBC domains).
+  - 9 articles instead of 15, and core share far below 75%: hardly any new core posts over Christmas; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Sunday, December 27, 2026 · 7 articles</div>
+    <div class="date">Monday, December 28, 2026 · 9 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/rueckblick-2026-das-waren-die-kuriosesten-polizeieinsaetze-der-schweiz">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/tante-ju-bundesanwaltschaft-will-verfahren-zu-ju-52-absturz-einstellen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/rueckblick-2026-das-waren-die-kuriosesten-polizeieinsaetze-der-schweiz">Rückblick 2026: Die kuriosesten Polizeieinsätze der Schweiz</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 26, 2026</div>
-    <div class="why">outside / schweiz – Jahresrückblick</div>
-    <p class="summary">SRF blickt auf die skurrilsten Einsätze des Jahres zurück. In Bern entpuppte sich ein als Hund registriertes Tier nach einem Gentest als Wolf, in Niederteufen AR blockierten Schafe nachts die Strasse. In Zürich-Oerlikon suchte die Polizei vergeblich einen Mann mit Engelsflügeln.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/tante-ju-bundesanwaltschaft-will-verfahren-zu-ju-52-absturz-einstellen">Ju-52-Absturz: Bundesanwaltschaft stellt Strafverfahren ein</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 27, 2026</div>
+    <div class="why">outside / schweiz – Justiz</div>
+    <p class="summary">Beim Absturz der «Tante Ju» am Piz Segnas starben 2018 zwanzig Menschen. Trotz gravierender Sicherheitsmängel soll nun niemand strafrechtlich belangt werden. Rechtskräftig ist das nicht: Eine Verfahrenspartei hat beim Bundesstrafgericht Beschwerde eingereicht.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/ausbruch-ausser-kontrolle-mehr-als-7000-ebola-tote-in-kongo-kinshasa">
+  <article class="card" data-link="https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/ausbruch-ausser-kontrolle-mehr-als-7000-ebola-tote-in-kongo-kinshasa">Ebola in Kongo-Kinshasa: Mehr als 7000 Tote</a></h3>
-    <div class="meta">SRF News – International · Dec 26, 2026</div>
-    <div class="why">outside / world – Gesundheit</div>
-    <p class="summary">Die Regierung meldet 7021 Todesopfer und fast 14'000 bestätigte Fälle in acht Provinzen. Mitte Dezember waren es noch 6635 Tote. Gegen die Bundibugyo-Variante gibt es bisher weder einen zugelassenen Impfstoff noch eine zugelassene Behandlung.</p>
+    <h3><a href="https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar">Serbien: Studentenkandidat Saicic gewinnt Präsidentenwahl klar</a></h3>
+    <div class="meta">SRF News – International · Dec 27, 2026</div>
+    <div class="why">outside / world – Serbien</div>
+    <p class="summary">Der Chemieprofessor Radomir Saicic kommt laut dem Wahlforschungszentrum CRTA auf 83,7 Prozent. Nur etwa ein Drittel der Wahlberechtigten stimmte ab, und die SNS von Aleksandar Vucic boykottierte die Wahl. Das amtliche Ergebnis steht noch aus, die Amtseinführung wird Mitte Januar erwartet.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf">
+  <article class="card" data-link="https://www.srf.ch/news/international/kuba-konflikt-us-abgeordnete-warnen-trump-vor-militaerschlag-gegen-kuba">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf">OSZE einigt sich auf Vorsitz bis 2030, Georgien lenkt ein</a></h3>
-    <div class="meta">SRF News – International · Dec 26, 2026</div>
-    <div class="why">outside / world – Diplomatie</div>
-    <p class="summary">Norwegen, Aserbaidschan, Österreich und Armenien sollen die OSZE von 2027 bis 2030 führen. Formell gilt der Beschluss erst, wenn innert fünf Tagen kein Teilnehmerstaat schriftlich widerspricht. Bundesrat Ignazio Cassis, der den Vorsitz derzeit innehat, spricht von einem grossen Schritt.</p>
+    <h3><a href="https://www.srf.ch/news/international/kuba-konflikt-us-abgeordnete-warnen-trump-vor-militaerschlag-gegen-kuba">US-Abgeordnete beider Parteien warnen vor Angriff auf Kuba</a></h3>
+    <div class="meta">SRF News – International · Dec 27, 2026</div>
+    <div class="why">outside / world – USA / Kuba</div>
+    <p class="summary">Demokraten und einzelne Republikaner warnen Donald Trump vor einem Militärschlag, der ohne Zustimmung des Kongresses illegal wäre. Trump schliesst ein militärisches Vorgehen nicht aus. Die US-Streitkräfte übten vergangene Woche in der Karibik, auch nahe Guantanamo, und die Staatengemeinschaft Caricom will vermitteln.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/boxing-day-in-premier-league-manzambi-erneut-mit-assist-huerzelers-brighton-weiter-im-hoch">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-tabellenende-arsenal-patzt">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/boxing-day-in-premier-league-manzambi-erneut-mit-assist-huerzelers-brighton-weiter-im-hoch">Boxing Day: Manzambi mit Assist, Hürzelers Brighton gewinnt 4:0</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 26, 2026 (auch bei Kicker)</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-tabellenende-arsenal-patzt">Manchester United verlässt das Tabellenende, Arsenal patzt</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 27, 2026</div>
     <div class="why">outside / sport – Premier League</div>
-    <p class="summary">Johan Manzambi bereitete beim 2:0 von Aston Villa gegen Leeds den ersten Treffer vor. Laut Kicker führt er die Vorlagenwertung mit acht Assists an. Brighton siegte bei Fulham 4:0 und war kurz Zweiter, bis Manchester City am Abend in Newcastle 2:1 gewann.</p>
+    <p class="summary">United schlug Nottingham Forest mit Dan Ndoye in der Startelf 2:0, die Tore schossen Tielemans und Rashford kurz nach der Pause. Leader Arsenal kam bei Crystal Palace nur zu einem 1:1. Der Vorsprung auf Manchester City beträgt noch vier Punkte.</p>
+  </article>
+  <article class="card" data-link="https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel">Tah: Bayern-Bosse könnten sich bei Musiala entschuldigen</a></h3>
+    <div class="meta">Kicker – Bundesliga · ~Dec 24, 2026</div>
+    <div class="why">outside / sport – Bundesliga</div>
+    <p class="summary">Jonathan Tah hält den Umgang der Bayern-Führung mit Jamal Musiala für nicht korrekt. Hoeness und Rummenigge hatten dessen Vertrag nach der Verletzungspause öffentlich infrage gestellt. Tah wünscht sich, dass der Fehler intern und direkt gegenüber Musiala eingeräumt wird.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.cmswire.com/digital-marketing/why-marketing-leaders-are-actually-betting-on-bigger-teams/">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/workfront/using/ai-in-workfront/coworker-in-workfront/coworker-overview">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/digital-marketing/why-marketing-leaders-are-actually-betting-on-bigger-teams/">Why marketing leaders are betting on bigger teams, actually</a></h3>
-    <div class="meta">CMSWire · ~Dec 22, 2026</div>
-    <div class="why">core / martech – teams and budgets</div>
-    <p class="summary">AI has made content so easy to produce that rival brands now sound alike, so this piece argues companies still need people who can set them apart. Three-quarters of fintech CMOs expect bigger budgets in 2027. Money is moving from paid search and large expo booths to brand building and small executive events.</p>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/workfront/using/ai-in-workfront/coworker-in-workfront/coworker-overview">Coworker in Workfront is read-only until an admin says otherwise</a></h3>
+    <div class="meta">Adobe Experience League · documentation, page updated Dec 22, 2026</div>
+    <div class="why">core / adobe – Workfront</div>
+    <p class="summary">Coworker can look up Workfront data by default, but creating, updating or deleting anything requires a system admin to switch on write access. Existing Workfront permissions still apply to each user. Worth checking before you promise a team that the assistant can edit projects.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/whats-new/release-notes">Journey Optimizer: Coworker side panel and query-based waits</a></h3>
-    <div class="meta">Adobe Experience League · release notes, page updated Dec 15, 2026</div>
-    <div class="why">core / adobe – Journey Optimizer</div>
-    <p class="summary">Coworker now opens in a side panel inside Journey Optimizer, where it can help build journeys and content and analyze performance; you need existing Coworker access. Orchestrated campaigns can also pause until a query meets a condition, with a separate path if it times out. That second feature is in limited availability.</p>
-  </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/coworker/content/global-readiness">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/coworker/content/global-readiness">Adobe Coworker: which languages it supports, and where</a></h3>
-    <div class="meta">Adobe Experience League · documentation, page updated Dec 17, 2026</div>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows">Coworker Chat: the list of audience and journey skills</a></h3>
+    <div class="meta">Adobe Experience League · documentation, page updated ~Dec 21, 2026</div>
     <div class="why">core / adobe – Coworker</div>
-    <p class="summary">Coworker's interface and chat work in 10 languages, including German, French and Italian, while content localization covers 21. A glossary entry for general French does not automatically apply to a country variant, which matters for multilingual markets. Images and videos are not translated, and answers in Workspace may mix languages.</p>
+    <p class="summary">This reference page lists what Coworker Chat can do, from building audiences with approval at each step to finding duplicates and journeys that conflict. According to Adobe's change log, December brought a new skill for managing campaigns. A single orchestrated campaign skill also replaced three older ones.</p>
+  </article>
+  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/experience-platform/profile/unstructured-data">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://experienceleague.adobe.com/en/docs/experience-platform/profile/unstructured-data">Real-Time Customer Profile can now draw on conversations (beta)</a></h3>
+    <div class="meta">Adobe Experience League · documentation, page updated ~Dec 15, 2026</div>
+    <div class="why">core / adobe – AEP / Real-Time CDP</div>
+    <p class="summary">The beta extracts defined signals from conversation transcripts so they can be used with customer profiles, with setup through Coworker or the APIs. Access goes through Adobe support or your account team, and Healthcare Shield customers are excluded. Enabling a dataset does not by itself mean its conversations have been processed.</p>
+  </article>
+  <article class="card" data-link="https://martech.org/what-is-personalized-marketing-and-how-is-it-used-today/">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://martech.org/what-is-personalized-marketing-and-how-is-it-used-today/">What is personalized marketing, and how is it used today?</a></h3>
+    <div class="meta">MarTech.org · Dec 22, 2026 (guide)</div>
+    <div class="why">core / martech – personalization</div>
+    <p class="summary">A long primer on tailoring messages to individuals rather than segments or personas, covering email, ads, recommendations and B2B. It also covers the downside: Gartner found that 53% of customers had a negative experience with personalization. Privacy limits on data collection are the other main constraint.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 7 articles instead of 15, and fewer core topics than usual, because little new was published over Christmas and older pieces are left out. No new, unshown articles were found from MarTech.org, MIT Technology Review or MeasureCamp, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 9 articles instead of 15, and fewer core topics than usual, because little new was published over Christmas and older pieces are left out. No new, unshown articles were found from CMSWire, MIT Technology Review or MeasureCamp, and the BBC is not reachable from this run.
   </footer>
 </div>
 
