@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-28</title>
+<title>Morning News Digest — 2026-12-29</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,86 +95,79 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-28, Monday):
-  - Direct RSS/Atom fetching still blocked (martech.org, srf.ch and feeds.bbci.co.uk tested, all rejected by the proxy; the others not retried). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
-  - Dates: "~" = approximate, from a relative age in the search results. Adobe items are documentation pages; the date is the last page update, not a launch date. The MarTech item is a guide dated Dec 22, possibly a refresh of an older page.
-  - Used (4 core / 5 outside): Adobe Experience League (3, in place of blog.adobe.com; ~2-week window), MarTech.org (1); SRF Schweiz (1), SRF International (2), SRF Sport (1), Kicker (1).
-  - Skipped: CMSWire (no unshown article newer than Dec 17 found). MIT Technology Review (nothing newer than Dec 25 found; recent pieces already shown). blog.adobe.com (no new post found). MeasureCamp (no December post). BBC News / BBC Sport (WebSearch refuses the BBC domains).
-  - 9 articles instead of 15, and core share far below 75%: hardly any new core posts over Christmas; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
+  Run notes (2026-12-29, Tuesday):
+  - Direct RSS/Atom fetching still blocked (all 11 feeds tested, all failed at the proxy). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
+  - Dates: "~" = approximate, from a relative age in the search results.
+  - Used (3 core / 5 outside): CMSWire (1), MIT Technology Review (2); SRF Schweiz / Meteo (2), SRF International (1), SRF Sport (1, story also on Kicker), Kicker (1).
+  - Skipped: MarTech.org (nothing unshown with a confirmed recent date). Adobe (no new blog post; no unshown documentation page with a confirmed recent update). MeasureCamp (no December post). BBC News / BBC Sport (WebSearch refuses the BBC domains).
+  - 8 articles instead of 15, and core share far below 75%: hardly any new core posts between Christmas and New Year; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Monday, December 28, 2026 · 9 articles</div>
+    <div class="date">Tuesday, December 29, 2026 · 8 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/schweiz/tante-ju-bundesanwaltschaft-will-verfahren-zu-ju-52-absturz-einstellen">
+  <article class="card" data-link="https://www.srf.ch/news/international/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an-das-ist-bekannt">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/schweiz/tante-ju-bundesanwaltschaft-will-verfahren-zu-ju-52-absturz-einstellen">Ju-52-Absturz: Bundesanwaltschaft stellt Strafverfahren ein</a></h3>
-    <div class="meta">SRF News – Schweiz · Dec 27, 2026</div>
-    <div class="why">outside / schweiz – Justiz</div>
-    <p class="summary">Beim Absturz der «Tante Ju» am Piz Segnas starben 2018 zwanzig Menschen. Trotz gravierender Sicherheitsmängel soll nun niemand strafrechtlich belangt werden. Rechtskräftig ist das nicht: Eine Verfahrenspartei hat beim Bundesstrafgericht Beschwerde eingereicht.</p>
-  </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar">Serbien: Studentenkandidat Saicic gewinnt Präsidentenwahl klar</a></h3>
-    <div class="meta">SRF News – International · Dec 27, 2026</div>
-    <div class="why">outside / world – Serbien</div>
-    <p class="summary">Der Chemieprofessor Radomir Saicic kommt laut dem Wahlforschungszentrum CRTA auf 83,7 Prozent. Nur etwa ein Drittel der Wahlberechtigten stimmte ab, und die SNS von Aleksandar Vucic boykottierte die Wahl. Das amtliche Ergebnis steht noch aus, die Amtseinführung wird Mitte Januar erwartet.</p>
-  </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/kuba-konflikt-us-abgeordnete-warnen-trump-vor-militaerschlag-gegen-kuba">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/kuba-konflikt-us-abgeordnete-warnen-trump-vor-militaerschlag-gegen-kuba">US-Abgeordnete beider Parteien warnen vor Angriff auf Kuba</a></h3>
-    <div class="meta">SRF News – International · Dec 27, 2026</div>
+    <h3><a href="https://www.srf.ch/news/international/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an-das-ist-bekannt">USA greifen militärische Ziele in Kuba an: Was bekannt ist</a></h3>
+    <div class="meta">SRF News – International · Dec 28, 2026</div>
     <div class="why">outside / world – USA / Kuba</div>
-    <p class="summary">Demokraten und einzelne Republikaner warnen Donald Trump vor einem Militärschlag, der ohne Zustimmung des Kongresses illegal wäre. Trump schliesst ein militärisches Vorgehen nicht aus. Die US-Streitkräfte übten vergangene Woche in der Karibik, auch nahe Guantanamo, und die Staatengemeinschaft Caricom will vermitteln.</p>
+    <p class="summary">Donald Trump meldet Schläge gegen das kubanische Drohnen- und Raketenprogramm, unter anderem im militärischen Teil des Hafens von Havanna. Kuba nennt die Begründung falsch und spricht von einem Bruch des Völkerrechts. Russland und China verlangen eine Dringlichkeitssitzung des UNO-Sicherheitsrats; weitere Angriffe sind laut US-Medien vorerst nicht geplant.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-tabellenende-arsenal-patzt">
+  <article class="card" data-link="https://www.srf.ch/meteo/meteo-stories/regenbilanz-regendefizit-vom-tisch">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-tabellenende-arsenal-patzt">Manchester United verlässt das Tabellenende, Arsenal patzt</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 27, 2026</div>
-    <div class="why">outside / sport – Premier League</div>
-    <p class="summary">United schlug Nottingham Forest mit Dan Ndoye in der Startelf 2:0, die Tore schossen Tielemans und Rashford kurz nach der Pause. Leader Arsenal kam bei Crystal Palace nur zu einem 1:1. Der Vorsprung auf Manchester City beträgt noch vier Punkte.</p>
+    <h3><a href="https://www.srf.ch/meteo/meteo-stories/regenbilanz-regendefizit-vom-tisch">Jahresbilanz: 2026 bleibt vielerorts deutlich zu trocken</a></h3>
+    <div class="meta">SRF Meteo · Dec 28, 2026</div>
+    <div class="why">outside / schweiz – Wetter</div>
+    <p class="summary">Der nasse November hat das Niederschlagsdefizit regional verkleinert, für eine ausgeglichene Jahresbilanz reicht es aber nicht. In der Zentralschweiz und im Wallis fiel im Dezember bisher kaum die Hälfte der üblichen Menge. Die Schweiz startet deshalb mit einem Defizit ins neue Jahr.</p>
   </article>
-  <article class="card" data-link="https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/125-jahre-sbb-bitte-einsteigen-interaktiv-durch-125-jahre-sbb-wagen-geschichte">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel">Tah: Bayern-Bosse könnten sich bei Musiala entschuldigen</a></h3>
-    <div class="meta">Kicker – Bundesliga · ~Dec 24, 2026</div>
+    <h3><a href="https://www.srf.ch/news/schweiz/125-jahre-sbb-bitte-einsteigen-interaktiv-durch-125-jahre-sbb-wagen-geschichte">125 Jahre SBB: interaktiv durch die Geschichte der Personenwagen</a></h3>
+    <div class="meta">SRF News – Schweiz · Dec 28, 2026</div>
+    <div class="why">outside / schweiz – Verkehr / Geschichte</div>
+    <p class="summary">Zum Jubiläum der SBB zeigt SRF in einem interaktiven Beitrag, wie sich die Personenwagen in 125 Jahren verändert haben. Dazu gehört eine Bildergalerie. Auch «Schweiz aktuell» widmet dem Jubiläum einen dreitägigen Schwerpunkt.</p>
+  </article>
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/super-league/wahl-faellt-auf-ex-karlsruher-nach-jokanovic-aus-fc-basel-setzt-auf-eichner">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.srf.ch/sport/fussball/super-league/wahl-faellt-auf-ex-karlsruher-nach-jokanovic-aus-fc-basel-setzt-auf-eichner">FC Basel holt Christian Eichner als neuen Trainer</a></h3>
+    <div class="meta">SRF Sport – Fussball · Dec 28, 2026 · also covered by Kicker</div>
+    <div class="why">outside / sport – Super League</div>
+    <p class="summary">Der frühere Karlsruhe-Trainer unterschreibt bis Sommer 2029 und folgt auf Slavisa Jokanovic, der in acht Ligaspielen ohne Sieg blieb. Eichner kennt den neuen Sportdirektor Oliver Kreuzer aus gemeinsamen Zeiten beim KSC. Laut Kicker übernimmt er den FCB als Tabellenvorletzten.</p>
+  </article>
+  <article class="card" data-link="https://www.kicker.de/juranovic-koennte-union-im-winter-verlassen-4000000079602/transfermeldung">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.kicker.de/juranovic-koennte-union-im-winter-verlassen-4000000079602/transfermeldung">Union Berlin: Juranovic könnte im Winter gehen</a></h3>
+    <div class="meta">Kicker – Bundesliga · ~Dec 26, 2026</div>
     <div class="why">outside / sport – Bundesliga</div>
-    <p class="summary">Jonathan Tah hält den Umgang der Bayern-Führung mit Jamal Musiala für nicht korrekt. Hoeness und Rummenigge hatten dessen Vertrag nach der Verletzungspause öffentlich infrage gestellt. Tah wünscht sich, dass der Fehler intern und direkt gegenüber Musiala eingeräumt wird.</p>
+    <p class="summary">Josip Juranovic gilt bei Union als Abgangskandidat. Der 31-jährige Rechtsverteidiger hat seit September nicht mehr gespielt und war krankgeschrieben. Sassuolo, Cagliari und Sheffield United sollen interessiert sein.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/workfront/using/ai-in-workfront/coworker-in-workfront/coworker-overview">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/why-cx-leaders-should-prepare-their-people-before-scaling-ai-agents/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/workfront/using/ai-in-workfront/coworker-in-workfront/coworker-overview">Coworker in Workfront is read-only until an admin says otherwise</a></h3>
-    <div class="meta">Adobe Experience League · documentation, page updated Dec 22, 2026</div>
-    <div class="why">core / adobe – Workfront</div>
-    <p class="summary">Coworker can look up Workfront data by default, but creating, updating or deleting anything requires a system admin to switch on write access. Existing Workfront permissions still apply to each user. Worth checking before you promise a team that the assistant can edit projects.</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/why-cx-leaders-should-prepare-their-people-before-scaling-ai-agents/">Guardrails, testing and training: what AI agents need before they go live</a></h3>
+    <div class="meta">CMSWire · Dec 28, 2026</div>
+    <div class="why">core / martech – AI agents in CX</div>
+    <p class="summary">CX consultant Ricardo Saltz Gulko argues that staff training, clear limits and serious testing should come before customers ever meet an AI agent. Handing work to agents only makes sense once the underlying process is well designed. He points to a client's supplier that spent months testing its agents with deliberately absurd parameters and prices.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows">Coworker Chat: the list of audience and journey skills</a></h3>
-    <div class="meta">Adobe Experience League · documentation, page updated ~Dec 21, 2026</div>
-    <div class="why">core / adobe – Coworker</div>
-    <p class="summary">This reference page lists what Coworker Chat can do, from building audiences with approval at each step to finding duplicates and journeys that conflict. According to Adobe's change log, December brought a new skill for managing campaigns. A single orchestrated campaign skill also replaced three older ones.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/">What’s next in space for 2027</a></h3>
+    <div class="meta">MIT Technology Review · Dec 28, 2026</div>
+    <div class="why">core / tech – space and orbital computing</div>
+    <p class="summary">A preview of the year ahead: NASA's crewed Artemis III test in Earth orbit, Vast's commercial station Haven-1 and ESA's planet-hunting Plato telescope. It also covers Google's Project Suncatcher, a plan for data centers in orbit that already has a prototype. Several of the dates are still tentative.</p>
   </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/experience-platform/profile/unstructured-data">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/experience-platform/profile/unstructured-data">Real-Time Customer Profile can now draw on conversations (beta)</a></h3>
-    <div class="meta">Adobe Experience League · documentation, page updated ~Dec 15, 2026</div>
-    <div class="why">core / adobe – AEP / Real-Time CDP</div>
-    <p class="summary">The beta extracts defined signals from conversation transcripts so they can be used with customer profiles, with setup through Coworker or the APIs. Access goes through Adobe support or your account team, and Healthcare Shield customers are excluded. Enabling a dataset does not by itself mean its conversations have been processed.</p>
-  </article>
-  <article class="card" data-link="https://martech.org/what-is-personalized-marketing-and-how-is-it-used-today/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://martech.org/what-is-personalized-marketing-and-how-is-it-used-today/">What is personalized marketing, and how is it used today?</a></h3>
-    <div class="meta">MarTech.org · Dec 22, 2026 (guide)</div>
-    <div class="why">core / martech – personalization</div>
-    <p class="summary">A long primer on tailoring messages to individuals rather than segments or personas, covering email, ads, recommendations and B2B. It also covers the downside: Gartner found that 53% of customers had a negative experience with personalization. Privacy limits on data collection are the other main constraint.</p>
+    <h3><a href="https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/">This invisible light could make indoor air safer</a></h3>
+    <div class="meta">MIT Technology Review · Dec 28, 2026</div>
+    <div class="why">core / tech – health technology</div>
+    <p class="summary">Far-UVC lamps kill airborne germs with light that penetrates skin and eyes less deeply than conventional UV. Lab-style results look strong, but evidence from real buildings is mixed, and the lamps can produce ozone. Devices are already on sale, though scientists disagree on whether they are ready for wide use.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 9 articles instead of 15, and fewer core topics than usual, because little new was published over Christmas and older pieces are left out. No new, unshown articles were found from CMSWire, MIT Technology Review or MeasureCamp, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 8 articles instead of 15, and fewer core topics than usual, because little new was published between Christmas and New Year and older pieces are left out. No new, unshown articles with a confirmed date were found from MarTech.org, Adobe or MeasureCamp, and the BBC is not reachable from this run.
   </footer>
 </div>
 
