@@ -1,61 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-22",
-      "link": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo",
-      "title": "Migros ernennt Thomas Eisele zum neuen CEO"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.srf.ch/news/international/catherine-pollard-uno-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin",
-      "title": "UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-16-runde-ndoye-trifft-bei-forest-sieg-manchester-united-nun-letzter",
-      "title": "Ndoye trifft bei Forest-Sieg, Manchester United ist Letzter"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.cmswire.com/digital-marketing/what-will-martech-buyers-need-in-2027-coherence-not-features/",
-      "title": "What will martech buyers need in 2027? Coherence, not features"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.cmswire.com/digital-marketing/how-cmos-can-delegate-to-copilots-without-hollowing-out-their-teams/",
-      "title": "How CMOs can delegate to copilots without hollowing out their teams"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
-      "title": "Why biologists sense an AI reckoning ahead"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "title": "The Download: US Senate passes three bills restricting AI chip sales to China"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://martech.org/stop-automating-work-you-should-be-eliminating/",
-      "title": "Stop automating work you should be eliminating"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.cmswire.com/digital-marketing/before-you-scale-the-machine-reengineer-your-marketing-leadership/",
-      "title": "Before you scale the machine, reengineer your marketing leadership"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://experienceleague.adobe.com/en/docs/target/using/release-notes/release-notes",
-      "title": "Adobe Target 26.12.2 adds an \"Actionable priorities\" page"
-    },
-    {
-      "date": "2026-12-22",
-      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "title": "Why is the world so worried about China's control of rare earths?"
-    },
-    {
       "date": "2026-12-23",
       "link": "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-nach-masernausbruch-in-basel-73-personen-in-quarantaene",
       "title": "Masern in Basel: 73 Kontaktpersonen in Quarantäne"
@@ -419,6 +364,46 @@
       "date": "2026-12-29",
       "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "title": "This invisible light could make indoor air safer"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-demonstration-in-havanna-marco-rubio-wird-vor-kongress-geladen",
+      "title": "Nach dem US-Angriff: Tausende demonstrieren in Havanna, Rubio soll vor den Kongress"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-sechstes-todesopfer-geborgen",
+      "title": "Hauseinsturz in Leverkusen: sechstes Todesopfer geborgen"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.srf.ch/news/schweiz/blitzer-im-aargau-nach-drei-tagen-wird-den-aargauer-blitzern-der-stecker-gezogen",
+      "title": "Aargau: Mobile Blitzer dürfen nur noch 72 Stunden am selben Ort stehen"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-elvedi-mit-erstem-premier-league-tor",
+      "title": "Elvedi trifft erstmals in der Premier League, Leeds gewinnt 5:0"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.kicker.de/pochettinos-klare-ansage-wegen-rashford-spekulationen-1284518/artikel",
+      "title": "Bayern-Gerüchte um Rashford: Pochettino will niemanden abgeben"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.cmswire.com/digital-marketing/why-ai-search-gives-marketers-a-way-to-prove-brand-value-to-the-cfo/",
+      "title": "Can AI search finally prove brand value to the CFO?"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "title": "Four predictions for cybersecurity in 2027"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "title": "How will we know when we’ve found life beyond Earth?"
     }
   ]
 }
