@@ -1,76 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-23",
-      "link": "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-nach-masernausbruch-in-basel-73-personen-in-quarantaene",
-      "title": "Masern in Basel: 73 Kontaktpersonen in Quarantäne"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://www.srf.ch/news/international/jahrelange-vergewaltigung-ein-britischer-fall-pelicot-erschuettert-das-land",
-      "title": "Ein «britischer Fall Pelicot» erschüttert Grossbritannien"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://www.srf.ch/sport/fussball/super-league/bescherung-in-der-super-league-wellness-fuer-lugano-pyramiden-fuer-den-fcz-beton-fuer-thun",
-      "title": "Bescherung in der Super League: Wellness für Lugano, Beton für Thun"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://www.kicker.de/talfahrt-hat-folgen-union-nimmt-umfassende-aenderungen-am-staff-vor-1283401/artikel",
-      "title": "Nach der Talfahrt: Union Berlin baut den Staff um"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://www.cmswire.com/customer-experience/5-things-every-cx-leader-should-wish-for-in-2027/",
-      "title": "What belongs on a CX leader's wishlist for 2027?"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/",
-      "title": "How to prepare your stack before deploying agentic AI"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current#2026-12-0",
-      "title": "AEM as a Cloud Service 2026.12.0: Content Advisor extension and AI help with replication"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://experienceleague.adobe.com/en/docs/coworker/content/administration/manage-credits",
-      "title": "Adobe CX Enterprise Coworker gets credit monitoring and monthly limits"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "title": "The six worst technologies of 2026"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://martech.org/why-its-time-for-a-customer-bill-of-rights/",
-      "title": "Why it's time for a customer bill of rights"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "title": "The Download: OpenAI and Anthropic pitch firms access to unreleased AI"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/",
-      "title": "6 questions to ask before setting 2027 marketing KPIs"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "title": "MIT Technology Review's most popular stories of 2026"
-    },
-    {
-      "date": "2026-12-23",
-      "link": "https://martech.org/why-ad-hoc-creative-requests-slow-down-your-marketing/",
-      "title": "Why ad hoc creative requests slow down your marketing"
-    },
-    {
       "date": "2026-12-24",
       "link": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
       "title": "Corona vor Weihnachten auf Mehrjahreshoch, Spitäler teils am Limit"
@@ -404,6 +334,56 @@
       "date": "2026-12-30",
       "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "title": "How will we know when we’ve found life beyond Earth?"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-begruendet-angriff-mit-kampf-gegen-kommunismus",
+      "title": "Trump begründet Angriff auf Kuba mit Kampf gegen den Kommunismus"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.srf.ch/news/international/russische-rakete-ueber-finnland-warum-sich-putin-bei-finnland-entschuldigt-und-zugleich-droht",
+      "title": "Rakete über Finnland: Putin entschuldigt sich und droht zugleich"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-mobiliar-betrifft-deutlich-mehr-kunden",
+      "title": "Datenleck bei der Mobiliar: knapp 700'000 statt 10'000 Betroffene"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/neues-jahr-neue-regeln-impfungen-schwangerschaft-saeule-3a-das-aendert-sich-2027",
+      "title": "Impfung, Säule 3a, Serafe: Das ändert sich 2027"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/18-spieltag-premier-league-aston-villa-verspielt-gegen-liverpool-2-0-ndoye-verletzt-sich",
+      "title": "Liverpool dreht 0:2 bei Aston Villa in ein 5:2"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.cmswire.com/customer-experience/how-to-build-a-cx-pilot-that-earns-a-second-season/",
+      "title": "What a CX pilot has to prove to earn a second season"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.cmswire.com/customer-experience/cx-belongs-at-every-stage-of-the-journey/",
+      "title": "Why CX can't work as a silo"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://experienceleague.adobe.com/en/docs/analytics/release-notes/latest",
+      "title": "Adobe Analytics: Data Warehouse will keep spaces in segment values from January"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "title": "The climate highs and lows of 2026"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
+      "title": "Job titles of the future: neural implant trainer"
     }
   ]
 }
