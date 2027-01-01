@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morning News Digest — 2026-12-31</title>
+<title>Morning News Digest — 2027-01-01</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -95,94 +95,79 @@
 </head>
 <body>
 <!--
-  Run notes (2026-12-31, Thursday):
-  - Direct RSS/Atom fetching still blocked (all 11 feeds tested, none reachable through the proxy). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
+  Run notes (2027-01-01, Friday):
+  - Direct RSS/Atom fetching still blocked (3 feeds tested: SRF, BBC, MarTech.org; all refused by the proxy). Fallback: WebSearch limited to each source's domain. Summaries are based on search extracts, not full articles.
   - Dates: "~" = approximate, from a relative age or context in the search results.
-  - Used (5 core / 5 outside): CMSWire (2), MIT Technology Review (2), Adobe Experience League (1); SRF International (2), SRF Wirtschaft (1), SRF Kassensturz Espresso (1), SRF Sport (1, match also covered by Kicker).
-  - Adobe Analytics item: the page was last updated Dec 16, slightly past the two-week guideline; included because the change is listed for January 2027.
-  - Skipped: MarTech.org (nothing found newer than Dec 23). MeasureCamp (event pages only, no dated new post). Kicker (no confirmed new Bundesliga story; only used as second source). BBC News / BBC Sport (WebSearch refuses the BBC domains).
-  - 10 articles instead of 15, and core share 50% instead of 75%: few new core posts between Christmas and New Year; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
+  - Used (2 core / 6 outside): CMSWire (1), MIT Technology Review (1); SRF News (4), SRF Sport (1), Kicker (1).
+  - Skipped: MarTech.org (nothing with a confirmed date after Dec 23). Adobe (no new blog post found; newest unshown release notes, Target 26.12.2 from Dec 11, are past the two-week guideline). MeasureCamp (event pages only, no dated new post). BBC News / BBC Sport (WebSearch refuses the BBC domains).
+  - 8 articles instead of 15, and mostly outside instead of 75% core: hardly any new core posts over New Year; freshness beats quota per CLAUDE.md. Layout: Outside above Core; Mark read via localStorage kept.
 -->
 <div class="wrap">
   <header>
     <h1>Morning News Digest</h1>
-    <div class="date">Thursday, December 31, 2026 · 10 articles</div>
+    <div class="date">Friday, January 1, 2027 · 8 articles</div>
     <button id="reset-read" class="reset-read" type="button">Reset read articles</button>
   </header>
   <h2 class="section">Outside — Schweiz / Weltgeschehen / Sport</h2>
-  <article class="card" data-link="https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-begruendet-angriff-mit-kampf-gegen-kommunismus">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/jahrestag-der-brandkatastrophe-neujahrsnacht-in-crans-montana-im-zeichen-des-gedenkens">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-begruendet-angriff-mit-kampf-gegen-kommunismus">Trump begründet Angriff auf Kuba mit Kampf gegen den Kommunismus</a></h3>
-    <div class="meta">SRF News – International · ~Dec 30, 2026</div>
-    <div class="why">outside / world – USA / Kuba (neue Entwicklung)</div>
-    <p class="summary">Vor befreundeten Staatschefs aus Lateinamerika und der Karibik sagte Trump, er wolle den Kommunismus aus der Hemisphäre vertreiben. Laut Trump laufen Gespräche mit Havanna, die Aussenminister Rubio führt; Einzelheiten sind nicht bekannt. Die Karibische Gemeinschaft Caricom bietet sich als Vermittlerin an.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/jahrestag-der-brandkatastrophe-neujahrsnacht-in-crans-montana-im-zeichen-des-gedenkens">Crans-Montana gedenkt der Brandopfer ein Jahr nach der Katastrophe</a></h3>
+    <div class="meta">SRF News · ~Jan 1, 2027</div>
+    <div class="why">outside / schweiz</div>
+    <p class="summary">Ein Jahr nach dem Barbrand mit 41 Toten kamen Angehörige in der Neujahrsnacht am Unglücksort zusammen, um 1.27 Uhr läuteten die Kirchenglocken. Die offizielle Feier mit Bundespräsident Ignazio Cassis ist für 10 Uhr angesetzt. Auf Wunsch der Familien findet sie in Grône im Rhonetal statt.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/international/russische-rakete-ueber-finnland-warum-sich-putin-bei-finnland-entschuldigt-und-zugleich-droht">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/international/russische-rakete-ueber-finnland-warum-sich-putin-bei-finnland-entschuldigt-und-zugleich-droht">Rakete über Finnland: Putin entschuldigt sich und droht zugleich</a></h3>
-    <div class="meta">SRF News – International · ~Dec 30, 2026</div>
-    <div class="why">outside / world – Russland / Finnland (neue Entwicklung)</div>
-    <p class="summary">In einem Telefonat mit Finnlands Präsident Stubb erklärte Putin den Vorfall der letzten Woche mit einem technischen Defekt. Gleichzeitig deutete er an, solche Marschflugkörper könnten auch nukleare Sprengköpfe tragen. Laut SRF ging erstmals seit Beginn des Angriffskriegs ein solcher Anruf von Moskau aus.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu">Sturmtief «Eric»: Genf sagt Silvesterfeuerwerk ab, Höhepunkt an Neujahr</a></h3>
+    <div class="meta">SRF News · ~Dec 31, 2026</div>
+    <div class="why">outside / schweiz – Wetter</div>
+    <p class="summary">Genf hat Silvesterfest und Feuerwerk am Quai Gustave-Ador wegen Sturmböen gestrichen. Am Neujahrstag dürfte der Wind am stärksten sein: 50 bis 70 km/h im Flachland, über 100 km/h auf den Gipfeln. Am Samstagmorgen soll er rasch nachlassen.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-mobiliar-betrifft-deutlich-mehr-kunden">
+  <article class="card" data-link="https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-meldet-drei-tote-trotz-neujahrs-waffenruhe">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-mobiliar-betrifft-deutlich-mehr-kunden">Datenleck bei der Mobiliar: knapp 700'000 statt 10'000 Betroffene</a></h3>
-    <div class="meta">SRF News – Wirtschaft · ~Dec 30, 2026</div>
-    <div class="why">outside / schweiz – Cybersicherheit</div>
-    <p class="summary">Vertiefte Analysen nach dem Mitte Dezember gemeldeten Cyberangriff ergeben ein viel grösseres Ausmass. Einsehbar waren Namen, Kundennummern und E-Mail-Adressen, in einigen Fällen auch Vertrags- und Schadendokumente. Hinweise auf Missbrauch gibt es bisher nicht, die Versicherung warnt aber vor gefälschten E-Mails und SMS.</p>
+    <h3><a href="https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-meldet-drei-tote-trotz-neujahrs-waffenruhe">Ukraine meldet drei Tote trotz Neujahrs-Waffenruhe</a></h3>
+    <div class="meta">SRF News (Ticker) · ~Jan 1, 2027</div>
+    <div class="why">outside / world – Ukraine</div>
+    <p class="summary">Kiew wirft Russland mehrere tausend Verstösse gegen die Waffenruhe zum Jahreswechsel vor, drei Menschen seien getötet worden. Die Angaben stammen von ukrainischer Seite. Zuvor schlossen beide Länder die vorläufig letzte Phase ihres bisher grössten Gefangenenaustauschs ab.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sendungen/kassensturz-espresso/espresso/neues-jahr-neue-regeln-impfungen-schwangerschaft-saeule-3a-das-aendert-sich-2027">
+  <article class="card" data-link="https://www.srf.ch/news/schweiz/schweizer-diplomatie-nach-us-angriff-auf-kuba-die-schweiz-waere-zur-vermittlung-bereit">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sendungen/kassensturz-espresso/espresso/neues-jahr-neue-regeln-impfungen-schwangerschaft-saeule-3a-das-aendert-sich-2027">Impfung, Säule 3a, Serafe: Das ändert sich 2027</a></h3>
-    <div class="meta">SRF Kassensturz Espresso · ~Dec 29, 2026</div>
-    <div class="why">outside / schweiz – Alltag / Konsum</div>
-    <p class="summary">Ab dem 1. Januar können Apotheken bestimmte Impfungen über die Krankenkasse abrechnen, und Schwangere sind von Beginn an von der Kostenbeteiligung befreit. Die Serafe-Abgabe sinkt von 335 auf 312 Franken. Ab Juni können Verheiratete ihre Kinder als Erstbegünstigte der Säule 3a einsetzen, müssen das aber der Vorsorgeeinrichtung melden.</p>
+    <h3><a href="https://www.srf.ch/news/schweiz/schweizer-diplomatie-nach-us-angriff-auf-kuba-die-schweiz-waere-zur-vermittlung-bereit">Kuba-Konflikt: Die Schweiz wäre zur Vermittlung bereit</a></h3>
+    <div class="meta">SRF News · ~Dec 31, 2026</div>
+    <div class="why">outside / world – Kuba, mit Schweizer Bezug</div>
+    <p class="summary">Das EDA ruft nach dem US-Angriff zur Deeskalation auf und würde vermitteln, wenn beide Seiten das wünschen. Angebote aus Mexiko und Norwegen hat die Trump-Regierung bereits abgelehnt. Die Schweiz vertrat die US-Interessen in Kuba von 1961 bis 2015.</p>
   </article>
-  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/18-spieltag-premier-league-aston-villa-verspielt-gegen-liverpool-2-0-ndoye-verletzt-sich">
+  <article class="card" data-link="https://www.srf.ch/sport/fussball/internationale-ligen/johan-manzambi-in-aller-munde-er-entzueckt-nicht-nur-den-prinzen">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/18-spieltag-premier-league-aston-villa-verspielt-gegen-liverpool-2-0-ndoye-verletzt-sich">Liverpool dreht 0:2 bei Aston Villa in ein 5:2</a></h3>
-    <div class="meta">SRF Sport – Fussball · Dec 30, 2026 · also covered by Kicker</div>
+    <h3><a href="https://www.srf.ch/sport/fussball/internationale-ligen/johan-manzambi-in-aller-munde-er-entzueckt-nicht-nur-den-prinzen">Johan Manzambi ist einer der zwei besten Vorbereiter der Premier League</a></h3>
+    <div class="meta">SRF Sport · Dec 31, 2026</div>
     <div class="why">outside / sport – Premier League</div>
-    <p class="summary">Eine Rote Karte gegen Villas Tyrone Mings in der 40. Minute liess die Partie kippen. Florian Wirtz war mit einem Tor und zwei Vorlagen an der Wende beteiligt. SRF meldet zudem, dass sich der Schweizer Nationalspieler Dan Ndoye verletzt hat.</p>
+    <p class="summary">Der 21-jährige Genfer kommt für Aston Villa in 15 Ligaspielen auf acht Vorlagen und drei Tore. Damit teilt er sich Platz eins der Vorbereiter mit Liverpools Florian Wirtz.</p>
+  </article>
+  <article class="card" data-link="https://www.kicker.de/bolognas-vitik-auf-dem-sprung-nach-gladbach-1285024/artikel">
+    <button class="mark-read" type="button">Mark read</button>
+    <h3><a href="https://www.kicker.de/bolognas-vitik-auf-dem-sprung-nach-gladbach-1285024/artikel">Gladbach vor Leihe von Bologna-Verteidiger Martin Vitik</a></h3>
+    <div class="meta">Kicker · ~Dec 31, 2026</div>
+    <div class="why">outside / sport – Bundesliga</div>
+    <p class="summary">Der Tabellenletzte ist sich mit dem 23-jährigen Tschechen laut Kicker grundsätzlich einig, die Klubs verhandeln noch. Im Gespräch ist eine Leihe bis Saisonende ohne Kaufoption. In Bologna kam Vitik in dieser Saison erst sechsmal zum Einsatz.</p>
   </article>
   <h2 class="section">Core — Adobe / Martech / AI</h2>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/how-to-build-a-cx-pilot-that-earns-a-second-season/">
+  <article class="card" data-link="https://www.cmswire.com/customer-experience/which-customer-interactions-still-need-a-human-in-2027/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/how-to-build-a-cx-pilot-that-earns-a-second-season/">What a CX pilot has to prove to earn a second season</a></h3>
-    <div class="meta">CMSWire · Dec 30, 2026</div>
-    <div class="why">core / martech – customer experience</div>
-    <p class="summary">Trish Wethman recommends testing a rebuilt CX model on one important journey before scaling it. The pilot should show three things: a documented baseline, evidence of learning along the way, and an honest account of results. A failure that names the wrong assumption can be as valuable as a win.</p>
+    <h3><a href="https://www.cmswire.com/customer-experience/which-customer-interactions-still-need-a-human-in-2027/">Which customer interactions still need a human in 2027</a></h3>
+    <div class="meta">CMSWire · ~Dec 31, 2026</div>
+    <div class="why">core / cx – AI and service</div>
+    <p class="summary">Brittany Hodak names two cases for handing over to a person: when the customer needs one, and when a person could delight them. She also warns that silence is a bad sign, as customers who stop talking have often already decided to leave. The article cites Qualtrics data showing that 30% of consumers told no one after a bad experience.</p>
   </article>
-  <article class="card" data-link="https://www.cmswire.com/customer-experience/cx-belongs-at-every-stage-of-the-journey/">
+  <article class="card" data-link="https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/">
     <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.cmswire.com/customer-experience/cx-belongs-at-every-stage-of-the-journey/">Why CX can't work as a silo</a></h3>
-    <div class="meta">CMSWire · ~Dec 29, 2026</div>
-    <div class="why">core / martech – CX organization</div>
-    <p class="summary">Greg Kihlstrom sees customer experience as a horizontal function that has to be present at every stage of the journey, which a separate department can hardly deliver. He says he has seen little effort by companies to give CX teams a real stake in decisions.</p>
-  </article>
-  <article class="card" data-link="https://experienceleague.adobe.com/en/docs/analytics/release-notes/latest">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://experienceleague.adobe.com/en/docs/analytics/release-notes/latest">Adobe Analytics: Data Warehouse will keep spaces in segment values from January</a></h3>
-    <div class="meta">Adobe Experience League · page updated Dec 16, 2026; change listed for January 2027</div>
-    <div class="why">core / adobe – Analytics</div>
-    <p class="summary">Data Warehouse will soon treat spaces at the start, middle or end of a segment value the same way Analysis Workspace does. If you have segments whose values contain extra spaces, compare your Data Warehouse exports before and after the change.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/">The climate highs and lows of 2026</a></h3>
+    <h3><a href="https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/">MIT Technology Review will reveal its 10 Breakthrough Technologies of 2027 on January 12</a></h3>
     <div class="meta">MIT Technology Review · Dec 30, 2026</div>
-    <div class="why">core / tech – climate and AI energy use</div>
-    <p class="summary">Renewables set records and global emissions are projected to dip about 0.4%, though experts credit much of that to the energy price shock from the war in Iran. On the downside, big tech emissions climbed as AI data centers expanded, with Meta's up 45%. Several companies also scaled back their climate targets.</p>
-  </article>
-  <article class="card" data-link="https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer">
-    <button class="mark-read" type="button">Mark read</button>
-    <h3><a href="https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer">Job titles of the future: neural implant trainer</a></h3>
-    <div class="meta">MIT Technology Review · Dec 30, 2026</div>
-    <div class="why">core / ai – brain-computer interfaces</div>
-    <p class="summary">Nicholas Card, a postdoc at UC Davis, trains the algorithms that decode speech from the brain implant of Casey Harrell, who has ALS. Weekly sessions refine the system and test new functions such as cursor control. The long-term goal is a device that no longer needs a team of specialists.</p>
+    <div class="why">core / tech – event announcement</div>
+    <p class="summary">Editors Mat Honan, Amy Nordrum and Corinne Iozzio will present the annual list in a live online session at 19:30 GMT (20:30 Swiss time). The session is for subscribers only.</p>
   </article>
   <footer>
-    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 10 articles instead of 15, and fewer core topics than usual, because little new was published between Christmas and New Year and older pieces are left out. No new, unshown articles with a confirmed date were found from MarTech.org or MeasureCamp, and the BBC is not reachable from this run.
+    Generated automatically. The summaries are original wording based on source headlines and search extracts, not copies of article text. Follow the links for the full stories. Dates marked ~ are approximate. Today's edition has 8 articles instead of 15, and only 2 core topics, because little new was published over New Year and older pieces are left out. Nothing new with a confirmed recent date was found from MarTech.org, Adobe or MeasureCamp, and the BBC is not reachable from this run.
   </footer>
 </div>
 
