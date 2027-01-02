@@ -1,56 +1,6 @@
 {
   "shown": [
     {
-      "date": "2026-12-25",
-      "link": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
-      "title": "Verhaltenes Weihnachtsgeschäft trotz Endspurt an Heiligabend"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://www.srf.ch/news/schweiz/staenderatswahlen-2027-die-kleine-kammer-wird-umgekrempelt",
-      "title": "Ständeratswahlen 2027: Rund ein Drittel der Sitze wird frei"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-schlaegt-verlaengerung-der-waffenruhe-vor",
-      "title": "Weihnachtswaffenruhe in der Ukraine: Selenski schlägt Verlängerung vor"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://www.kicker.de/adeyemi-diomande-goretzka-das-brachten-ihre-wechsel-im-sommer-1283481/slideshow",
-      "title": "Adeyemi, Diomande, Goretzka: Wie es 18 Bundesliga-Abgängen im Ausland geht"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://business.adobe.com/blog/adobe-expands-end-to-end-marketing-in-chatgpt",
-      "title": "Adobe brings the full campaign cycle into ChatGPT"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/",
-      "title": "Why AI is making your GA4 traffic reports look wrong"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://www.cmswire.com/customer-experience/stop-trusting-workflow-success-rates-to-tell-you-customers-were-served/",
-      "title": "Stop trusting workflow success rates to tell you customers were served"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "title": "AI is giving people an extreme case of future shock"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://martech.org/ethical-hyper-personalized-marketing/",
-      "title": "10 hyper-personalization plays that won't creep people out"
-    },
-    {
-      "date": "2026-12-25",
-      "link": "https://www.cmswire.com/customer-experience/next-frontier-of-b2b-revenue-growth/",
-      "title": "The next frontier of B2B revenue growth is customer experience"
-    },
-    {
       "date": "2026-12-26",
       "link": "https://www.srf.ch/news/schweiz/wahlen-europa-und-ahv-das-sind-die-grossen-polit-ereignisse-im-jahr-2027",
       "title": "Wahlen, Europa und AHV: Das bringt das Schweizer Politjahr 2027"
@@ -354,6 +304,51 @@
       "date": "2027-01-01",
       "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
       "title": "MIT Technology Review will reveal its 10 Breakthrough Technologies of 2027 on January 12"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.srf.ch/news/schweiz/gedenkfeier-von-crans-montana-cassis-ihr-habt-ein-recht-auf-die-wahrheit",
+      "title": "Crans-Montana: Cassis sagt Angehörigen ein «Recht auf die Wahrheit» zu"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.srf.ch/meteo/meteo-stories/sturmtief-eric-die-vorlaeufige-bilanz-des-neujahrssturms",
+      "title": "Sturm «Eric»: 166 km/h auf dem Bantiger, aber kein zweiter «Lothar»"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.srf.ch/news/schweiz/bilanz-an-neujahr-mehrere-festnahmen-in-zuerich-schweizer-polizeien-im-dauereinsatz",
+      "title": "Silvesternacht: 17 Festnahmen durch die Stadtpolizei Zürich"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-cia-drohnen-waren-keine-bedrohung-fuer-die-usa",
+      "title": "CIA: Kubas Drohnen waren keine Bedrohung für die USA"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-wiener-neujahrskonzert-walzershow-trotz-protest-und-boykott",
+      "title": "Wiener Neujahrskonzert findet trotz Protest und Boykott statt"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-okafor-trifft-bei-leeds-sieg",
+      "title": "Okafor trifft beim 3:1 von Leeds gegen Everton"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.kicker.de/bayern-spricht-mit-liverpool-wegen-ngumoha-4000000079682/transfermeldung",
+      "title": "Bayern spricht mit Liverpool über Rio Ngumoha"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping",
+      "title": "How Copenhagen is preparing its port for cleaner ships"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "title": "Short story: “Until breathing feels good” by Rich Larson"
     }
   ]
 }
